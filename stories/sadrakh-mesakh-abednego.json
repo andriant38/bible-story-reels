@@ -1,0 +1,480 @@
+{
+  "slug": "sadrakh-mesakh-abednego",
+  "title": "Sadrakh, Mesakh, dan Abednego",
+  "reference": "Daniel 3",
+  "scenes": [
+    {
+      "text": "Tiga pemuda dilempar ke dalam api. Tapi raja melihat… empat orang di dalamnya.",
+      "bg": "night",
+      "terrain": "plain",
+      "sun": false,
+      "camera": "push",
+      "headline_y": 420,
+      "headline": [
+        {
+          "text": "Tiga dilempar ke api…",
+          "style": "hook"
+        },
+        {
+          "text": "empat yang terlihat.",
+          "style": "hook_accent"
+        }
+      ],
+      "elements": [
+        {
+          "type": "fire",
+          "x": 0.5,
+          "size": 3.6
+        },
+        {
+          "type": "person",
+          "x": 0.38,
+          "size": 0.6
+        },
+        {
+          "type": "person",
+          "x": 0.47,
+          "size": 0.6
+        },
+        {
+          "type": "person",
+          "x": 0.56,
+          "size": 0.6
+        },
+        {
+          "type": "person",
+          "x": 0.65,
+          "size": 0.65,
+          "pose": "arms_up"
+        }
+      ]
+    },
+    {
+      "text": "Raja Nebukadnezar mendirikan patung emas setinggi enam puluh hasta.",
+      "bg": "dusk",
+      "terrain": "desert",
+      "camera": "pan_right",
+      "headline": [
+        {
+          "text": "SADRAKH, MESAKH",
+          "style": "accent"
+        },
+        {
+          "text": "dan",
+          "style": "small"
+        },
+        {
+          "text": "ABEDNEGO",
+          "style": "big"
+        },
+        {
+          "text": "DANIEL 3",
+          "style": "ref"
+        }
+      ],
+      "elements": [
+        {
+          "type": "giant",
+          "x": 0.68,
+          "size": 0.75,
+          "props": [
+            "crown"
+          ]
+        },
+        {
+          "type": "person",
+          "x": 0.3,
+          "size": 0.75,
+          "props": [
+            "crown",
+            "beard"
+          ],
+          "pose": "point",
+          "facing": 1
+        }
+      ]
+    },
+    {
+      "text": "Semua harus sujud menyembahnya. Yang menolak, dilempar ke perapian yang menyala-nyala.",
+      "bg": "dawn",
+      "terrain": "plain",
+      "camera": "push",
+      "elements": [
+        {
+          "type": "giant",
+          "x": 0.75,
+          "size": 0.7,
+          "props": [
+            "crown"
+          ]
+        },
+        {
+          "type": "person",
+          "x": 0.18,
+          "size": 0.65,
+          "pose": "kneel",
+          "facing": 1
+        },
+        {
+          "type": "person",
+          "x": 0.32,
+          "size": 0.65,
+          "pose": "kneel",
+          "facing": 1
+        },
+        {
+          "type": "person",
+          "x": 0.46,
+          "size": 0.65,
+          "pose": "kneel",
+          "facing": 1
+        }
+      ]
+    },
+    {
+      "text": "Sadrakh, Mesakh, dan Abednego tetap berdiri. Mereka tidak mau menyembah patung itu.",
+      "bg": "golden",
+      "terrain": "plain",
+      "rays": true,
+      "camera": "pull",
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.15,
+          "size": 0.6,
+          "pose": "kneel",
+          "facing": 1
+        },
+        {
+          "type": "person",
+          "x": 0.85,
+          "size": 0.6,
+          "pose": "kneel",
+          "facing": -1
+        },
+        {
+          "type": "person",
+          "x": 0.38,
+          "size": 0.85
+        },
+        {
+          "type": "person",
+          "x": 0.5,
+          "size": 0.85
+        },
+        {
+          "type": "person",
+          "x": 0.62,
+          "size": 0.85
+        }
+      ]
+    },
+    {
+      "text": "Raja sangat marah. Mereka menjawab: \"Allah kami sanggup melepaskan kami.\"",
+      "bg": "storm",
+      "terrain": "mountains",
+      "clouds": true,
+      "camera": "push",
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.25,
+          "size": 1.0,
+          "props": [
+            "crown",
+            "beard"
+          ],
+          "pose": "point",
+          "facing": 1
+        },
+        {
+          "type": "person",
+          "x": 0.55,
+          "size": 0.8,
+          "facing": -1
+        },
+        {
+          "type": "person",
+          "x": 0.66,
+          "size": 0.8,
+          "facing": -1
+        },
+        {
+          "type": "person",
+          "x": 0.77,
+          "size": 0.8,
+          "facing": -1
+        }
+      ]
+    },
+    {
+      "text": "\"Tetapi seandainya tidak, kami tetap tidak akan memuja dewa tuanku.\"",
+      "bg": "dusk",
+      "terrain": "valley",
+      "camera": "pan_left",
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.4,
+          "size": 0.85,
+          "pose": "pray"
+        },
+        {
+          "type": "person",
+          "x": 0.52,
+          "size": 0.85,
+          "pose": "pray"
+        },
+        {
+          "type": "person",
+          "x": 0.64,
+          "size": 0.85,
+          "pose": "pray"
+        }
+      ]
+    },
+    {
+      "text": "Perapian dipanaskan tujuh kali lipat. Ketiganya diikat, lalu dilemparkan ke dalam api.",
+      "bg": "night",
+      "terrain": "valley",
+      "sun": false,
+      "camera": "push",
+      "elements": [
+        {
+          "type": "fire",
+          "x": 0.62,
+          "size": 3.0
+        },
+        {
+          "type": "person",
+          "x": 0.2,
+          "size": 0.85,
+          "props": [
+            "spear"
+          ],
+          "facing": 1
+        },
+        {
+          "type": "person",
+          "x": 0.33,
+          "size": 0.75,
+          "pose": "kneel",
+          "facing": 1
+        }
+      ]
+    },
+    {
+      "text": "Lalu raja terkejut: \"Kulihat empat orang berjalan-jalan dengan bebas di tengah api!\"",
+      "bg": "night",
+      "terrain": "plain",
+      "sun": false,
+      "stars": true,
+      "rays": true,
+      "camera": "pull",
+      "elements": [
+        {
+          "type": "fire",
+          "x": 0.55,
+          "size": 3.8
+        },
+        {
+          "type": "person",
+          "x": 0.43,
+          "size": 0.65
+        },
+        {
+          "type": "person",
+          "x": 0.52,
+          "size": 0.65
+        },
+        {
+          "type": "person",
+          "x": 0.61,
+          "size": 0.65
+        },
+        {
+          "type": "person",
+          "x": 0.7,
+          "size": 0.7,
+          "pose": "arms_up"
+        },
+        {
+          "type": "person",
+          "x": 0.18,
+          "size": 0.9,
+          "props": [
+            "crown",
+            "beard"
+          ],
+          "pose": "arms_up",
+          "facing": 1
+        }
+      ]
+    },
+    {
+      "text": "Mereka keluar tanpa luka. Rambut tidak hangus, bahkan bau kebakaran pun tidak ada.",
+      "bg": "dawn",
+      "terrain": "hill",
+      "rays": true,
+      "camera": "push",
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.4,
+          "size": 0.75,
+          "dy": -230,
+          "pose": "praise"
+        },
+        {
+          "type": "person",
+          "x": 0.5,
+          "size": 0.75,
+          "dy": -250,
+          "pose": "arms_up"
+        },
+        {
+          "type": "person",
+          "x": 0.6,
+          "size": 0.75,
+          "dy": -230,
+          "pose": "praise"
+        }
+      ]
+    },
+    {
+      "text": "\"Seandainya tidak\": iman mereka tidak bergantung pada hasil.",
+      "bg": "night",
+      "terrain": "desert",
+      "sun": false,
+      "stars": true,
+      "camera": "pan_right",
+      "headline_y": 300,
+      "headline": [
+        {
+          "text": "KONTEKSNYA",
+          "style": "label"
+        },
+        {
+          "text": "Iman yang tidak bergantung pada hasil.",
+          "style": "point"
+        }
+      ],
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.5,
+          "size": 0.85,
+          "pose": "pray"
+        }
+      ]
+    },
+    {
+      "text": "Tuhan tidak selalu menjauhkan kita dari api, tetapi Ia hadir di dalamnya.",
+      "bg": "dusk",
+      "terrain": "sea",
+      "rays": true,
+      "camera": "push",
+      "headline_y": 300,
+      "headline": [
+        {
+          "text": "MAKNANYA",
+          "style": "label"
+        },
+        {
+          "text": "Tuhan hadir di dalam apimu.",
+          "style": "point"
+        }
+      ],
+      "elements": [
+        {
+          "type": "fire",
+          "x": 0.5,
+          "size": 1.4,
+          "dy": 120
+        },
+        {
+          "type": "person",
+          "x": 0.38,
+          "size": 0.75,
+          "dy": 120,
+          "pose": "arms_up"
+        }
+      ]
+    },
+    {
+      "text": "Hari ini, tetaplah setia, walaupun kamu sendirian.",
+      "bg": "dawn",
+      "terrain": "mountains",
+      "camera": "pan_left",
+      "headline_y": 300,
+      "headline": [
+        {
+          "text": "UNTUK HIDUPMU",
+          "style": "label"
+        },
+        {
+          "text": "Tetap setia, walau sendirian.",
+          "style": "point"
+        }
+      ],
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.42,
+          "size": 0.9,
+          "props": [
+            "staff"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Api apa yang sedang kamu hadapi? Tulis di kolom komentar. Besok: kisah Lazarus dibangkitkan. Follow, supaya tidak ketinggalan.",
+      "subtitle": "Api apa yang sedang kamu hadapi? Tulis di kolom komentar. Besok: Lazarus dibangkitkan.",
+      "bg": "golden",
+      "terrain": "valley",
+      "rays": true,
+      "camera": "pull",
+      "headline": [
+        {
+          "text": "\"Allah kami sanggup melepaskan kami.\"",
+          "style": "statement"
+        },
+        {
+          "text": "Daniel 3:17",
+          "style": "ref"
+        }
+      ],
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.4,
+          "size": 0.8,
+          "pose": "arms_up"
+        },
+        {
+          "type": "person",
+          "x": 0.5,
+          "size": 0.8,
+          "pose": "arms_up"
+        },
+        {
+          "type": "person",
+          "x": 0.6,
+          "size": 0.8,
+          "pose": "arms_up"
+        }
+      ]
+    }
+  ],
+  "caption": "Tiga pemuda dilempar ke dalam api. Tapi raja melihat… empat orang di dalamnya. 🔥\n\nTuhan tidak selalu menjauhkan kita dari api, tetapi Ia hadir di dalamnya. Iman sejati tidak bergantung pada hasil.\n\n\"Jika Allah kami yang kami puja sanggup melepaskan kami, maka Ia akan melepaskan kami.\" (Daniel 3:17)\n\nApi apa yang sedang kamu hadapi? Tulis di kolom komentar 👇\n\n📖 Kisah Alkitab harian. Follow untuk kisah berikutnya.\n\n#SadrakhMesakhAbednego #KisahAlkitab #RenunganHarian #Daniel3 #AyatAlkitab #KristenIndonesia #ImanKristen #BibleStory",
+  "youtube_title": "Sadrakh, Mesakh, dan Abednego: Iman di Tengah Api #shorts",
+  "youtube_tags": [
+    "Sadrakh Mesakh Abednego",
+    "Daniel 3",
+    "Kisah Alkitab",
+    "Renungan",
+    "Perapian",
+    "Kristen"
+  ]
+}
