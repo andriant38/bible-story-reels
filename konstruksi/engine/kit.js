@@ -775,7 +775,7 @@ F.slab = (s, ctx) => {
   g.add(mesh(mergeGeometries(colG), conc));
   // scaffolding props
   const sg = []; for (let x = -w / 2 + 1.5; x < w / 2; x += 2.5) for (let z = -d / 2 + 1.5; z < d / 2; z += 2.5) sg.push(beamGeo(new V3(x, 0, z), new V3(x, H - 0.05, z), 0.06));
-  const props = mesh(mergeGeometries(sg), mat(0x8a929b, { metal: 0.5 })); g.add(props);
+  const props = mesh(mergeGeometries(sg), mat(0x8a929b, { metal: 0.5 })); props.visible = s.props !== false; g.add(props);
   // formwork deck
   g.add(box(w + 0.6, 0.05, d + 0.6, ply, 0, H - 0.03, 0));
   // beam lines: perimeter + interior lines along z
@@ -1060,6 +1060,50 @@ F.rain_puddles = (s) => {
   for (let i = 0; i < n; i++) { const p = mesh(new THREE.CircleGeometry(0.6 + r() * 1.6, 14), mat(i % 3 ? 0x5b4a33 : 0x56708a, { rough: i % 3 ? 1 : 0.08, metal: i % 3 ? 0 : 0.3 })); p.rotation.x = -Math.PI / 2; p.scale.y = 0.5 + r(); p.position.set((r() - 0.5) * ax, 0.015 + i * 0.001, (r() - 0.5) * az); g.add(p); }
   for (const z of [-1.0, 1.0]) { const rut = box(s.rut_len ?? 18, 0.02, 0.7, mat(0x4a3b28, { rough: 1 }), 0, 0.02, z + (s.rut_z ?? 0)); g.add(rut); }
   return { group: g, update() {} };
+};
+
+// ---------------------------------------------------------------- concrete cracks & curing (beton retak)
+F.cracks = (s) => {
+  // jagged crack lines over a w × d area at height y (on top of a slab). anim grow: cracks extend over the progress.
+  const g = new THREE.Group(); const w = s.w ?? 20, d = s.d ?? 15, n = s.count ?? 14, r = rng(s.seed ?? 31); const m = mat(s.color ?? 0x2a2622, { rough: 1 });
+  const cracks = [];
+  for (let i = 0; i < n; i++) {
+    const segs = []; let x = (r() - 0.5) * w * 0.9, z = (r() - 0.5) * d * 0.9, a = r() * Math.PI * 2; const len = 4 + r() * (s.max_len ?? 10);
+    for (let k = 0; k < len; k++) {
+      a += (r() - 0.5) * 1.1; const L = 0.4 + r() * 0.7; const nx = x + Math.cos(a) * L, nz = z + Math.sin(a) * L;
+      if (Math.abs(nx) > w / 2 || Math.abs(nz) > d / 2) break;
+      const sg = box(1, 0.012, (s.width ?? 0.06) * (1 - k / len * 0.6), m); sg.geometry.translate(0.5, 0, 0); sg.position.set(x, 0.006, z); sg.rotation.y = -a; sg.scale.x = L; sg.castShadow = false; g.add(sg); segs.push({ sg, L });
+      x = nx; z = nz;
+    }
+    cracks.push({ segs, start: r() * 0.4 });
+  }
+  return { group: g, update(p) {
+    cracks.forEach(({ segs, start }) => { const q = s.anim === 'grow' ? clamp((p - start) / 0.55) : 1; const show = q * segs.length;
+      segs.forEach(({ sg, L }, k) => { const f = clamp(show - k); sg.visible = f > 0; sg.scale.x = Math.max(L * f, 0.001); }); });
+  } };
+};
+
+F.evap = (s) => {
+  // water evaporating from a fresh slab (light puffs rising over an area)
+  const g = new THREE.Group(); const w = s.w ?? 20, d = s.d ?? 15, n = s.count ?? 40, r = rng(s.seed ?? 4);
+  const puffs = []; for (let i = 0; i < n; i++) { const m = new THREE.Mesh(new THREE.IcosahedronGeometry(0.35, 1), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.2, depthWrite: false })); m.userData = { x: (r() - 0.5) * w, z: (r() - 0.5) * d, o: r(), drift: s.wind ?? 1.5 }; g.add(m); puffs.push(m); }
+  return { group: g, update(p, t) { puffs.forEach((m) => { const u = m.userData; const ph = (t * 0.45 + u.o) % 1; m.position.set(u.x + ph * u.drift * 3, 0.2 + ph * 3.5, u.z); m.scale.set(0.6 + ph * 2.2, 0.35 + ph * 0.8, 0.6 + ph * 2.2); m.material.opacity = 0.22 * Math.sin(Math.PI * ph); }); } };
+};
+
+F.cover = (s) => {
+  // curing cover (wet burlap / plastic) unrolled along +x over w × d. anim: unroll
+  const g = new THREE.Group(); const w = s.w ?? 20, d = s.d ?? 15;
+  const c = box(1, 0.03, d, mat(s.color ?? 0x8f7550, { rough: s.plastic ? 0.15 : 1, metal: s.plastic ? 0.1 : 0, opacity: s.plastic ? 0.75 : undefined })); c.geometry.translate(0.5, 0.015, 0); c.position.x = -w / 2; c.castShadow = false; g.add(c);
+  const roll = cyl(0.25, 0.25, d, mat(s.color ?? 0x8f7550), 12); roll.rotation.x = Math.PI / 2; roll.position.y = 0.25; g.add(roll);
+  return { group: g, update(p) { const q = s.anim === 'unroll' ? easeIO(p) : 1; c.scale.x = Math.max(w * q, 0.01); roll.position.x = -w / 2 + w * q; roll.visible = q < 0.999; } };
+};
+
+F.joints = (s) => {
+  // saw-cut control joints on a slab: straight grid every `spacing` m; anim: cut (lines appear one by one)
+  const g = new THREE.Group(); const w = s.w ?? 20, d = s.d ?? 15, sp = s.spacing ?? 4; const m = mat(0x3a3632, { rough: 1 }); const lines = [];
+  for (let x = -w / 2 + sp; x < w / 2 - 0.1; x += sp) { const l = box(0.05, 0.012, d, m, x, 0.006, 0); l.castShadow = false; g.add(l); lines.push(l); }
+  for (let z = -d / 2 + sp; z < d / 2 - 0.1; z += sp) { const l = box(w, 0.012, 0.05, m, 0, 0.006, z); l.castShadow = false; g.add(l); lines.push(l); }
+  return { group: g, update(p) { lines.forEach((l, i) => { const q = s.anim === 'cut' ? clamp(p * lines.length * 1.2 - i) : 1; l.visible = q > 0; if (l.geometry.parameters.depth > l.geometry.parameters.width) l.scale.z = Math.max(q, 0.01); else l.scale.x = Math.max(q, 0.01); }); } };
 };
 
 // ---------------------------------------------------------------- worlds

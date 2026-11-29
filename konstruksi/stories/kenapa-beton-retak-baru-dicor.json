@@ -1,0 +1,919 @@
+{
+  "slug": "kenapa-beton-retak-baru-dicor",
+  "title": "Kenapa Beton Retak Padahal Baru Dicor?",
+  "topic": "konstruksi",
+  "series": "SOLUSI LAPANGAN #2",
+  "scenes": [
+    {
+      "text": "Baru kemarin dicor, hari ini sudah retak. Salah siapa?",
+      "headline": [
+        {
+          "text": "BARU DICOR",
+          "style": "hook"
+        },
+        {
+          "text": "SUDAH RETAK?",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 280,
+      "world": "city",
+      "time": "golden",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          4.2,
+          1
+        ],
+        "dist": 15,
+        "height": 7,
+        "angle": 25,
+        "sweep": 10
+      },
+      "shadow_size": 25,
+      "objects": [
+        {
+          "type": "slab",
+          "w": 20,
+          "d": 15,
+          "h": 4,
+          "beam_spacing": 5,
+          "filled": 1,
+          "show_rebar": false,
+          "cured": true
+        },
+        {
+          "type": "cracks",
+          "pos": [
+            0,
+            4.13,
+            0
+          ],
+          "w": 20,
+          "d": 15,
+          "anim": "grow",
+          "count": 16
+        },
+        {
+          "type": "worker",
+          "pos": [
+            3,
+            4.13,
+            3
+          ],
+          "rot": 200
+        },
+        {
+          "type": "worker",
+          "pos": [
+            4.5,
+            4.13,
+            2
+          ],
+          "rot": 230,
+          "hat": 16777215
+        },
+        {
+          "type": "city",
+          "count": 30,
+          "area": [
+            260,
+            260
+          ],
+          "clear": 45,
+          "max_h": 40
+        }
+      ]
+    },
+    {
+      "text": "Ada lima penyebab yang paling sering terjadi, dan semuanya bisa dicegah.",
+      "headline": [
+        {
+          "text": "BETON",
+          "style": "big"
+        },
+        {
+          "text": "RETAK",
+          "style": "accent"
+        },
+        {
+          "text": "5 penyebab & cara mencegah",
+          "style": "small"
+        }
+      ],
+      "headline_y": 190,
+      "world": "city",
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          3.5,
+          0
+        ],
+        "dist": 34,
+        "height": 14,
+        "angle": 30,
+        "sweep": 35
+      },
+      "shadow_size": 30,
+      "objects": [
+        {
+          "type": "slab",
+          "w": 20,
+          "d": 15,
+          "h": 4,
+          "beam_spacing": 5,
+          "filled": 1,
+          "show_rebar": false,
+          "cured": true
+        },
+        {
+          "type": "cracks",
+          "pos": [
+            0,
+            4.13,
+            0
+          ],
+          "w": 20,
+          "d": 15,
+          "count": 10
+        },
+        {
+          "type": "city",
+          "count": 30,
+          "area": [
+            260,
+            260
+          ],
+          "clear": 45,
+          "max_h": 40
+        }
+      ]
+    },
+    {
+      "text": "Pertama, susut plastis. Saat panas terik dan berangin, air di permukaan menguap terlalu cepat. Lalu muncul retak rambut, di jam-jam pertama.",
+      "headline": [
+        {
+          "text": "1. SUSUT PLASTIS",
+          "style": "label"
+        },
+        {
+          "text": "terik + angin → air menguap terlalu cepat",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "city",
+      "time": "golden",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          4.5,
+          0
+        ],
+        "dist": 18,
+        "height": 8,
+        "angle": 30,
+        "sweep": 10
+      },
+      "shadow_size": 25,
+      "objects": [
+        {
+          "type": "slab",
+          "w": 20,
+          "d": 15,
+          "h": 4,
+          "beam_spacing": 5,
+          "filled": 1,
+          "show_rebar": false
+        },
+        {
+          "type": "evap",
+          "pos": [
+            0,
+            4.13,
+            0
+          ],
+          "w": 18,
+          "d": 13,
+          "count": 50
+        },
+        {
+          "type": "cracks",
+          "pos": [
+            0,
+            4.13,
+            0
+          ],
+          "w": 20,
+          "d": 15,
+          "anim": "grow",
+          "count": 12,
+          "start": 0.35,
+          "width": 0.04
+        },
+        {
+          "type": "city",
+          "count": 30,
+          "area": [
+            260,
+            260
+          ],
+          "clear": 45,
+          "max_h": 40
+        }
+      ]
+    },
+    {
+      "text": "Kedua, adukan kebanyakan air. Memang lebih encer dan gampang dituang, tapi susutnya makin besar dan betonnya lebih lemah.",
+      "headline": [
+        {
+          "text": "2. KEBANYAKAN AIR",
+          "style": "label"
+        },
+        {
+          "text": "encer = susut besar + beton lemah",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "city",
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          -4,
+          3,
+          8
+        ],
+        "dist": 26,
+        "height": 8,
+        "angle": -25,
+        "sweep": 25
+      },
+      "shadow_size": 30,
+      "objects": [
+        {
+          "type": "slab",
+          "w": 20,
+          "d": 15,
+          "h": 4,
+          "beam_spacing": 5,
+          "filled": 0,
+          "show_rebar": false,
+          "anim": "pour",
+          "progress": [
+            0.2,
+            0.6
+          ]
+        },
+        {
+          "type": "pump_truck",
+          "pos": [
+            2,
+            0,
+            14
+          ],
+          "reach": [
+            -6,
+            4.3,
+            -14
+          ]
+        },
+        {
+          "type": "mixer_truck",
+          "pos": [
+            -11,
+            0,
+            14
+          ],
+          "rot": 180,
+          "anim": "pour"
+        },
+        {
+          "type": "drum",
+          "pos": [
+            -6,
+            0,
+            10
+          ]
+        },
+        {
+          "type": "zone",
+          "pos": [
+            -6,
+            0,
+            10
+          ],
+          "w": 2,
+          "d": 2,
+          "anim": "pulse",
+          "color": 3058943
+        },
+        {
+          "type": "label",
+          "pos": [
+            -6,
+            2.3,
+            10
+          ],
+          "text": "+ AIR",
+          "size": 0.7,
+          "color": "#7cc4ff"
+        },
+        {
+          "type": "city",
+          "count": 30,
+          "area": [
+            260,
+            260
+          ],
+          "clear": 45,
+          "max_h": 40
+        }
+      ]
+    },
+    {
+      "text": "Ketiga, tidak dirawat. Beton butuh air untuk mengeras. Kalau dibiarkan kering di bawah matahari, permukaannya retak.",
+      "headline": [
+        {
+          "text": "3. TIDAK DI-CURING",
+          "style": "label"
+        },
+        {
+          "text": "beton kering terlalu cepat",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "city",
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          4.2,
+          0
+        ],
+        "dist": 20,
+        "height": 9,
+        "angle": 50,
+        "sweep": 25
+      },
+      "shadow_size": 25,
+      "objects": [
+        {
+          "type": "slab",
+          "w": 20,
+          "d": 15,
+          "h": 4,
+          "beam_spacing": 5,
+          "filled": 1,
+          "show_rebar": false,
+          "cured": true
+        },
+        {
+          "type": "cracks",
+          "pos": [
+            0,
+            4.13,
+            0
+          ],
+          "w": 20,
+          "d": 15,
+          "anim": "grow",
+          "count": 18,
+          "seed": 7
+        },
+        {
+          "type": "city",
+          "count": 30,
+          "area": [
+            260,
+            260
+          ],
+          "clear": 45,
+          "max_h": 40
+        }
+      ]
+    },
+    {
+      "text": "Keempat, bekisting dan perancah dibongkar terlalu cepat. Betonnya belum cukup kuat menahan beratnya sendiri.",
+      "headline": [
+        {
+          "text": "4. BONGKAR TERLALU CEPAT",
+          "style": "label"
+        },
+        {
+          "text": "beton belum kuat menahan bebannya",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "city",
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          2.5,
+          3.3,
+          0
+        ],
+        "dist": 12,
+        "height": -1.6,
+        "angle": 60,
+        "sweep": 10
+      },
+      "shadow_size": 25,
+      "objects": [
+        {
+          "type": "slab",
+          "w": 20,
+          "d": 15,
+          "h": 4,
+          "beam_spacing": 5,
+          "filled": 1,
+          "show_rebar": false,
+          "cured": true,
+          "props": false
+        },
+        {
+          "type": "cracks",
+          "pos": [
+            0,
+            3.98,
+            0
+          ],
+          "w": 20,
+          "d": 15,
+          "count": 10,
+          "anim": "grow",
+          "seed": 12,
+          "width": 0.08
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            2.4,
+            1
+          ],
+          "text": "PERANCAH DIBONGKAR",
+          "size": 0.45,
+          "color": "#ff5a4a",
+          "show_at": 0.2
+        },
+        {
+          "type": "city",
+          "count": 30,
+          "area": [
+            260,
+            260
+          ],
+          "clear": 45,
+          "max_h": 40
+        }
+      ]
+    },
+    {
+      "text": "Kelima, lantai luas tanpa nat potong. Beton menyusut ke segala arah, lalu retak di sembarang tempat.",
+      "headline": [
+        {
+          "text": "5. TANPA NAT POTONG",
+          "style": "label"
+        },
+        {
+          "text": "lantai luas → retak acak",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          0.6,
+          0
+        ],
+        "dist": 32,
+        "height": 18,
+        "angle": 25,
+        "sweep": 25
+      },
+      "shadow_size": 30,
+      "objects": [
+        {
+          "type": "slab",
+          "w": 30,
+          "d": 20,
+          "h": 0.5,
+          "beam_spacing": 10,
+          "filled": 1,
+          "show_rebar": false,
+          "cured": true
+        },
+        {
+          "type": "cracks",
+          "pos": [
+            0,
+            0.62,
+            0
+          ],
+          "w": 30,
+          "d": 20,
+          "count": 20,
+          "anim": "grow",
+          "seed": 5,
+          "max_len": 16
+        }
+      ]
+    },
+    {
+      "text": "Cara mencegahnya. Pakai air sesuai takaran, hindari mengecor saat terik, dan pasang penahan angin kalau perlu.",
+      "headline": [
+        {
+          "text": "CARA MENCEGAH",
+          "style": "label"
+        },
+        {
+          "text": "air sesuai takaran · hindari terik · penahan angin",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "city",
+      "time": "dusk",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          -2,
+          3,
+          6
+        ],
+        "dist": 28,
+        "height": 9,
+        "angle": -20,
+        "sweep": 25
+      },
+      "shadow_size": 30,
+      "objects": [
+        {
+          "type": "slab",
+          "w": 20,
+          "d": 15,
+          "h": 4,
+          "beam_spacing": 5,
+          "filled": 0,
+          "show_rebar": false,
+          "anim": "pour",
+          "progress": [
+            0.3,
+            0.8
+          ]
+        },
+        {
+          "type": "pump_truck",
+          "pos": [
+            2,
+            0,
+            14
+          ],
+          "reach": [
+            -6,
+            4.3,
+            -14
+          ]
+        },
+        {
+          "type": "mixer_truck",
+          "pos": [
+            -11,
+            0,
+            14
+          ],
+          "rot": 180,
+          "anim": "pour"
+        },
+        {
+          "type": "city",
+          "count": 30,
+          "area": [
+            260,
+            260
+          ],
+          "clear": 45,
+          "max_h": 40
+        }
+      ]
+    },
+    {
+      "text": "Setelah dicor, lakukan curing minimal tujuh hari. Siram rutin, atau tutup dengan karung basah atau plastik.",
+      "headline": [
+        {
+          "text": "CURING ≥ 7 HARI",
+          "style": "label"
+        },
+        {
+          "text": "siram · karung basah · plastik",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "city",
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          4.3,
+          0
+        ],
+        "dist": 20,
+        "height": 9,
+        "angle": 40,
+        "sweep": 25
+      },
+      "shadow_size": 25,
+      "objects": [
+        {
+          "type": "slab",
+          "w": 20,
+          "d": 15,
+          "h": 4,
+          "beam_spacing": 5,
+          "filled": 1,
+          "show_rebar": false
+        },
+        {
+          "type": "cover",
+          "pos": [
+            0,
+            4.13,
+            0
+          ],
+          "w": 20,
+          "d": 15,
+          "anim": "unroll",
+          "progress": [
+            0,
+            1
+          ],
+          "end": 0.85
+        },
+        {
+          "type": "worker",
+          "pos": [
+            6,
+            4.16,
+            4
+          ],
+          "rot": 200
+        },
+        {
+          "type": "worker",
+          "pos": [
+            6,
+            4.16,
+            -4
+          ],
+          "rot": 160,
+          "hat": 16777215
+        },
+        {
+          "type": "city",
+          "count": 30,
+          "area": [
+            260,
+            260
+          ],
+          "clear": 45,
+          "max_h": 40
+        }
+      ]
+    },
+    {
+      "text": "Untuk lantai yang luas, buat nat potong tiap beberapa meter, supaya retaknya terarah di garis itu.",
+      "headline": [
+        {
+          "text": "NAT POTONG",
+          "style": "label"
+        },
+        {
+          "text": "retak terarah, bukan acak",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          0.6,
+          0
+        ],
+        "dist": 32,
+        "height": 18,
+        "angle": 25,
+        "sweep": 25
+      },
+      "shadow_size": 30,
+      "objects": [
+        {
+          "type": "slab",
+          "w": 30,
+          "d": 20,
+          "h": 0.5,
+          "beam_spacing": 10,
+          "filled": 1,
+          "show_rebar": false,
+          "cured": true
+        },
+        {
+          "type": "joints",
+          "pos": [
+            0,
+            0.62,
+            0
+          ],
+          "w": 30,
+          "d": 20,
+          "spacing": 4,
+          "anim": "cut",
+          "end": 0.7
+        },
+        {
+          "type": "worker",
+          "pos": [
+            -6,
+            0.62,
+            3
+          ],
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "text": "Retak rambut biasanya hanya di permukaan. Tapi kalau retaknya lebar, atau tembus sampai bawah, segera cek ke ahli struktur.",
+      "headline": [
+        {
+          "text": "PENTING",
+          "style": "label"
+        },
+        {
+          "text": "retak lebar / tembus → cek ahli struktur",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "city",
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          4.2,
+          0
+        ],
+        "dist": 12,
+        "height": 6,
+        "angle": 35,
+        "sweep": 10
+      },
+      "shadow_size": 20,
+      "objects": [
+        {
+          "type": "slab",
+          "w": 20,
+          "d": 15,
+          "h": 4,
+          "beam_spacing": 5,
+          "filled": 1,
+          "show_rebar": false,
+          "cured": true
+        },
+        {
+          "type": "cracks",
+          "pos": [
+            0,
+            4.13,
+            0
+          ],
+          "w": 20,
+          "d": 15,
+          "count": 5,
+          "width": 0.15,
+          "seed": 9,
+          "max_len": 14
+        },
+        {
+          "type": "worker",
+          "pos": [
+            1.5,
+            4.13,
+            2.5
+          ],
+          "rot": 210,
+          "hat": 16777215
+        },
+        {
+          "type": "city",
+          "count": 30,
+          "area": [
+            260,
+            260
+          ],
+          "clear": 45,
+          "max_h": 40
+        }
+      ]
+    },
+    {
+      "text": "Kamu pernah lihat beton retak padahal baru dicor? Tulis di komentar. Dan follow untuk solusi lapangan berikutnya.",
+      "headline": [
+        {
+          "text": "PERNAH LIHAT BETON RETAK?",
+          "style": "statement"
+        },
+        {
+          "text": "TULIS DI KOMENTAR · FOLLOW @ant_proyek",
+          "style": "ref"
+        }
+      ],
+      "headline_y": 230,
+      "world": "city",
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          4,
+          2
+        ],
+        "dist": 26,
+        "height": 6,
+        "angle": 40,
+        "sweep": 35
+      },
+      "shadow_size": 30,
+      "objects": [
+        {
+          "type": "slab",
+          "w": 20,
+          "d": 15,
+          "h": 4,
+          "beam_spacing": 5,
+          "filled": 1,
+          "show_rebar": false
+        },
+        {
+          "type": "cover",
+          "pos": [
+            0,
+            4.13,
+            0
+          ],
+          "w": 20,
+          "d": 15
+        },
+        {
+          "type": "worker",
+          "pos": [
+            4,
+            4.16,
+            4
+          ],
+          "anim": "wave"
+        },
+        {
+          "type": "city",
+          "count": 30,
+          "area": [
+            260,
+            260
+          ],
+          "clear": 45,
+          "max_h": 40
+        }
+      ]
+    }
+  ],
+  "caption": "Baru kemarin dicor, hari ini sudah retak? 😱 Ini 5 penyebabnya:\n\n1️⃣ Susut plastis: terik + angin bikin air di permukaan menguap terlalu cepat\n2️⃣ Adukan kebanyakan air: encer = susut besar + beton lemah\n3️⃣ Tidak di-curing: beton kering terlalu cepat\n4️⃣ Bekisting/perancah dibongkar terlalu cepat\n5️⃣ Lantai luas tanpa nat potong: retak acak\n\n✅ Cara mencegah:\n• Air sesuai takaran, hindari ngecor saat terik, pasang penahan angin\n• Curing minimal 7 hari: siram rutin / tutup karung basah / plastik\n• Lantai luas: buat nat potong tiap beberapa meter\n\n⚠️ Retak rambut biasanya cuma di permukaan. Kalau retaknya lebar atau tembus, segera cek ke ahli struktur.\n\nKamu pernah lihat beton retak padahal baru dicor? Tulis di komentar 👇\n🔔 Follow @ant_proyek untuk Solusi Lapangan berikutnya!\n\n#beton #betonretak #pengecoran #solusilapangan #konstruksi",
+  "youtube_title": "Kenapa Beton Retak Padahal Baru Dicor? 5 Penyebab & Cara Mencegah #shorts",
+  "youtube_tags": [
+    "beton retak",
+    "retak rambut",
+    "curing beton",
+    "susut plastis",
+    "pengecoran",
+    "nat potong",
+    "solusi lapangan",
+    "konstruksi"
+  ]
+}
