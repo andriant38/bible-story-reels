@@ -1,0 +1,772 @@
+{
+  "slug": "peledakan-tambang-slow-motion",
+  "title": "Peledakan Tambang dalam Slow Motion",
+  "topic": "tambang",
+  "series": "FAKTA TAMBANG #1",
+  "scenes": [
+    {
+      "text": "Satu detik. Ribuan ton batu terangkat sekaligus.",
+      "headline": [
+        {
+          "text": "LEDAKAN TAMBANG",
+          "style": "hook"
+        },
+        {
+          "text": "DALAM SLOW MOTION",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 280,
+      "time": "golden",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -16,
+          -142
+        ],
+        "dist": 70,
+        "height": 14,
+        "angle": 15,
+        "sweep": 8,
+        "shake": 0.5,
+        "shake_at": 0.2
+      },
+      "shadow_size": 90,
+      "objects": [
+        {
+          "type": "blast",
+          "pos": [
+            0,
+            -24,
+            -146
+          ],
+          "rot": -90,
+          "cols": 8,
+          "rows": 3,
+          "spacing": 3,
+          "seq": 0.06,
+          "count": 320,
+          "size": 1.2,
+          "push": 5,
+          "at": 0.12,
+          "slowmo": 0.35,
+          "hole_state": "stemmed"
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Kenapa batu di tambang harus diledakkan? Dan bagaimana caranya supaya aman?",
+      "headline": [
+        {
+          "text": "PELEDAKAN",
+          "style": "big"
+        },
+        {
+          "text": "TAMBANG",
+          "style": "accent"
+        },
+        {
+          "text": "dari bor sampai ledakan",
+          "style": "small"
+        }
+      ],
+      "headline_y": 190,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -30,
+          0
+        ],
+        "dist": 230,
+        "height": 130,
+        "angle": 20,
+        "sweep": 30
+      },
+      "shadow_size": 220,
+      "objects": [
+        {
+          "type": "blast",
+          "pos": [
+            0,
+            -24,
+            -146
+          ],
+          "rot": -90,
+          "cols": 8,
+          "rows": 3,
+          "spacing": 3,
+          "seq": 0.06,
+          "count": 320,
+          "size": 1.2,
+          "push": 5,
+          "at": 2,
+          "hole_state": "stemmed"
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:200",
+          "to": "pit:3:250",
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Batuan keras terlalu kuat untuk langsung digali excavator. Jadi harus dipecah dulu.",
+      "headline": [
+        {
+          "text": "KENAPA DILEDAKKAN?",
+          "style": "label"
+        },
+        {
+          "text": "batu terlalu keras untuk langsung digali",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          -4,
+          -19,
+          -142
+        ],
+        "dist": 34,
+        "height": 6,
+        "angle": 20,
+        "sweep": 25
+      },
+      "shadow_size": 40,
+      "objects": [
+        {
+          "type": "excavator",
+          "pos": [
+            -4,
+            -24,
+            -142
+          ],
+          "rot": 90,
+          "scale": 2.2,
+          "anim": "dig",
+          "period": 5
+        },
+        {
+          "type": "label",
+          "pos": [
+            -4,
+            -11,
+            -142
+          ],
+          "text": "TERLALU KERAS!",
+          "size": 2,
+          "color": "#ff5a4a",
+          "show_at": 0.4
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Pertama, alat bor membuat lubang-lubang dengan pola yang sudah dihitung. Jarak dan kedalamannya dirancang.",
+      "headline": [
+        {
+          "text": "1. PENGEBORAN",
+          "style": "label"
+        },
+        {
+          "text": "lubang dengan pola terukur",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -21,
+          -146
+        ],
+        "dist": 34,
+        "height": 16,
+        "angle": 160,
+        "sweep": 30
+      },
+      "shadow_size": 40,
+      "objects": [
+        {
+          "type": "blast",
+          "pos": [
+            0,
+            -24,
+            -146
+          ],
+          "rot": -90,
+          "cols": 8,
+          "rows": 3,
+          "spacing": 3,
+          "seq": 0.06,
+          "count": 320,
+          "size": 1.2,
+          "push": 5,
+          "at": 2,
+          "hole_state": "open",
+          "wires": false
+        },
+        {
+          "type": "drill_rig",
+          "pos": [
+            -14,
+            -24,
+            -148
+          ],
+          "rot": 0,
+          "anim": "drill"
+        },
+        {
+          "type": "worker",
+          "pos": [
+            -9,
+            -24,
+            -142
+          ],
+          "rot": 200
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Kedua, lubang diisi bahan peledak. Biasanya ANFO, campuran amonium nitrat dan solar.",
+      "subtitle": "2. Lubang diisi bahan peledak, biasanya ANFO: campuran amonium nitrat + solar.",
+      "headline": [
+        {
+          "text": "2. PENGISIAN",
+          "style": "label"
+        },
+        {
+          "text": "ANFO = amonium nitrat + solar",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -21,
+          -146
+        ],
+        "dist": 30,
+        "height": 14,
+        "angle": 150,
+        "sweep": 30
+      },
+      "shadow_size": 40,
+      "objects": [
+        {
+          "type": "blast",
+          "pos": [
+            0,
+            -24,
+            -146
+          ],
+          "rot": -90,
+          "cols": 8,
+          "rows": 3,
+          "spacing": 3,
+          "seq": 0.06,
+          "count": 320,
+          "size": 1.2,
+          "push": 5,
+          "at": 2,
+          "hole_state": "charged",
+          "wires": false
+        },
+        {
+          "type": "sprayer",
+          "pos": [
+            -16,
+            -24,
+            -151
+          ],
+          "to": [
+            12,
+            -24,
+            -151
+          ],
+          "anim": "idle",
+          "color": 15790320,
+          "cab": 13775914
+        },
+        {
+          "type": "worker",
+          "pos": [
+            -3,
+            -24,
+            -142
+          ],
+          "rot": 180
+        },
+        {
+          "type": "worker",
+          "pos": [
+            3,
+            -24,
+            -142
+          ],
+          "rot": 180,
+          "hat": 16777215
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Bagian atas lubang ditutup kerikil. Namanya stemming. Supaya energinya mendorong batu, bukan menyembur ke udara.",
+      "headline": [
+        {
+          "text": "3. STEMMING",
+          "style": "label"
+        },
+        {
+          "text": "ditutup kerikil, energi ke batuan",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -23,
+          -146
+        ],
+        "dist": 18,
+        "height": 10,
+        "angle": 140,
+        "sweep": 10
+      },
+      "shadow_size": 30,
+      "objects": [
+        {
+          "type": "blast",
+          "pos": [
+            0,
+            -24,
+            -146
+          ],
+          "rot": -90,
+          "cols": 8,
+          "rows": 3,
+          "spacing": 3,
+          "seq": 0.06,
+          "count": 320,
+          "size": 1.2,
+          "push": 5,
+          "at": 2,
+          "hole_state": "stemmed"
+        },
+        {
+          "type": "worker",
+          "pos": [
+            -2,
+            -24,
+            -141.5
+          ],
+          "rot": 180
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Sebelum diledakkan, area dikosongkan sampai radius ratusan meter. Sirene dibunyikan, dan hanya juru ledak bersertifikat yang boleh memicu.",
+      "headline": [
+        {
+          "text": "4. AMANKAN AREA",
+          "style": "label"
+        },
+        {
+          "text": "radius ratusan meter · sirene · juru ledak",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "rise",
+        "target": [
+          0,
+          -24,
+          -126
+        ],
+        "dist": 120,
+        "height": 90,
+        "angle": 180,
+        "sweep": 10,
+        "height_from": 30
+      },
+      "shadow_size": 150,
+      "objects": [
+        {
+          "type": "blast",
+          "pos": [
+            0,
+            -24,
+            -146
+          ],
+          "rot": -90,
+          "cols": 8,
+          "rows": 3,
+          "spacing": 3,
+          "seq": 0.06,
+          "count": 320,
+          "size": 1.2,
+          "push": 5,
+          "at": 2,
+          "hole_state": "stemmed"
+        },
+        {
+          "type": "zone",
+          "pos": [
+            0,
+            -23.8,
+            -136
+          ],
+          "w": 90,
+          "d": 60,
+          "anim": "pulse"
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            1,
+            -136
+          ],
+          "text": "ZONA BAHAYA",
+          "size": 7,
+          "color": "#ff5a4a"
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Rahasianya ada di sini. Lubang tidak meledak bersamaan. Ada jeda milidetik antar lubang, supaya batu terdorong berurutan dan getarannya lebih kecil.",
+      "headline": [
+        {
+          "text": "RAHASIANYA: JEDA MILIDETIK",
+          "style": "label"
+        },
+        {
+          "text": "meledak berurutan, getaran lebih kecil",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -19,
+          -142
+        ],
+        "dist": 48,
+        "height": 16,
+        "angle": 25,
+        "sweep": 8
+      },
+      "shadow_size": 60,
+      "objects": [
+        {
+          "type": "blast",
+          "pos": [
+            0,
+            -24,
+            -146
+          ],
+          "rot": -90,
+          "cols": 8,
+          "rows": 3,
+          "spacing": 3,
+          "seq": 0.06,
+          "count": 320,
+          "size": 1.2,
+          "push": 5,
+          "at": 0.15,
+          "slowmo": 0.12,
+          "hole_state": "stemmed"
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Dalam gerakan lambat, terlihat batu terangkat, pecah, lalu jatuh dalam ukuran yang pas untuk digali.",
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -15,
+          -140
+        ],
+        "dist": 62,
+        "height": 8,
+        "angle": -10,
+        "sweep": 25,
+        "shake": 0.35,
+        "shake_at": 0.1
+      },
+      "shadow_size": 90,
+      "objects": [
+        {
+          "type": "blast",
+          "pos": [
+            0,
+            -24,
+            -146
+          ],
+          "rot": -90,
+          "cols": 8,
+          "rows": 3,
+          "spacing": 3,
+          "seq": 0.06,
+          "count": 320,
+          "size": 1.2,
+          "push": 5,
+          "at": 0.05,
+          "slowmo": 0.3,
+          "hole_state": "stemmed"
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Setelah debu turun dan area dinyatakan aman, excavator langsung memuat batu ke truk.",
+      "headline": [
+        {
+          "text": "SETELAH LEDAKAN",
+          "style": "label"
+        },
+        {
+          "text": "area aman → muat ke truk",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -20,
+          -130
+        ],
+        "dist": 40,
+        "height": 12,
+        "angle": 30,
+        "sweep": 25
+      },
+      "shadow_size": 40,
+      "objects": [
+        {
+          "type": "ore_pile",
+          "pos": [
+            0,
+            -24,
+            -136
+          ],
+          "radius": 10,
+          "h": 5,
+          "color": 8945254,
+          "seed": 13
+        },
+        {
+          "type": "excavator",
+          "pos": [
+            -6,
+            -24,
+            -128
+          ],
+          "rot": 90,
+          "scale": 2.2,
+          "anim": "load",
+          "swing": 90
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            4,
+            -24,
+            -124
+          ],
+          "rot": 0,
+          "loaded": true
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Kamu pernah lihat langsung peledakan tambang? Ceritakan di komentar. Dan follow untuk fakta tambang berikutnya.",
+      "headline": [
+        {
+          "text": "PERNAH LIHAT LANGSUNG?",
+          "style": "statement"
+        },
+        {
+          "text": "CERITAKAN DI KOMENTAR · FOLLOW @ant_proyek",
+          "style": "ref"
+        }
+      ],
+      "headline_y": 230,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -16,
+          -138
+        ],
+        "dist": 78,
+        "height": 18,
+        "angle": 20,
+        "sweep": 20
+      },
+      "shadow_size": 90,
+      "objects": [
+        {
+          "type": "blast",
+          "pos": [
+            0,
+            -24,
+            -146
+          ],
+          "rot": -90,
+          "cols": 8,
+          "rows": 3,
+          "spacing": 3,
+          "seq": 0.06,
+          "count": 320,
+          "size": 1.2,
+          "push": 5,
+          "at": 0.25,
+          "slowmo": 0.35,
+          "hole_state": "stemmed"
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": "rock"
+    }
+  ],
+  "caption": "Satu detik, ribuan ton batu terangkat sekaligus 💥 Ini proses peledakan tambang dalam slow motion!\n\nKenapa diledakkan? Batuan keras terlalu kuat untuk langsung digali excavator.\n\nProsesnya:\n1️⃣ Pengeboran: lubang dengan pola & kedalaman yang dihitung\n2️⃣ Pengisian: bahan peledak, biasanya ANFO (amonium nitrat + solar)\n3️⃣ Stemming: atas lubang ditutup kerikil supaya energi mendorong batu\n4️⃣ Amankan area: radius ratusan meter, sirene, juru ledak bersertifikat\n\n⏱️ Rahasianya: lubang meledak berurutan dengan jeda milidetik, jadi batu terdorong teratur & getaran lebih kecil.\n\nKamu pernah lihat langsung peledakan tambang? Ceritakan di komentar 👇\n🔔 Follow @ant_proyek untuk Fakta Tambang berikutnya!\n\n#tambang #peledakan #blasting #faktatambang #mining",
+  "youtube_title": "Peledakan Tambang dalam Slow Motion: Begini Prosesnya #shorts",
+  "youtube_tags": [
+    "peledakan tambang",
+    "blasting",
+    "slow motion",
+    "ANFO",
+    "tambang terbuka",
+    "juru ledak",
+    "fakta tambang",
+    "mining"
+  ]
+}

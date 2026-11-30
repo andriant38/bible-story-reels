@@ -419,39 +419,56 @@ F.tbm = (s, ctx) => {
 };
 
 F.blast = (s) => {
-  const g = new THREE.Group(); const r = rng(s.seed ?? 7); const n = s.count ?? 160, sz = s.size ?? 1;
+  // bench blast. Holes on a grid (cols × rows, spacing sp); each hole fires `seq` seconds after the previous (row by row from +x),
+  // throwing its share of rocks and dust. slowmo: time factor (true = 0.3). at: moment (0..1 of scene; >1 = never, holes only).
+  // hole_state: 'open' | 'charged' (orange top) | 'stemmed' (gravel top)
+  const g = new THREE.Group(); const r = rng(s.seed ?? 7); const n = s.count ?? 220, sz = s.size ?? 1;
+  const cols = s.cols ?? 6, rows = s.rows ?? 2, sp = (s.spacing ?? 2.8) * sz, seq = s.seq ?? 0.0;
+  const slow = s.slowmo === true ? 0.3 : (s.slowmo || 1);
+  const holes = [];
+  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+    const x = (i - (cols - 1) / 2) * sp, z = (j - (rows - 1) / 2) * sp * 1.3;
+    const hg = new THREE.Group(); hg.position.set(x, 0, z); g.add(hg);
+    hg.add(cyl(0.22 * sz, 0.22 * sz, 0.06, mat(0x1a1a1a), 12));
+    const st = s.hole_state ?? 'open';
+    if (st === 'charged') { const c = cyl(0.2 * sz, 0.2 * sz, 0.1, mat(0xff7a1a, { emissive: 0x662200 }), 12); c.position.y = 0.05; hg.add(c); }
+    if (st === 'stemmed') { const c = mesh(new THREE.ConeGeometry(0.4 * sz, 0.3 * sz, 8), mat(0x9a948a, { flat: true })); c.position.y = 0.15 * sz; hg.add(c); }
+    // wire between holes (detonating line)
+    if (s.wires !== false && i < cols - 1) { const w = box(sp, 0.03, 0.03, mat(0xffd000, { emissive: 0x554400 }), sp / 2, 0.05, 0); hg.add(w); }
+    holes.push({ hg, x, z, order: (cols - 1 - i) + j * cols * 0.35 });
+  }
   const rocks = new THREE.InstancedMesh(new THREE.DodecahedronGeometry(0.6 * sz, 0), mat(s.rock ?? 0x7d6a58, { flat: true }), n);
   rocks.castShadow = true; g.add(rocks);
-  const vel = []; for (let i = 0; i < n; i++) { const a = r() * Math.PI * 2, up = 8 + r() * 18; const out = 4 + r() * 12; vel.push([Math.cos(a) * out * (s.dir_x ?? 1) + (s.push ?? 6), up, Math.sin(a) * out, r() * 5, r()]); }
+  const vel = []; for (let i = 0; i < n; i++) { const h = holes[i % holes.length]; const a = r() * Math.PI * 2, up = 6 + r() * 16; const out = 2 + r() * 8; vel.push([Math.cos(a) * out * 0.6 + (s.push ?? 6), up, Math.sin(a) * out * 0.6, r() * 5, r(), h]); }
   const dust = []; const dm = new THREE.MeshStandardMaterial({ color: s.dust ?? 0xb59d80, transparent: true, opacity: 0.8, roughness: 1, depthWrite: false });
-  for (let i = 0; i < 26; i++) { const d = new THREE.Mesh(new THREE.IcosahedronGeometry(1, 1), dm.clone()); d.userData = { x: (r() - 0.5) * 18 * sz, z: (r() - 0.5) * 10 * sz, sp: 0.6 + r(), up: 0.3 + r() * 1.2 }; g.add(d); dust.push(d); }
-  const flash = new THREE.PointLight(0xffaa55, 0, 60 * sz, 1.5); flash.position.y = 4; g.add(flash);
+  holes.forEach((h) => { for (let k = 0; k < 3; k++) { const d = new THREE.Mesh(new THREE.IcosahedronGeometry(1, 1), dm.clone()); d.userData = { h, dx: (r() - 0.5) * 2, sp: 0.6 + r(), up: 0.3 + r() * 1.2 }; g.add(d); dust.push(d); } });
+  const fires = holes.map((h) => { const f = new THREE.Mesh(new THREE.SphereGeometry(0.9 * sz, 12, 8), new THREE.MeshBasicMaterial({ color: 0xffb347, transparent: true, opacity: 0.9 })); f.position.set(h.x, 0.6 * sz, h.z); f.visible = false; g.add(f); return f; });
+  const flash = new THREE.PointLight(0xffaa55, 0, 80 * sz, 1.5); flash.position.y = 4; g.add(flash);
   const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler();
-  const holes = []; for (let i = 0; i < 12; i++) { const h = cyl(0.25, 0.25, 0.1, mat(0x222222)); h.position.set(-7 * sz + (i % 6) * 2.8 * sz, 0.05, (Math.floor(i / 6) - 0.5) * 4 * sz); g.add(h); holes.push(h); }
   return {
     group: g, update(p, t) {
-      const t0 = (s.at ?? 0.3) * ctx_dur(); const tt = t - t0;
-      holes.forEach((h) => (h.visible = tt < 0));
+      const t0 = (s.at ?? 0.3) * ctx_dur(); const T = (t - t0) * slow; // blast-time (slowed)
+      const fireT = (h) => h.order * seq;
+      holes.forEach((h, i) => { const tt = T - fireT(h); h.hg.visible = tt < 0; const f = fires[i]; f.visible = tt >= 0 && tt < 0.25; if (f.visible) { f.scale.setScalar(0.5 + tt * 8); f.material.opacity = 0.9 * (1 - tt / 0.25); } });
       for (let i = 0; i < n; i++) {
-        const [vx, vy, vz, spin, dl] = vel[i];
+        const [vx, vy, vz, spin, dl, h] = vel[i]; const tt = T - fireT(h) - dl * 0.06;
         if (tt < 0) { m4.makeScale(0.0001, 0.0001, 0.0001); }
         else {
-          const ts = Math.max(0, tt - dl * 0.15) * (s.slowmo ? 0.45 : 1);
-          let y = vy * ts - 4.9 * ts * ts; let k = 1; if (y < 0) { y = 0; k = 0; }
-          const tl = k ? ts : Math.max(vy / 4.9, 0);
+          let y = vy * tt - 4.9 * tt * tt; let k = 1; if (y < 0) { y = 0; k = 0; }
+          const tl = k ? tt : Math.max(vy / 4.9, 0);
           e.set(spin * tl, spin * 0.7 * tl, 0); q.setFromEuler(e);
-          m4.compose(new V3(vx * tl * sz, y * sz + 0.5, vz * tl * sz), q, new V3(1, 1, 1).multiplyScalar(0.5 + vel[i][4]));
+          m4.compose(new V3(h.x + vx * tl * sz, y * sz + 0.5, h.z + vz * tl * sz), q, new V3(1, 1, 1).multiplyScalar(0.5 + dl));
         }
         rocks.setMatrixAt(i, m4);
       }
       rocks.instanceMatrix.needsUpdate = true;
       dust.forEach((d) => {
-        const u = d.userData; if (tt < 0) { d.visible = false; return; } d.visible = true;
-        const k = 1 - Math.exp(-tt * 0.9 * u.sp * (s.slowmo ? 0.5 : 1));
-        const sc = (1.5 + 9 * k) * sz; d.scale.setScalar(sc); d.position.set(u.x * (0.5 + k), sc * 0.6 + u.up * k * 10 * sz, u.z * (0.5 + k));
-        d.material.opacity = 0.85 * Math.exp(-tt * 0.12);
+        const u = d.userData; const tt = T - fireT(u.h); if (tt < 0) { d.visible = false; return; } d.visible = true;
+        const k = 1 - Math.exp(-tt * 1.4 * u.sp);
+        const sc = (1.2 + 5 * k) * sz; d.scale.setScalar(sc); d.position.set(u.h.x + u.dx + k * 3 * sz, sc * 0.6 + u.up * k * 8 * sz, u.h.z);
+        d.material.opacity = 0.85 * Math.exp(-tt * 0.15);
       });
-      flash.intensity = tt >= 0 ? 4000 * sz * Math.exp(-tt * 6) : 0;
+      const first = Math.max(0, T); flash.intensity = T >= 0 ? 3000 * sz * Math.exp(-((T % Math.max(seq, 0.05)) * 10)) * (T < holes.length * seq + 0.3 ? 1 : 0) : 0;
     },
   };
 };
@@ -1104,6 +1121,23 @@ F.joints = (s) => {
   for (let x = -w / 2 + sp; x < w / 2 - 0.1; x += sp) { const l = box(0.05, 0.012, d, m, x, 0.006, 0); l.castShadow = false; g.add(l); lines.push(l); }
   for (let z = -d / 2 + sp; z < d / 2 - 0.1; z += sp) { const l = box(w, 0.012, 0.05, m, 0, 0.006, z); l.castShadow = false; g.add(l); lines.push(l); }
   return { group: g, update(p) { lines.forEach((l, i) => { const q = s.anim === 'cut' ? clamp(p * lines.length * 1.2 - i) : 1; l.visible = q > 0; if (l.geometry.parameters.depth > l.geometry.parameters.width) l.scale.z = Math.max(q, 0.01); else l.scale.x = Math.max(q, 0.01); }); } };
+};
+
+F.drill_rig = (s) => {
+  // blasthole drill rig: crawler, cab, tall mast with rotating drill rod. anim: drill (rod goes down & spins)
+  const g = new THREE.Group(); const yel = mat(s.color ?? C.cat, { rough: 0.45 }); const dk = mat(C.dark);
+  for (const z of [-1.2, 1.2]) g.add(box(5, 0.9, 0.8, dk, 0, 0.45, z));
+  g.add(box(4.2, 1.4, 2.8, yel, -0.3, 1.6, 0)); g.add(box(1.6, 1.6, 1.4, yel, -1.6, 3.0, 0.6));
+  g.add(box(0.05, 1.0, 1.1, mat(C.glass, { rough: 0.1 }), -0.78, 3.1, 0.6));
+  const mastH = s.mast ?? 12; const mast = box(0.6, mastH, 0.6, yel, 2.2, 1.4 + mastH / 2, 0); g.add(mast);
+  const rod = cyl(0.12, 0.12, mastH, mat(C.steel, { metal: 0.7, rough: 0.3 }), 10); rod.position.set(2.75, 1.4 + mastH / 2, 0); g.add(rod);
+  const head = box(0.8, 0.8, 0.8, dk, 2.75, 1.4 + mastH, 0); g.add(head);
+  const dust = []; for (let k = 0; k < 6; k++) { const m = new THREE.Mesh(new THREE.IcosahedronGeometry(0.4, 1), new THREE.MeshStandardMaterial({ color: 0xc8b49a, transparent: true, opacity: 0.5, depthWrite: false })); m.userData.k = k; g.add(m); dust.push(m); }
+  return { group: g, update(p, t) {
+    const on = s.anim === 'drill'; const down = on ? (Math.sin(t * 0.8) * 0.5 + 0.5) * 2.5 : 0;
+    rod.position.y = 1.4 + mastH / 2 - down; head.position.y = 1.4 + mastH - down; rod.rotation.y = on ? t * 12 : 0;
+    dust.forEach((m) => { const ph = (t * 0.6 + m.userData.k / 6) % 1; m.visible = on; m.position.set(2.75 + ph * 2, 0.3 + ph * 2.5, (m.userData.k % 3 - 1) * 0.5); m.scale.setScalar(0.5 + ph * 2); m.material.opacity = 0.5 * (1 - ph); });
+  } };
 };
 
 // ---------------------------------------------------------------- worlds
