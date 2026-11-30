@@ -1,0 +1,370 @@
+{
+  "slug": "lazarus-dibangkitkan",
+  "title": "Lazarus Dibangkitkan",
+  "reference": "Yohanes 11",
+  "scenes": [
+    {
+      "text": "Pernah merasa Tuhan datang terlambat? Marta pernah. Saudaranya sudah empat hari di kubur.",
+      "bg": "storm",
+      "terrain": "hill",
+      "camera": "push",
+      "headline_y": 420,
+      "headline": [
+        {
+          "text": "Tuhan datang terlambat?",
+          "style": "hook"
+        },
+        {
+          "text": "4 hari terlambat.",
+          "style": "hook_accent"
+        }
+      ],
+      "elements": [
+        {
+          "type": "tomb",
+          "x": 0.62,
+          "size": 0.7,
+          "open": false
+        },
+        {
+          "type": "person",
+          "x": 0.35,
+          "size": 0.65,
+          "pose": "kneel",
+          "facing": 1
+        }
+      ]
+    },
+    {
+      "text": "Lazarus dari Betania sakit keras. Saudarinya, Marta dan Maria, mengirim kabar kepada Yesus.",
+      "bg": "night",
+      "terrain": "plain",
+      "sun": false,
+      "stars": true,
+      "camera": "pan_right",
+      "headline": [
+        {
+          "text": "LAZARUS",
+          "style": "accent"
+        },
+        {
+          "text": "dibangkitkan",
+          "style": "small"
+        },
+        {
+          "text": "YOHANES 11",
+          "style": "ref"
+        }
+      ],
+      "elements": [
+        {
+          "type": "lying",
+          "x": 0.5,
+          "size": 0.8
+        },
+        {
+          "type": "person",
+          "x": 0.3,
+          "size": 0.7,
+          "pose": "kneel",
+          "facing": 1
+        },
+        {
+          "type": "person",
+          "x": 0.72,
+          "size": 0.7,
+          "pose": "pray",
+          "facing": -1
+        }
+      ]
+    },
+    {
+      "text": "Tetapi Yesus sengaja tinggal dua hari lagi di tempat Ia berada.",
+      "bg": "dawn",
+      "terrain": "sea",
+      "camera": "pan_left",
+      "elements": [
+        {
+          "type": "palm",
+          "x": 0.2,
+          "size": 0.9,
+          "dy": 120
+        },
+        {
+          "type": "person",
+          "x": 0.5,
+          "size": 0.85,
+          "dy": 120
+        },
+        {
+          "type": "person",
+          "x": 0.64,
+          "size": 0.75,
+          "dy": 120,
+          "facing": -1
+        }
+      ]
+    },
+    {
+      "text": "Ketika Yesus tiba, Lazarus sudah empat hari berada di dalam kubur.",
+      "bg": "dusk",
+      "terrain": "mountains",
+      "camera": "push",
+      "elements": [
+        {
+          "type": "tomb",
+          "x": 0.68,
+          "size": 0.85,
+          "open": false
+        },
+        {
+          "type": "person",
+          "x": 0.3,
+          "size": 0.85,
+          "facing": 1
+        }
+      ]
+    },
+    {
+      "text": "Kata Marta: \"Tuhan, sekiranya Engkau ada di sini, saudaraku pasti tidak mati.\"",
+      "bg": "desert",
+      "terrain": "desert",
+      "camera": "pull",
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.38,
+          "size": 0.95,
+          "facing": 1
+        },
+        {
+          "type": "person",
+          "x": 0.6,
+          "size": 0.8,
+          "pose": "kneel",
+          "facing": -1
+        }
+      ]
+    },
+    {
+      "text": "Jawab Yesus: \"Akulah kebangkitan dan hidup.\"",
+      "bg": "dawn",
+      "terrain": "plain",
+      "rays": true,
+      "camera": "push",
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.42,
+          "size": 1.0,
+          "pose": "point",
+          "facing": 1
+        },
+        {
+          "type": "person",
+          "x": 0.62,
+          "size": 0.8,
+          "pose": "kneel",
+          "facing": -1
+        }
+      ]
+    },
+    {
+      "text": "Di depan kubur itu, Yesus menangis.",
+      "bg": "night",
+      "terrain": "plain",
+      "sun": false,
+      "stars": true,
+      "camera": "pull",
+      "elements": [
+        {
+          "type": "tomb",
+          "x": 0.66,
+          "size": 0.8,
+          "open": false
+        },
+        {
+          "type": "person",
+          "x": 0.38,
+          "size": 0.85,
+          "pose": "pray"
+        }
+      ]
+    },
+    {
+      "text": "\"Angkat batu itu!\" Lalu Ia berseru dengan suara keras: \"Lazarus, marilah ke luar!\"",
+      "bg": "storm",
+      "terrain": "mountains",
+      "rays": true,
+      "camera": "push",
+      "elements": [
+        {
+          "type": "tomb",
+          "x": 0.68,
+          "size": 0.85
+        },
+        {
+          "type": "person",
+          "x": 0.3,
+          "size": 1.0,
+          "pose": "arms_up",
+          "facing": 1
+        }
+      ]
+    },
+    {
+      "text": "Orang yang telah mati itu keluar, kaki dan tangannya masih terikat kain kapan.",
+      "bg": "golden",
+      "terrain": "valley",
+      "rays": true,
+      "camera": "pull",
+      "elements": [
+        {
+          "type": "tomb",
+          "x": 0.78,
+          "size": 0.75
+        },
+        {
+          "type": "person",
+          "x": 0.55,
+          "size": 0.85,
+          "facing": -1
+        },
+        {
+          "type": "person",
+          "x": 0.25,
+          "size": 0.75,
+          "pose": "praise"
+        }
+      ]
+    },
+    {
+      "text": "Yesus tahu Ia akan membangkitkan Lazarus. Namun Ia tetap menangis bersama mereka.",
+      "bg": "night",
+      "terrain": "valley",
+      "sun": false,
+      "stars": true,
+      "camera": "pan_right",
+      "headline_y": 300,
+      "headline": [
+        {
+          "text": "KONTEKSNYA",
+          "style": "label"
+        },
+        {
+          "text": "Yesus ikut menangis bersamamu.",
+          "style": "point"
+        }
+      ],
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.42,
+          "size": 0.85,
+          "pose": "pray"
+        },
+        {
+          "type": "person",
+          "x": 0.58,
+          "size": 0.75,
+          "pose": "kneel",
+          "facing": -1
+        }
+      ]
+    },
+    {
+      "text": "Tuhan tidak pernah terlambat. Waktu-Nya berbeda dengan waktumu.",
+      "bg": "dawn",
+      "terrain": "hill",
+      "rays": true,
+      "camera": "push",
+      "headline_y": 300,
+      "headline": [
+        {
+          "text": "MAKNANYA",
+          "style": "label"
+        },
+        {
+          "text": "Tuhan tidak pernah terlambat.",
+          "style": "point"
+        }
+      ],
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.5,
+          "size": 0.75,
+          "dy": -250,
+          "pose": "arms_up"
+        }
+      ]
+    },
+    {
+      "text": "Hari ini, serahkan satu doa yang kamu anggap sudah terlambat.",
+      "bg": "dusk",
+      "terrain": "sea",
+      "camera": "pan_left",
+      "headline_y": 300,
+      "headline": [
+        {
+          "text": "UNTUK HIDUPMU",
+          "style": "label"
+        },
+        {
+          "text": "Serahkan doa yang \"terlambat\".",
+          "style": "point"
+        }
+      ],
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.45,
+          "size": 0.85,
+          "dy": 120,
+          "pose": "pray"
+        }
+      ]
+    },
+    {
+      "text": "Doa apa yang sedang kamu tunggu jawabannya? Tulis di kolom komentar. Besok: kisah Yunus dan ikan besar. Follow, supaya tidak ketinggalan.",
+      "subtitle": "Doa apa yang sedang kamu tunggu jawabannya? Tulis di kolom komentar. Besok: Yunus dan ikan besar.",
+      "bg": "golden",
+      "terrain": "plain",
+      "rays": true,
+      "camera": "pull",
+      "headline": [
+        {
+          "text": "\"Akulah kebangkitan dan hidup.\"",
+          "style": "statement"
+        },
+        {
+          "text": "Yohanes 11:25",
+          "style": "ref"
+        }
+      ],
+      "elements": [
+        {
+          "type": "tomb",
+          "x": 0.75,
+          "size": 0.7
+        },
+        {
+          "type": "person",
+          "x": 0.42,
+          "size": 0.85,
+          "pose": "arms_up"
+        }
+      ]
+    }
+  ],
+  "caption": "Pernah merasa Tuhan datang terlambat? Marta pernah. Saudaranya sudah empat hari di kubur. ⏳\n\nTuhan tidak pernah terlambat. Waktu-Nya berbeda dengan waktumu. Dan Ia ikut menangis bersamamu.\n\n\"Akulah kebangkitan dan hidup; barangsiapa percaya kepada-Ku, ia akan hidup walaupun ia sudah mati.\" (Yohanes 11:25)\n\nDoa apa yang sedang kamu tunggu jawabannya? Tulis di kolom komentar 👇\n\n📖 Kisah Alkitab harian. Follow untuk kisah berikutnya.\n\n#Lazarus #KisahAlkitab #RenunganHarian #Yohanes11 #MujizatYesus #AyatAlkitab #KristenIndonesia #BibleStory",
+  "youtube_title": "Lazarus Dibangkitkan: Tuhan Tidak Pernah Terlambat #shorts",
+  "youtube_tags": [
+    "Lazarus",
+    "Yohanes 11",
+    "Kisah Alkitab",
+    "Renungan",
+    "Mujizat Yesus",
+    "Kristen"
+  ]
+}
