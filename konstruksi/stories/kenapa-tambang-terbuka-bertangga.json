@@ -1,0 +1,704 @@
+{
+  "slug": "kenapa-tambang-terbuka-bertangga",
+  "title": "Kenapa Tambang Terbuka Bentuknya Bertangga?",
+  "topic": "tambang",
+  "series": "FAKTA TAMBANG #2",
+  "scenes": [
+    {
+      "text": "Kenapa tambang terbuka selalu berbentuk tangga raksasa?",
+      "headline": [
+        {
+          "text": "KENAPA TAMBANG",
+          "style": "hook"
+        },
+        {
+          "text": "BERBENTUK TANGGA?",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 280,
+      "time": "golden",
+      "camera": {
+        "move": "rise",
+        "target": [
+          0,
+          -40,
+          0
+        ],
+        "dist": 230,
+        "height": 140,
+        "angle": 20,
+        "sweep": 30,
+        "height_from": 40
+      },
+      "shadow_size": 220,
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60,
+        "water": true
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Bentuk ini bukan untuk gaya. Setiap anak tangganya punya fungsi.",
+      "headline": [
+        {
+          "text": "FAKTA",
+          "style": "big"
+        },
+        {
+          "text": "TAMBANG #2",
+          "style": "accent"
+        },
+        {
+          "text": "rahasia tambang bertangga",
+          "style": "small"
+        }
+      ],
+      "headline_y": 190,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -35,
+          0
+        ],
+        "dist": 210,
+        "height": 100,
+        "angle": 60,
+        "sweep": 35
+      },
+      "shadow_size": 220,
+      "objects": [],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60,
+        "water": true
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Coba bayangkan kalau dindingnya digali tegak lurus. Tanah dan batu di dinding itu bisa longsor sewaktu-waktu.",
+      "headline": [
+        {
+          "text": "KALAU DINDINGNYA TEGAK?",
+          "style": "label"
+        },
+        {
+          "text": "rawan longsor",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "pit",
+      "pit": {
+        "benches": 1,
+        "bench_h": 45,
+        "berm": 2,
+        "face": 3,
+        "floor_r": 70
+      },
+      "strata": "rock",
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -25,
+          -72
+        ],
+        "dist": 95,
+        "height": 6,
+        "angle": 0,
+        "sweep": 8,
+        "shake": 0.4,
+        "shake_at": 0.6
+      },
+      "shadow_size": 150,
+      "objects": [
+        {
+          "type": "zone",
+          "pos": [
+            0,
+            -44.8,
+            -60
+          ],
+          "w": 60,
+          "d": 25,
+          "anim": "pulse"
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            -8,
+            -74
+          ],
+          "text": "LONGSOR!",
+          "size": 6,
+          "color": "#ff5a4a",
+          "show_at": 0.4
+        },
+        {
+          "type": "blast",
+          "pos": [
+            0,
+            -44,
+            -68
+          ],
+          "rot": -90,
+          "at": 0.55,
+          "cols": 6,
+          "rows": 1,
+          "spacing": 6,
+          "seq": 0,
+          "count": 120,
+          "size": 1.8,
+          "push": 2,
+          "wires": false,
+          "dust": 10521198,
+          "rock": 9142904
+        }
+      ]
+    },
+    {
+      "text": "Karena itu dinding dibuat berjenjang. Tinggi tiap jenjang biasanya sekitar sepuluh sampai lima belas meter, disesuaikan dengan jangkauan alat.",
+      "subtitle": "Karena itu dinding dibuat berjenjang. Tinggi tiap jenjang ±10–15 m, disesuaikan jangkauan alat.",
+      "headline": [
+        {
+          "text": "JENJANG (BENCH)",
+          "style": "label"
+        },
+        {
+          "text": "tinggi ±10–15 m",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -30,
+          -120
+        ],
+        "dist": 52,
+        "height": 4,
+        "angle": 10,
+        "sweep": 8
+      },
+      "shadow_size": 80,
+      "objects": [
+        {
+          "type": "dimension",
+          "pos": [
+            0,
+            -36,
+            -127
+          ],
+          "h": 12,
+          "label": "±12 m",
+          "label_size": 3,
+          "anim": "grow",
+          "thick": 3
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:3:100",
+          "scale": 2.2,
+          "rot": -90
+        },
+        {
+          "type": "label",
+          "pos": [
+            -22,
+            -30,
+            -118
+          ],
+          "text": "JANGKAUAN ALAT",
+          "size": 2.5,
+          "show_at": 0.5
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60,
+        "water": true
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Lantai di tiap tangga disebut berm. Fungsinya menangkap batu yang jatuh, supaya tidak meluncur sampai ke dasar.",
+      "headline": [
+        {
+          "text": "BERM",
+          "style": "label"
+        },
+        {
+          "text": "penangkap batu yang jatuh",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -33,
+          -113
+        ],
+        "dist": 48,
+        "height": 9,
+        "angle": 10,
+        "sweep": 8
+      },
+      "shadow_size": 70,
+      "objects": [
+        {
+          "type": "zone",
+          "pos": [
+            0,
+            -35.8,
+            -113
+          ],
+          "w": 40,
+          "d": 24,
+          "color": 6277483
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            -30,
+            -113
+          ],
+          "text": "BERM",
+          "size": 3,
+          "color": "#5fd16b"
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60,
+        "water": true
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Hasilnya, kemiringan total dindingnya jadi lebih landai dan stabil, walaupun tambangnya sangat dalam.",
+      "headline": [
+        {
+          "text": "LEBIH STABIL",
+          "style": "label"
+        },
+        {
+          "text": "kemiringan total lebih landai",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -30,
+          -110
+        ],
+        "dist": 150,
+        "height": 8,
+        "angle": 0,
+        "sweep": 6
+      },
+      "shadow_size": 160,
+      "objects": [
+        {
+          "type": "label",
+          "pos": [
+            0,
+            -10,
+            -130
+          ],
+          "text": "KEMIRINGAN TOTAL",
+          "size": 6,
+          "show_at": 0.3
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60,
+        "water": true
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Jenjang juga jadi tempat kerja. Alat bor, excavator, dan truk bisa bekerja di setiap level.",
+      "headline": [
+        {
+          "text": "TEMPAT KERJA",
+          "style": "label"
+        },
+        {
+          "text": "bor · excavator · truk di tiap level",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -36,
+          -120
+        ],
+        "dist": 70,
+        "height": 22,
+        "angle": 10,
+        "sweep": 25
+      },
+      "shadow_size": 90,
+      "objects": [
+        {
+          "type": "drill_rig",
+          "pos": "pit:2:95",
+          "rot": 0,
+          "anim": "drill"
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:3:85",
+          "scale": 2.2,
+          "rot": -90,
+          "anim": "load",
+          "swing": -90
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:75",
+          "rot": -15,
+          "loaded": true
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:4:110",
+          "to": "pit:4:80",
+          "ease": false
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60,
+        "water": true
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Lalu ada jalan angkut yang melingkar turun ke dasar, dengan tanjakan maksimal sekitar sepuluh persen, supaya truk bermuatan kuat naik.",
+      "subtitle": "Jalan angkut (ramp) melingkar turun ke dasar, tanjakan maksimal ±8–10% supaya truk bermuatan kuat naik.",
+      "headline": [
+        {
+          "text": "JALAN ANGKUT (RAMP)",
+          "style": "label"
+        },
+        {
+          "text": "tanjakan maksimal ±8–10%",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          4,
+          0
+        ],
+        "dist": 34,
+        "height": 8,
+        "angle": 150,
+        "sweep": 25,
+        "follow": "t"
+      },
+      "shadow_size": 60,
+      "objects": [
+        {
+          "id": "t",
+          "type": "haul_truck",
+          "pos": "pit:2:120",
+          "to": "pit:2:150",
+          "loaded": true,
+          "ease": false
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60,
+        "water": true
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Lebar jalannya juga dihitung. Biasanya minimal tiga setengah kali lebar truk, untuk jalur dua arah.",
+      "subtitle": "Lebar jalan juga dihitung: minimal ±3,5 × lebar truk untuk jalur dua arah.",
+      "headline": [
+        {
+          "text": "LEBAR JALAN",
+          "style": "label"
+        },
+        {
+          "text": "≥ 3,5 × lebar truk (2 arah)",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -30,
+          -113
+        ],
+        "dist": 62,
+        "height": 20,
+        "angle": 10,
+        "sweep": 8
+      },
+      "shadow_size": 60,
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            -30,
+            -36,
+            -105
+          ],
+          "to": [
+            30,
+            -36,
+            -105
+          ],
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            30,
+            -36,
+            -121
+          ],
+          "to": [
+            -30,
+            -36,
+            -121
+          ],
+          "ease": false
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            -24,
+            -113
+          ],
+          "text": "±30 m",
+          "size": 3
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60,
+        "water": true
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Di dasar tambang, air hujan dikumpulkan di kolam, lalu dipompa keluar, supaya lantai kerja tidak tergenang.",
+      "headline": [
+        {
+          "text": "KOLAM & POMPA",
+          "style": "label"
+        },
+        {
+          "text": "air dipompa keluar dari dasar",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "rain",
+      "rain": true,
+      "rain_box": 120,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -55,
+          0
+        ],
+        "dist": 90,
+        "height": 30,
+        "angle": 30,
+        "sweep": 25
+      },
+      "shadow_size": 90,
+      "objects": [
+        {
+          "type": "label",
+          "pos": [
+            0,
+            -48,
+            0
+          ],
+          "text": "KOLAM",
+          "size": 4,
+          "color": "#7cc4ff"
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:250",
+          "scale": 2.4
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60,
+        "water": true
+      },
+      "strata": "rock"
+    },
+    {
+      "text": "Kamu pernah lihat langsung tambang terbuka sedalam ini? Tulis di komentar. Dan follow untuk fakta tambang berikutnya.",
+      "headline": [
+        {
+          "text": "PERNAH LIHAT LANGSUNG?",
+          "style": "statement"
+        },
+        {
+          "text": "TULIS DI KOMENTAR · FOLLOW @ant_proyek",
+          "style": "ref"
+        }
+      ],
+      "headline_y": 230,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -40,
+          0
+        ],
+        "dist": 220,
+        "height": 110,
+        "angle": 200,
+        "sweep": 35
+      },
+      "shadow_size": 220,
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:20",
+          "to": "pit:1:70",
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:250",
+          "to": "pit:3:290",
+          "ease": false
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        }
+      ],
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60,
+        "water": true
+      },
+      "strata": "rock"
+    }
+  ],
+  "caption": "Kenapa tambang terbuka selalu berbentuk tangga raksasa? ⛏️\n\nBentuk ini bukan buat gaya, setiap anak tangga punya fungsi:\n\n⚠️ Dinding tegak lurus = rawan longsor\n1️⃣ Jenjang (bench): tinggi ±10–15 m, sesuai jangkauan alat\n2️⃣ Berm: lantai tiap tangga, menangkap batu yang jatuh\n3️⃣ Kemiringan total jadi lebih landai & stabil, walau tambangnya sangat dalam\n4️⃣ Tempat kerja: bor, excavator, truk bisa kerja di tiap level\n5️⃣ Jalan angkut: tanjakan maksimal ±8–10%, lebar ≥ 3,5 × lebar truk untuk 2 arah\n6️⃣ Dasar tambang: air hujan dikumpulkan di kolam lalu dipompa keluar\n\nKamu pernah lihat langsung tambang terbuka sedalam ini? Tulis di komentar 👇\n🔔 Follow @ant_proyek untuk Fakta Tambang berikutnya!\n\n#tambang #tambangterbuka #faktatambang #mining #alatberat",
+  "youtube_title": "Kenapa Tambang Terbuka Bentuknya Bertangga? Ini Fungsinya | Fakta Tambang #2 #shorts",
+  "youtube_tags": [
+    "tambang terbuka",
+    "open pit",
+    "bench tambang",
+    "berm",
+    "jalan angkut tambang",
+    "fakta tambang",
+    "mining",
+    "alat berat"
+  ]
+}
