@@ -1140,6 +1140,54 @@ F.drill_rig = (s) => {
   } };
 };
 
+// ---------------------------------------------------------------- landslide (longsor)
+F.landslide = (s) => {
+  // Place at the toe of a wall; local +z points away from the wall (towards the viewer / pit centre).
+  // A soil/rock mass detaches from the top of the wall (height h), slides down, leaves a scar, forms a debris fan at the toe.
+  const g = new THREE.Group(); const w = s.w ?? 30, h = s.h ?? 45, r = rng(s.seed ?? 17), sz = s.size ?? 1;
+  const rockC = s.rock ?? 0x6e6255, soilC = s.soil ?? 0x75685a;
+  const mH = h * 0.4, mD = 5 * sz;
+  // sliding mass (slightly irregular block)
+  const mg = new THREE.BoxGeometry(w, mH, mD, 6, 4, 2); const pos = mg.attributes.position;
+  for (let i = 0; i < pos.count; i++) { pos.setX(i, pos.getX(i) + (r() - 0.5) * 1.2); pos.setY(i, pos.getY(i) + (r() - 0.5) * 1.2); pos.setZ(i, pos.getZ(i) + (r() - 0.5) * 0.8); }
+  mg.computeVertexNormals(); const mass = mesh(mg, mat(soilC, { flat: true, rough: 1 })); g.add(mass);
+  const m0 = new V3(0, h - mH / 2, -mD / 2 + 0.6); mass.position.copy(m0);
+  // scar left on the wall
+  const scar = box(w * 0.96, mH * 1.05, 0.4, mat(0x4f443a, { rough: 1, flat: true }), 0, h - mH / 2, 0.5); scar.visible = false; g.add(scar);
+  // debris fan at the toe
+  const fg = new THREE.SphereGeometry(1, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2); const fp = fg.attributes.position;
+  for (let i = 0; i < fp.count; i++) { const k = 0.85 + r() * 0.3; fp.setX(i, fp.getX(i) * k); fp.setZ(i, fp.getZ(i) * k); }
+  fg.computeVertexNormals(); const fan = mesh(fg, mat(soilC, { flat: true, rough: 1 })); fan.position.set(0, 0, 4); g.add(fan);
+  // falling rocks
+  const n = s.count ?? 90; const rocks = new THREE.InstancedMesh(new THREE.DodecahedronGeometry(0.9 * sz, 0), mat(rockC, { flat: true }), n); rocks.castShadow = true; g.add(rocks);
+  const rk = []; for (let i = 0; i < n; i++) rk.push({ x: (r() - 0.5) * w * 0.9, y0: h - r() * mH, delay: r() * 0.9, vz: 3 + r() * 9, spin: 2 + r() * 6, sc: 0.4 + r() * 1.1, roll: 0.3 + r() * 0.7 });
+  // low dust
+  const dust = []; const dm = new THREE.MeshStandardMaterial({ color: s.dust ?? 0xa89276, transparent: true, opacity: 0.6, depthWrite: false, roughness: 1 });
+  for (let i = 0; i < 16; i++) { const d = new THREE.Mesh(new THREE.IcosahedronGeometry(1, 1), dm.clone()); d.userData = { x: (r() - 0.5) * w, z: r() * 10, sp: 0.6 + r() * 0.8 }; g.add(d); dust.push(d); }
+  const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler();
+  return { group: g, update(p, t) {
+    const t0 = (s.at ?? 0.3) * ctx_dur(); const T = (t - t0) * (s.speed ?? 1);
+    // pre-slide tremor: a hairline crack opening at the top
+    const k = clamp(T / 2.2); const ke = k * k; // accelerating slide
+    mass.visible = T < 2.6;
+    if (T < 0) { mass.position.copy(m0).add(new V3(Math.sin(t * 40) * 0.05 * smooth((T + 1.5) / 1.5), 0, 0)); mass.rotation.set(0, 0, 0); }
+    else { mass.position.set(0, m0.y - ke * (h - mH * 0.25), m0.z + ke * 14 * sz); mass.rotation.x = ke * 0.9; mass.scale.set(1, 1 - ke * 0.55, 1 + ke * 0.8); }
+    scar.visible = T > 0.15;
+    const fk = smooth((T - 0.9) / 1.8); fan.visible = fk > 0.01; fan.scale.set(w * 0.55 * Math.max(fk, 0.01), mH * 0.35 * Math.max(fk, 0.01), 12 * sz * Math.max(fk, 0.01));
+    for (let i = 0; i < n; i++) {
+      const R = rk[i]; const tt = T - R.delay * 0.8;
+      if (tt < 0) { m4.makeScale(0.0001, 0.0001, 0.0001); rocks.setMatrixAt(i, m4); continue; }
+      const tf = Math.sqrt(2 * R.y0 / 9.8); let y, z;
+      if (tt < tf) { y = R.y0 - 4.9 * tt * tt; z = 1 + tt * 1.5; }
+      else { const tr = tt - tf; y = 0.5 * R.sc + Math.abs(Math.sin(tr * 6)) * Math.exp(-tr * 3) * 1.5; z = 1 + tf * 1.5 + R.vz * R.roll * (1 - Math.exp(-tr * 1.2)); }
+      e.set(tt * R.spin, tt * R.spin * 0.6, 0); q.setFromEuler(e);
+      m4.compose(new V3(R.x, Math.max(y, 0.4 * R.sc), z), q, new V3(R.sc, R.sc, R.sc)); rocks.setMatrixAt(i, m4);
+    }
+    rocks.instanceMatrix.needsUpdate = true;
+    dust.forEach((d) => { const u = d.userData; const tt = T - 0.8; if (tt < 0) { d.visible = false; return; } d.visible = true; const kk = 1 - Math.exp(-tt * u.sp); const sc = (1.5 + 4 * kk) * sz; d.scale.set(sc * 1.5, sc * 0.45, sc); d.position.set(u.x, sc * 0.3, 3 + u.z * kk * 2); d.material.opacity = 0.5 * Math.exp(-tt * 0.35); });
+  } };
+};
+
 // ---------------------------------------------------------------- worlds
 const SKY = {
   day: { top: '#5f97d6', bottom: '#dfe9f1', sun: 3.2, hemi: 1.3, sunColor: 0xfff4e0, dir: [60, 90, 40], fog: 0xd9e4ee },

@@ -134,60 +134,52 @@
         "move": "push",
         "target": [
           0,
-          -25,
-          -72
+          -24,
+          -68
         ],
-        "dist": 95,
-        "height": 6,
+        "dist": 92,
+        "height": 4,
         "angle": 0,
-        "sweep": 8,
-        "shake": 0.4,
-        "shake_at": 0.6
+        "sweep": 6,
+        "shake": 0.5,
+        "shake_at": 0.55
       },
       "shadow_size": 150,
       "objects": [
+        {
+          "type": "landslide",
+          "pos": [
+            0,
+            -45,
+            -71.5
+          ],
+          "w": 34,
+          "h": 45,
+          "at": 0.35,
+          "count": 110
+        },
         {
           "type": "zone",
           "pos": [
             0,
             -44.8,
-            -60
+            -52
           ],
-          "w": 60,
-          "d": 25,
+          "w": 50,
+          "d": 28,
           "anim": "pulse"
         },
         {
           "type": "label",
           "pos": [
             0,
-            -8,
-            -74
+            -6,
+            -70
           ],
           "text": "LONGSOR!",
-          "size": 6,
+          "size": 5,
           "color": "#ff5a4a",
-          "show_at": 0.4
-        },
-        {
-          "type": "blast",
-          "pos": [
-            0,
-            -44,
-            -68
-          ],
-          "rot": -90,
-          "at": 0.55,
-          "cols": 6,
-          "rows": 1,
-          "spacing": 6,
-          "seq": 0,
-          "count": 120,
-          "size": 1.8,
-          "push": 2,
-          "wires": false,
-          "dust": 10521198,
-          "rock": 9142904
+          "show_at": 0.42
         }
       ]
     },
