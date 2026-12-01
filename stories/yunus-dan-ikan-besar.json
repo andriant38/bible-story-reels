@@ -1,0 +1,358 @@
+{
+  "slug": "yunus-dan-ikan-besar",
+  "title": "Yunus dan Ikan Besar",
+  "reference": "Yunus 1–3",
+  "scenes": [
+    {
+      "text": "Tuhan menyuruhnya ke Niniwe. Ia malah lari ke arah sebaliknya.",
+      "bg": "dusk",
+      "terrain": "sea",
+      "camera": "push",
+      "headline_y": 420,
+      "headline": [
+        {
+          "text": "Disuruh ke Niniwe…",
+          "style": "hook"
+        },
+        {
+          "text": "malah kabur.",
+          "style": "hook_accent"
+        }
+      ],
+      "elements": [
+        {
+          "type": "boat",
+          "x": 0.6,
+          "size": 0.6,
+          "dy": -20
+        },
+        {
+          "type": "person",
+          "x": 0.3,
+          "size": 0.6,
+          "dy": 120,
+          "facing": 1
+        }
+      ]
+    },
+    {
+      "text": "Firman TUHAN datang kepada Yunus: \"Pergilah ke Niniwe, kota yang besar itu.\"",
+      "bg": "night",
+      "terrain": "hill",
+      "sun": false,
+      "stars": true,
+      "rays": true,
+      "camera": "pan_right",
+      "headline": [
+        {
+          "text": "YUNUS",
+          "style": "big"
+        },
+        {
+          "text": "dan",
+          "style": "small"
+        },
+        {
+          "text": "IKAN BESAR",
+          "style": "accent"
+        },
+        {
+          "text": "YUNUS 1–3",
+          "style": "ref"
+        }
+      ],
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.5,
+          "size": 0.75,
+          "dy": -250,
+          "pose": "kneel"
+        }
+      ]
+    },
+    {
+      "text": "Tetapi Yunus naik kapal ke Tarsis, jauh dari hadapan TUHAN.",
+      "bg": "dawn",
+      "terrain": "sea",
+      "camera": "pan_left",
+      "elements": [
+        {
+          "type": "boat",
+          "x": 0.5,
+          "size": 0.9,
+          "dy": -20
+        }
+      ]
+    },
+    {
+      "text": "TUHAN menurunkan angin ribut. Kapal itu hampir hancur, tetapi Yunus tidur nyenyak.",
+      "bg": "storm",
+      "terrain": "sea",
+      "clouds": true,
+      "camera": "push",
+      "elements": [
+        {
+          "type": "boat",
+          "x": 0.5,
+          "size": 0.95,
+          "dy": -20
+        },
+        {
+          "type": "person",
+          "x": 0.4,
+          "size": 0.45,
+          "dy": -80,
+          "pose": "arms_up"
+        },
+        {
+          "type": "person",
+          "x": 0.6,
+          "size": 0.45,
+          "dy": -80,
+          "pose": "arms_up"
+        }
+      ]
+    },
+    {
+      "text": "Undian jatuh pada Yunus. Katanya: \"Campakkanlah aku ke dalam laut.\"",
+      "bg": "storm",
+      "terrain": "sea",
+      "rays": true,
+      "camera": "pull",
+      "elements": [
+        {
+          "type": "boat",
+          "x": 0.5,
+          "size": 0.95,
+          "dy": -20
+        },
+        {
+          "type": "person",
+          "x": 0.42,
+          "size": 0.5,
+          "dy": -80,
+          "pose": "point",
+          "facing": -1
+        },
+        {
+          "type": "person",
+          "x": 0.58,
+          "size": 0.45,
+          "dy": -80,
+          "facing": -1
+        }
+      ]
+    },
+    {
+      "text": "Mereka melemparkan Yunus ke laut, dan laut berhenti mengamuk.",
+      "bg": "night",
+      "terrain": "sea",
+      "sun": false,
+      "stars": true,
+      "camera": "push",
+      "elements": [
+        {
+          "type": "boat",
+          "x": 0.68,
+          "size": 0.7,
+          "dy": -20
+        }
+      ]
+    },
+    {
+      "text": "Seekor ikan besar menelan Yunus. Tiga hari tiga malam, ia berdoa dari perut ikan.",
+      "bg": "sea",
+      "terrain": "sea",
+      "sun": true,
+      "camera": "pull",
+      "elements": [
+        {
+          "type": "fish",
+          "x": 0.45,
+          "y": 0.69,
+          "size": 3.2
+        }
+      ]
+    },
+    {
+      "text": "Ikan itu memuntahkan Yunus ke darat. Tuhan mengutusnya untuk kedua kalinya.",
+      "bg": "dawn",
+      "terrain": "sea",
+      "rays": true,
+      "camera": "pan_right",
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.35,
+          "size": 0.75,
+          "dy": 120,
+          "pose": "kneel"
+        },
+        {
+          "type": "fish",
+          "x": 0.7,
+          "y": 0.685,
+          "size": 1.8
+        }
+      ]
+    },
+    {
+      "text": "Yunus pergi. Seluruh Niniwe bertobat, dan Allah tidak jadi menghukum mereka.",
+      "bg": "desert",
+      "terrain": "desert",
+      "camera": "push",
+      "elements": [
+        {
+          "type": "city",
+          "x": 0.72,
+          "size": 0.75
+        },
+        {
+          "type": "person",
+          "x": 0.2,
+          "size": 0.85,
+          "props": [
+            "staff",
+            "beard"
+          ],
+          "pose": "point",
+          "facing": 1
+        },
+        {
+          "type": "person",
+          "x": 0.4,
+          "size": 0.6,
+          "pose": "kneel",
+          "facing": -1
+        }
+      ]
+    },
+    {
+      "text": "Niniwe adalah ibu kota Asyur, musuh Israel. Yunus tidak ingin mereka diampuni.",
+      "bg": "night",
+      "terrain": "plain",
+      "sun": false,
+      "stars": true,
+      "camera": "pan_left",
+      "headline_y": 300,
+      "headline": [
+        {
+          "text": "KONTEKSNYA",
+          "style": "label"
+        },
+        {
+          "text": "Niniwe: kota musuh Israel.",
+          "style": "point"
+        }
+      ],
+      "elements": [
+        {
+          "type": "city",
+          "x": 0.65,
+          "size": 0.75
+        },
+        {
+          "type": "person",
+          "x": 0.25,
+          "size": 0.85,
+          "props": [
+            "beard"
+          ],
+          "facing": 1
+        }
+      ]
+    },
+    {
+      "text": "Tuhan memberi kesempatan kedua, bagi Yunus dan bagi Niniwe.",
+      "bg": "dawn",
+      "terrain": "mountains",
+      "rays": true,
+      "camera": "push",
+      "headline_y": 300,
+      "headline": [
+        {
+          "text": "MAKNANYA",
+          "style": "label"
+        },
+        {
+          "text": "Tuhan memberi kesempatan kedua.",
+          "style": "point"
+        }
+      ],
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.5,
+          "size": 0.9,
+          "pose": "arms_up"
+        }
+      ]
+    },
+    {
+      "text": "Hari ini, lakukan satu hal yang Tuhan minta, yang kamu tunda.",
+      "bg": "dusk",
+      "terrain": "valley",
+      "camera": "pan_right",
+      "headline_y": 300,
+      "headline": [
+        {
+          "text": "UNTUK HIDUPMU",
+          "style": "label"
+        },
+        {
+          "text": "Berhenti lari. Taati hari ini.",
+          "style": "point"
+        }
+      ],
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.42,
+          "size": 0.9,
+          "props": [
+            "staff"
+          ],
+          "facing": 1
+        }
+      ]
+    },
+    {
+      "text": "Dari apa kamu sedang lari? Tulis di kolom komentar. Besok: kisah Rut dan Naomi. Follow, supaya tidak ketinggalan.",
+      "subtitle": "Dari apa kamu sedang lari? Tulis di kolom komentar. Besok: Rut dan Naomi.",
+      "bg": "golden",
+      "terrain": "sea",
+      "rays": true,
+      "camera": "pull",
+      "headline": [
+        {
+          "text": "\"Keselamatan adalah dari TUHAN!\"",
+          "style": "statement"
+        },
+        {
+          "text": "Yunus 2:9",
+          "style": "ref"
+        }
+      ],
+      "elements": [
+        {
+          "type": "person",
+          "x": 0.45,
+          "size": 0.8,
+          "dy": 120,
+          "pose": "arms_up"
+        }
+      ]
+    }
+  ],
+  "caption": "Tuhan menyuruhnya ke Niniwe. Ia malah lari ke arah sebaliknya. 🐋\n\nKamu bisa lari dari panggilan Tuhan, tetapi Ia tetap memberi kesempatan kedua.\n\n\"Keselamatan adalah dari TUHAN!\" (Yunus 2:9)\n\nDari apa kamu sedang lari? Tulis di kolom komentar 👇\n\n📖 Kisah Alkitab harian. Follow untuk kisah berikutnya.\n\n#Yunus #KisahAlkitab #RenunganHarian #IkanBesar #AyatAlkitab #KristenIndonesia #ImanKristen #BibleStory",
+  "youtube_title": "Yunus dan Ikan Besar: Tuhan Memberi Kesempatan Kedua #shorts",
+  "youtube_tags": [
+    "Yunus",
+    "Yunus dan ikan besar",
+    "Kisah Alkitab",
+    "Renungan",
+    "Niniwe",
+    "Kristen"
+  ]
+}
