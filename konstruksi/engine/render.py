@@ -21,6 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
 FONTS = os.path.join(REPO, "assets", "fonts")
 MUSIC = os.path.join(REPO, "konstruksi", "assets", "music.mp3")
+SFX = os.path.join(REPO, "konstruksi", "assets", "sfx")
 W, H, FPS = 1080, 1920, 30
 LEAD, PRE, POST, TAIL, FADE = 0.4, 0.25, 0.35, 1.6, 0.3
 YELLOW = (255, 196, 0)
@@ -321,10 +322,39 @@ def main():
         for i, a in enumerate(audio):
             inputs += ["-i", a]
             fc.append(f"[{n + i}:a]aresample=44100,adelay={int(voice_at[i] * 1000)}:all=1[a{i}]")
-        mix = [f"[a{i}]" for i in range(len(audio))]
+        # ---- voice bus, then sound effects ducked under the voice
+        vlabels = "".join(f"[a{i}]" for i in range(len(audio)))
+        fc.append(f"{vlabels}amix=inputs={len(audio)}:normalize=0:duration=longest,atrim=0:{total:.3f}[vbus]")
+        mix = ["[vbus]"]
+        events = []  # (name, start_time, volume, loop_length or None)
+        if cover:
+            events.append(("impact", 0.0, 0.9, None))
+            events.append(("whoosh", max(lead0 - 0.35, 0), 0.7, None))
+        for i, sc in enumerate(scenes):
+            for e in sc.get("sfx", []):
+                at = starts[i] + (lead0 if (i == 0 and e.get("after_cover")) else 0) + e.get("at", 0.0)
+                ln = (durs[i] - e.get("at", 0.0)) if e.get("loop") else e.get("len")
+                events.append((e["name"], at, e.get("vol", 0.5), ln))
+        sfx_in = []
+        for k, (name, at, vol, ln) in enumerate(events):
+            path = os.path.join(SFX, f"{name}.mp3")
+            if not os.path.exists(path):
+                print(f"warning: missing sfx {name}")
+                continue
+            idx = n + len(audio) + len(sfx_in)
+            inputs += (["-stream_loop", "-1"] if ln else []) + ["-i", path]
+            trim = f",atrim=0:{ln:.3f},afade=t=out:st={max(ln - 0.6, 0):.3f}:d=0.6" if ln else ""
+            fc.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo{trim},afade=t=in:d=0.15,volume={vol},adelay={int(at * 1000)}:all=1[s{k}]")
+            sfx_in.append(f"[s{k}]")
+        if sfx_in:
+            fc.append("[vbus]asplit=2[vmain][vkey]")
+            mix = ["[vmain]"]
+            fc.append("".join(sfx_in) + f"amix=inputs={len(sfx_in)}:normalize=0:duration=longest,atrim=0:{total:.3f}[sfxbus]")
+            fc.append("[sfxbus][vkey]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=350[sfxd]")
+            mix.append("[sfxd]")
         if args.music and os.path.exists(args.music):
             inputs += ["-stream_loop", "-1", "-i", args.music]
-            m = n + len(audio)
+            m = n + len(audio) + len(sfx_in)
             fc.append(f"[{m}:a]aresample=44100,atrim=0:{total:.3f},volume={args.music_volume},"
                       f"afade=t=in:d=0.5,afade=t=out:st={max(total - 2.0, 0):.3f}:d=2.0[mus]")
             mix.append("[mus]")

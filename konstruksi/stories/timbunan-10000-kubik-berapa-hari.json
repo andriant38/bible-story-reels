@@ -1,0 +1,1718 @@
+{
+  "slug": "timbunan-10000-kubik-berapa-hari",
+  "title": "Timbunan 10.000 m³ Selesai Berapa Hari?",
+  "topic": "konstruksi",
+  "series": "HITUNGAN PROYEK #8",
+  "cover": {
+    "lines": [
+      "10.000 m³",
+      "SELESAI",
+      "BERAPA HARI?"
+    ],
+    "sticker": "HITUNG SENDIRI!",
+    "dur": 1.2,
+    "y": 500,
+    "bottom": "cari alat yang paling lambat",
+    "frame_at": 0.6
+  },
+  "scenes": [
+    {
+      "text": "Timbunan sepuluh ribu kubik. Berapa hari bisa selesai?",
+      "headline": [
+        {
+          "text": "TIMBUNAN 10.000 m³",
+          "style": "hook"
+        },
+        {
+          "text": "SELESAI BERAPA HARI?",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 280,
+      "world": "site",
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          -6,
+          2,
+          -1
+        ],
+        "dist": 64,
+        "height": 28,
+        "angle": -72,
+        "sweep": 20
+      },
+      "shadow_size": 55,
+      "objects": [
+        {
+          "type": "excavator",
+          "pos": [
+            -20,
+            0,
+            0
+          ],
+          "rot": 0,
+          "anim": "load",
+          "swing": 90,
+          "period": 7
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -18.9,
+            0,
+            -5.4
+          ],
+          "rot": 0,
+          "loaded": true,
+          "anim": "fill"
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            -13,
+            0,
+            2
+          ],
+          "radius": 5,
+          "h": 3.5,
+          "color": 9134915
+        },
+        {
+          "type": "embankment",
+          "pos": [
+            20,
+            0,
+            0
+          ],
+          "length": 40,
+          "top_w": 14,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2
+        },
+        {
+          "type": "roller",
+          "kind": "vibro",
+          "pos": [
+            8,
+            2.4,
+            -2
+          ],
+          "to": [
+            30,
+            2.4,
+            -2
+          ],
+          "anim": "shuttle",
+          "period": 7
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -14,
+            0,
+            6
+          ],
+          "to": [
+            14,
+            0,
+            6
+          ],
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "road",
+          "pos": [
+            0,
+            0,
+            6
+          ],
+          "length": 40,
+          "w": 6
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.5
+        },
+        {
+          "name": "excavator",
+          "at": 1.3,
+          "loop": true,
+          "vol": 0.45
+        }
+      ]
+    },
+    {
+      "text": "Kuncinya bukan menghitung satu alat, tapi mencari alat yang paling lambat.",
+      "headline": [
+        {
+          "text": "HITUNGAN",
+          "style": "big"
+        },
+        {
+          "text": "PROYEK #8",
+          "style": "accent"
+        },
+        {
+          "text": "cari alat yang paling lambat",
+          "style": "small"
+        }
+      ],
+      "headline_y": 190,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          -6,
+          2,
+          -1
+        ],
+        "dist": 56,
+        "height": 22,
+        "angle": -65,
+        "sweep": 30
+      },
+      "shadow_size": 55,
+      "objects": [
+        {
+          "type": "excavator",
+          "pos": [
+            -20,
+            0,
+            0
+          ],
+          "rot": 0,
+          "anim": "load",
+          "swing": 90,
+          "period": 7
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -18.9,
+            0,
+            -5.4
+          ],
+          "rot": 0,
+          "loaded": true,
+          "anim": "fill"
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            -13,
+            0,
+            2
+          ],
+          "radius": 5,
+          "h": 3.5,
+          "color": 9134915
+        },
+        {
+          "type": "embankment",
+          "pos": [
+            20,
+            0,
+            0
+          ],
+          "length": 40,
+          "top_w": 14,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2
+        },
+        {
+          "type": "roller",
+          "kind": "vibro",
+          "pos": [
+            8,
+            2.4,
+            -2
+          ],
+          "to": [
+            30,
+            2.4,
+            -2
+          ],
+          "anim": "shuttle",
+          "period": 7
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -14,
+            0,
+            6
+          ],
+          "to": [
+            14,
+            0,
+            6
+          ],
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "road",
+          "pos": [
+            0,
+            0,
+            6
+          ],
+          "length": 40,
+          "w": 6
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.6
+        },
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "text": "Satu, excavator memuat. Dari episode sebelumnya, sekitar sembilan puluh tujuh kubik lepas per jam.",
+      "headline": [
+        {
+          "text": "1. EXCAVATOR",
+          "style": "label"
+        },
+        {
+          "text": "±97 m³ lepas / jam",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          -19,
+          3,
+          -1
+        ],
+        "dist": 19,
+        "height": 5,
+        "angle": -30,
+        "sweep": 25
+      },
+      "shadow_size": 22,
+      "objects": [
+        {
+          "type": "excavator",
+          "pos": [
+            -20,
+            0,
+            0
+          ],
+          "rot": 0,
+          "anim": "load",
+          "swing": 90,
+          "period": 7
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -18.9,
+            0,
+            -5.4
+          ],
+          "rot": 0,
+          "loaded": true,
+          "anim": "fill"
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            -13,
+            0,
+            2
+          ],
+          "radius": 5,
+          "h": 3.5,
+          "color": 9134915
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ],
+      "sfx": [
+        {
+          "name": "excavator",
+          "loop": true,
+          "vol": 0.7
+        },
+        {
+          "name": "dump",
+          "at": 3.5,
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "text": "Tanah lepas yang dipadatkan akan menyusut, kira-kira jadi delapan puluh persen. Jadi sekitar tujuh puluh delapan kubik padat per jam.",
+      "subtitle": "Tanah lepas yang dipadatkan menyusut ±80%. Jadi 97 × 0,8 ≈ 78 m³ padat per jam.",
+      "headline": [
+        {
+          "text": "LEPAS → PADAT",
+          "style": "label"
+        },
+        {
+          "text": "97 × 0,8 ≈ 78 m³ padat/jam",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          0.8,
+          0
+        ],
+        "dist": 6.8,
+        "height": 1.5,
+        "angle": 15,
+        "sweep": 20
+      },
+      "shadow_size": 6,
+      "objects": [
+        {
+          "type": "cube",
+          "pos": [
+            -0.9,
+            0,
+            0
+          ],
+          "size": 1.077,
+          "filled": 1
+        },
+        {
+          "type": "cube",
+          "pos": [
+            0.9,
+            0,
+            0
+          ],
+          "size": 1,
+          "filled": 1
+        },
+        {
+          "type": "label",
+          "pos": [
+            -0.9,
+            1.5,
+            0
+          ],
+          "text": "LEPAS",
+          "size": 0.2
+        },
+        {
+          "type": "label",
+          "pos": [
+            0.9,
+            1.4,
+            0
+          ],
+          "text": "PADAT ±80%",
+          "size": 0.2
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.5
+        },
+        {
+          "name": "vibro",
+          "at": 1.0,
+          "len": 3,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "text": "Dua, dump truck mengangkut. Jumlahnya harus cukup, supaya excavator tidak menunggu.",
+      "headline": [
+        {
+          "text": "2. DUMP TRUCK",
+          "style": "label"
+        },
+        {
+          "text": "truk cukup = excavator tidak nganggur",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "flyby",
+        "target": [
+          0,
+          3,
+          0
+        ],
+        "dist": 16,
+        "height": 4,
+        "angle": 35,
+        "sweep": 20,
+        "follow": "t"
+      },
+      "shadow_size": 25,
+      "objects": [
+        {
+          "type": "road",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "length": 200,
+          "w": 8
+        },
+        {
+          "id": "t",
+          "type": "dump_truck",
+          "pos": [
+            -25,
+            0,
+            -1.5
+          ],
+          "to": [
+            25,
+            0,
+            -1.5
+          ],
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            30,
+            0,
+            1.5
+          ],
+          "to": [
+            -20,
+            0,
+            1.5
+          ],
+          "ease": false,
+          "color": 15291946
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ],
+      "sfx": [
+        {
+          "name": "truk",
+          "vol": 0.8
+        },
+        {
+          "name": "truk",
+          "at": 3.5,
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "text": "Tiga, vibro roller memadatkan. Lebar efektif sekitar satu koma sembilan meter, kecepatan tiga kilometer per jam, tebal lapis dua puluh senti, dan delapan lintasan.",
+      "subtitle": "3. Vibro roller: lebar efektif ±1,9 m, kecepatan 3 km/jam, tebal lapis 0,2 m, 8 lintasan.",
+      "headline": [
+        {
+          "text": "3. VIBRO ROLLER",
+          "style": "label"
+        },
+        {
+          "text": "W 1,9 m · v 3 km/jam · H 0,2 m · 8 lintasan",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          20,
+          3.4,
+          0
+        ],
+        "dist": 16,
+        "height": 4,
+        "angle": 40,
+        "sweep": 25
+      },
+      "shadow_size": 25,
+      "objects": [
+        {
+          "type": "embankment",
+          "pos": [
+            20,
+            0,
+            0
+          ],
+          "length": 40,
+          "top_w": 14,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2
+        },
+        {
+          "type": "roller",
+          "kind": "vibro",
+          "pos": [
+            12,
+            2.4,
+            -2
+          ],
+          "to": [
+            28,
+            2.4,
+            -2
+          ],
+          "anim": "shuttle",
+          "period": 7
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ],
+      "sfx": [
+        {
+          "name": "vibro",
+          "loop": true,
+          "vol": 0.75
+        }
+      ]
+    },
+    {
+      "text": "Hasilnya, sekitar seratus tujuh kubik padat per jam.",
+      "subtitle": "1,9 × 3000 × 0,2 × 0,75 ÷ 8 ≈ 107 m³ padat per jam.",
+      "headline": [
+        {
+          "text": "1,9 × 3000 × 0,2 × 0,75 ÷ 8 =",
+          "style": "point"
+        },
+        {
+          "text": "±107 m³",
+          "style": "stat"
+        },
+        {
+          "text": "PADAT PER JAM",
+          "style": "unit"
+        }
+      ],
+      "headline_y": 190,
+      "world": "site",
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          20,
+          2.4,
+          0
+        ],
+        "dist": 22,
+        "height": 6,
+        "angle": 120,
+        "sweep": 30
+      },
+      "shadow_size": 25,
+      "objects": [
+        {
+          "type": "embankment",
+          "pos": [
+            20,
+            0,
+            0
+          ],
+          "length": 40,
+          "top_w": 14,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2
+        },
+        {
+          "type": "roller",
+          "kind": "vibro",
+          "pos": [
+            12,
+            2.4,
+            2
+          ],
+          "to": [
+            28,
+            2.4,
+            2
+          ],
+          "anim": "shuttle",
+          "period": 7
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ],
+      "sfx": [
+        {
+          "name": "vibro",
+          "loop": true,
+          "vol": 0.55
+        },
+        {
+          "name": "impact",
+          "at": 0.3,
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "text": "Produksi satu tim ditentukan alat yang paling lambat. Di sini, excavator. Tujuh puluh delapan kubik per jam.",
+      "headline": [
+        {
+          "text": "LEHER BOTOL",
+          "style": "label"
+        },
+        {
+          "text": "tim = alat paling lambat → 78 m³/jam",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          -6,
+          2,
+          -1
+        ],
+        "dist": 58,
+        "height": 24,
+        "angle": -65,
+        "sweep": 25
+      },
+      "shadow_size": 55,
+      "objects": [
+        {
+          "type": "excavator",
+          "pos": [
+            -20,
+            0,
+            0
+          ],
+          "rot": 0,
+          "anim": "load",
+          "swing": 90,
+          "period": 7
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -18.9,
+            0,
+            -5.4
+          ],
+          "rot": 0,
+          "loaded": true,
+          "anim": "fill"
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            -13,
+            0,
+            2
+          ],
+          "radius": 5,
+          "h": 3.5,
+          "color": 9134915
+        },
+        {
+          "type": "embankment",
+          "pos": [
+            20,
+            0,
+            0
+          ],
+          "length": 40,
+          "top_w": 14,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2
+        },
+        {
+          "type": "roller",
+          "kind": "vibro",
+          "pos": [
+            8,
+            2.4,
+            -2
+          ],
+          "to": [
+            30,
+            2.4,
+            -2
+          ],
+          "anim": "shuttle",
+          "period": 7
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -14,
+            0,
+            6
+          ],
+          "to": [
+            14,
+            0,
+            6
+          ],
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "road",
+          "pos": [
+            0,
+            0,
+            6
+          ],
+          "length": 40,
+          "w": 6
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        },
+        {
+          "type": "zone",
+          "pos": [
+            -19,
+            0,
+            -2
+          ],
+          "w": 16,
+          "d": 16,
+          "anim": "pulse"
+        },
+        {
+          "type": "label",
+          "pos": [
+            -17,
+            8,
+            -2
+          ],
+          "text": "PALING LAMBAT",
+          "size": 1.6,
+          "color": "#ff5a4a",
+          "show_at": 0.4
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.4
+        },
+        {
+          "name": "excavator",
+          "loop": true,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "text": "Sepuluh ribu dibagi tujuh puluh delapan, sekitar seratus dua puluh delapan jam. Kerja delapan jam sehari, berarti sekitar enam belas hari.",
+      "subtitle": "10.000 ÷ 78 ≈ 128 jam. Kerja 8 jam/hari → ±16 hari.",
+      "headline": [
+        {
+          "text": "10.000 ÷ 78 ≈ 128 jam ÷ 8",
+          "style": "point"
+        },
+        {
+          "text": "±16 HARI",
+          "style": "stat"
+        }
+      ],
+      "headline_y": 190,
+      "world": "site",
+      "time": "golden",
+      "camera": {
+        "move": "rise",
+        "target": [
+          -6,
+          2,
+          -1
+        ],
+        "dist": 66,
+        "height": 44,
+        "angle": -72,
+        "sweep": 15,
+        "height_from": 10
+      },
+      "shadow_size": 60,
+      "objects": [
+        {
+          "type": "excavator",
+          "pos": [
+            -20,
+            0,
+            0
+          ],
+          "rot": 0,
+          "anim": "load",
+          "swing": 90,
+          "period": 7
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -18.9,
+            0,
+            -5.4
+          ],
+          "rot": 0,
+          "loaded": true,
+          "anim": "fill"
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            -13,
+            0,
+            2
+          ],
+          "radius": 5,
+          "h": 3.5,
+          "color": 9134915
+        },
+        {
+          "type": "embankment",
+          "pos": [
+            20,
+            0,
+            0
+          ],
+          "length": 40,
+          "top_w": 14,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2
+        },
+        {
+          "type": "roller",
+          "kind": "vibro",
+          "pos": [
+            8,
+            2.4,
+            -2
+          ],
+          "to": [
+            30,
+            2.4,
+            -2
+          ],
+          "anim": "shuttle",
+          "period": 7
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -14,
+            0,
+            6
+          ],
+          "to": [
+            14,
+            0,
+            6
+          ],
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "road",
+          "pos": [
+            0,
+            0,
+            6
+          ],
+          "length": 40,
+          "w": 6
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.4
+        },
+        {
+          "name": "impact",
+          "at": 2.5,
+          "vol": 0.7
+        }
+      ]
+    },
+    {
+      "text": "Mau lebih cepat? Tambah satu excavator dan truknya. Tapi sekarang roller yang jadi leher botol. Hasilnya sekitar dua belas hari.",
+      "subtitle": "Tambah 1 excavator + truknya → roller jadi leher botol: 10.000 ÷ 107 ≈ 94 jam ≈ ±12 hari.",
+      "headline": [
+        {
+          "text": "TAMBAH EXCAVATOR?",
+          "style": "label"
+        },
+        {
+          "text": "roller jadi leher botol → ±12 hari",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          -6,
+          2,
+          -1
+        ],
+        "dist": 62,
+        "height": 26,
+        "angle": -65,
+        "sweep": 25
+      },
+      "shadow_size": 60,
+      "objects": [
+        {
+          "type": "excavator",
+          "pos": [
+            -20,
+            0,
+            0
+          ],
+          "rot": 0,
+          "anim": "load",
+          "swing": 90,
+          "period": 7
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -18.9,
+            0,
+            -5.4
+          ],
+          "rot": 0,
+          "loaded": true,
+          "anim": "fill"
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            -13,
+            0,
+            2
+          ],
+          "radius": 5,
+          "h": 3.5,
+          "color": 9134915
+        },
+        {
+          "type": "embankment",
+          "pos": [
+            20,
+            0,
+            0
+          ],
+          "length": 40,
+          "top_w": 14,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2
+        },
+        {
+          "type": "roller",
+          "kind": "vibro",
+          "pos": [
+            8,
+            2.4,
+            -2
+          ],
+          "to": [
+            30,
+            2.4,
+            -2
+          ],
+          "anim": "shuttle",
+          "period": 7
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -14,
+            0,
+            6
+          ],
+          "to": [
+            14,
+            0,
+            6
+          ],
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "road",
+          "pos": [
+            0,
+            0,
+            6
+          ],
+          "length": 40,
+          "w": 6
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        },
+        {
+          "type": "excavator",
+          "pos": [
+            -20,
+            0,
+            -14
+          ],
+          "rot": 0,
+          "anim": "load",
+          "swing": 90,
+          "period": 6.5
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -18.9,
+            0,
+            -19.4
+          ],
+          "rot": 0,
+          "loaded": true,
+          "anim": "fill",
+          "color": 15291946
+        },
+        {
+          "type": "zone",
+          "pos": [
+            20,
+            2.4499999999999997,
+            0
+          ],
+          "w": 40,
+          "d": 14,
+          "anim": "pulse"
+        },
+        {
+          "type": "label",
+          "pos": [
+            12,
+            7,
+            0
+          ],
+          "text": "SEKARANG PALING LAMBAT",
+          "size": 1.6,
+          "color": "#ff5a4a",
+          "show_at": 0.5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "excavator",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "vibro",
+          "at": 4,
+          "loop": true,
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "text": "Jadi menambah alat harus seimbang. Excavator, truk, dan roller harus sama kuat.",
+      "headline": [
+        {
+          "text": "INTINYA",
+          "style": "label"
+        },
+        {
+          "text": "seimbangkan semua alat",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          -6,
+          2,
+          -1
+        ],
+        "dist": 58,
+        "height": 22,
+        "angle": -72,
+        "sweep": 30
+      },
+      "shadow_size": 55,
+      "objects": [
+        {
+          "type": "excavator",
+          "pos": [
+            -20,
+            0,
+            0
+          ],
+          "rot": 0,
+          "anim": "load",
+          "swing": 90,
+          "period": 7
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -18.9,
+            0,
+            -5.4
+          ],
+          "rot": 0,
+          "loaded": true,
+          "anim": "fill"
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            -13,
+            0,
+            2
+          ],
+          "radius": 5,
+          "h": 3.5,
+          "color": 9134915
+        },
+        {
+          "type": "embankment",
+          "pos": [
+            20,
+            0,
+            0
+          ],
+          "length": 40,
+          "top_w": 14,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2
+        },
+        {
+          "type": "roller",
+          "kind": "vibro",
+          "pos": [
+            8,
+            2.4,
+            -2
+          ],
+          "to": [
+            30,
+            2.4,
+            -2
+          ],
+          "anim": "shuttle",
+          "period": 7
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -14,
+            0,
+            6
+          ],
+          "to": [
+            14,
+            0,
+            6
+          ],
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "road",
+          "pos": [
+            0,
+            0,
+            6
+          ],
+          "length": 40,
+          "w": 6
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.45
+        }
+      ]
+    },
+    {
+      "text": "Timbunan di proyekmu selesai berapa hari? Tulis di komentar. Dan follow, besok kita hitung lagi.",
+      "headline": [
+        {
+          "text": "TIMBUNANMU SELESAI BERAPA HARI?",
+          "style": "statement"
+        },
+        {
+          "text": "TULIS DI KOMENTAR · FOLLOW @ant_proyek",
+          "style": "ref"
+        }
+      ],
+      "headline_y": 230,
+      "world": "site",
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          -6,
+          2,
+          -1
+        ],
+        "dist": 62,
+        "height": 20,
+        "angle": -65,
+        "sweep": 30
+      },
+      "shadow_size": 55,
+      "objects": [
+        {
+          "type": "excavator",
+          "pos": [
+            -20,
+            0,
+            0
+          ],
+          "rot": 0,
+          "anim": "load",
+          "swing": 90,
+          "period": 7
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -18.9,
+            0,
+            -5.4
+          ],
+          "rot": 0,
+          "loaded": true,
+          "anim": "fill"
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            -13,
+            0,
+            2
+          ],
+          "radius": 5,
+          "h": 3.5,
+          "color": 9134915
+        },
+        {
+          "type": "embankment",
+          "pos": [
+            20,
+            0,
+            0
+          ],
+          "length": 40,
+          "top_w": 14,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2
+        },
+        {
+          "type": "roller",
+          "kind": "vibro",
+          "pos": [
+            8,
+            2.4,
+            -2
+          ],
+          "to": [
+            30,
+            2.4,
+            -2
+          ],
+          "anim": "shuttle",
+          "period": 7
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -14,
+            0,
+            6
+          ],
+          "to": [
+            14,
+            0,
+            6
+          ],
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "road",
+          "pos": [
+            0,
+            0,
+            6
+          ],
+          "length": 40,
+          "w": 6
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            40
+          ],
+          "area": [
+            200,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        },
+        {
+          "type": "worker",
+          "pos": [
+            2,
+            0,
+            10
+          ],
+          "anim": "wave"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "whoosh",
+          "at": 0.1,
+          "vol": 0.4
+        }
+      ]
+    }
+  ],
+  "caption": "Timbunan 10.000 m³ selesai berapa hari? 🚜🚛\n\nKuncinya: cari alat yang paling lambat (leher botol).\n\n1️⃣ Excavator: ±97 m³ lepas/jam → dipadatkan ±80% = ±78 m³ padat/jam\n2️⃣ Dump truck: jumlahnya harus cukup biar excavator nggak nunggu\n3️⃣ Vibro roller: 1,9 m × 3 km/jam × 0,2 m × 0,75 ÷ 8 lintasan ≈ 107 m³ padat/jam\n\n➡️ Leher botol = excavator (78 m³/jam)\n10.000 ÷ 78 ≈ 128 jam ÷ 8 jam = ±16 HARI\n\nTambah 1 excavator + truk? Roller jadi leher botol → 10.000 ÷ 107 ≈ ±12 hari.\nJadi nambah alat harus seimbang!\n\nTimbunan di proyekmu selesai berapa hari? Tulis di komentar 👇\n🔔 Follow @ant_proyek untuk Hitungan Proyek berikutnya!\n\n#timbunan #alatberat #hitunganproyek #vibroroller #konstruksi",
+  "youtube_title": "Timbunan 10.000 m³ Selesai Berapa Hari? Cari Leher Botolnya | Hitungan Proyek #8 #shorts",
+  "youtube_tags": [
+    "timbunan",
+    "produktivitas alat berat",
+    "vibro roller",
+    "excavator",
+    "dump truck",
+    "hitungan proyek",
+    "jadwal proyek",
+    "konstruksi"
+  ]
+}
