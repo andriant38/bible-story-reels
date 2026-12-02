@@ -66,6 +66,8 @@ Every video must give the viewer a reason to follow:
 - **The caption** ends with "Follow untuk episode berikutnya" and the question for the comments.
 - **Hashtags: at most 5** in the caption (Instagram allows only 5). Pick the 5 most relevant: usually the topic, the machine/material, the series (#hitunganproyek / #solusilapangan), #konstruksi or #tambang, and one audience tag.
 
+- **Sound effects (every video, a reasonable amount):** add `"sfx": [{"name": "vibro", "at": 0.5, "vol": 0.4, "loop": true}]` to a scene. `at` is seconds from the scene start, `loop: true` repeats it to the scene end, `len` cuts a one-shot short, `after_cover: true` (scene 1) delays it past the cover. Available in `konstruksi/assets/sfx/`: `longsor`, `vibro`, `excavator`, `truk`, `dump`, `ledakan`, `hujan`, `proyek` (site ambience), `impact`, `whoosh`. The cover gets an `impact` + `whoosh` automatically. SFX are ducked under the voice (sidechain), so 0.3-0.6 is usually right; one bed sound plus one accent per scene is enough. New sounds: generate with ElevenLabs `eleven_text_to_sound_v2` and normalize to -20 LUFS.
+
 ### Scene format
 
 ```jsonc
