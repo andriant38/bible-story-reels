@@ -1,0 +1,86 @@
+{
+  "slug": "rut-dan-naomi",
+  "title": "Rut dan Naomi",
+  "reference": "Rut 1–4",
+  "scenes": [
+    {
+      "text": "Pulang ke keluarganya sendiri… atau setia pada mertua yang tidak punya apa-apa?",
+      "bg": "dusk", "terrain": "plain", "camera": "push", "headline_y": 420,
+      "headline": [{"text": "Pulang ke keluarga…", "style": "hook"}, {"text": "atau tetap setia?", "style": "hook_accent"}],
+      "elements": [{"type": "person", "x": 0.42, "size": 0.65, "facing": 1}, {"type": "person", "x": 0.54, "size": 0.6, "facing": -1}, {"type": "person", "x": 0.8, "size": 0.5, "facing": 1}]
+    },
+    {
+      "text": "Naomi kehilangan suami dan kedua anaknya di negeri Moab.",
+      "bg": "night", "terrain": "desert", "sun": false, "stars": true, "camera": "pan_right",
+      "headline": [{"text": "RUT", "style": "accent"}, {"text": "dan", "style": "small"}, {"text": "NAOMI", "style": "big"}, {"text": "RUT 1–4", "style": "ref"}],
+      "elements": [{"type": "tomb", "x": 0.62, "size": 0.5, "open": false}, {"type": "tomb", "x": 0.8, "size": 0.45, "open": false}, {"type": "person", "x": 0.32, "size": 0.75, "pose": "kneel", "facing": 1}]
+    },
+    {
+      "text": "Ia memutuskan pulang ke Betlehem, dan menyuruh kedua menantunya kembali ke keluarga mereka.",
+      "bg": "dawn", "terrain": "hill", "camera": "pan_left",
+      "elements": [{"type": "person", "x": 0.4, "size": 0.7, "dy": -230, "facing": -1}, {"type": "person", "x": 0.5, "size": 0.75, "dy": -250, "pose": "point", "facing": 1}, {"type": "person", "x": 0.6, "size": 0.7, "dy": -230, "facing": -1}]
+    },
+    {
+      "text": "Orpa mencium mertuanya, lalu pergi. Tetapi Rut tetap berpaut padanya.",
+      "bg": "golden", "terrain": "plain", "rays": true, "camera": "push",
+      "elements": [{"type": "person", "x": 0.2, "size": 0.65, "facing": -1}, {"type": "person", "x": 0.58, "size": 0.85, "facing": 1}, {"type": "person", "x": 0.67, "size": 0.85, "facing": -1}]
+    },
+    {
+      "text": "Kata Rut: \"Ke mana engkau pergi, ke situ jugalah aku pergi. Bangsamulah bangsaku, dan Allahmulah Allahku.\"",
+      "bg": "dusk", "terrain": "mountains", "rays": true, "camera": "pull",
+      "elements": [{"type": "person", "x": 0.44, "size": 0.9, "pose": "pray", "facing": 1}, {"type": "person", "x": 0.57, "size": 0.9, "facing": -1}]
+    },
+    {
+      "text": "Di Betlehem, mereka miskin. Rut memungut bulir jelai di ladang milik Boas.",
+      "bg": "golden", "terrain": "plain", "camera": "pan_right",
+      "elements": [{"type": "bush", "x": 0.2, "size": 0.6}, {"type": "bush", "x": 0.75, "size": 0.7}, {"type": "person", "x": 0.47, "size": 0.75, "pose": "kneel", "props": ["basket"]}]
+    },
+    {
+      "text": "Boas mendengar kesetiaannya, dan berbuat baik kepadanya.",
+      "bg": "dawn", "terrain": "plain", "camera": "push",
+      "elements": [{"type": "bush", "x": 0.85, "size": 0.6}, {"type": "person", "x": 0.35, "size": 0.95, "props": ["staff", "beard"], "facing": 1}, {"type": "person", "x": 0.6, "size": 0.75, "pose": "kneel", "props": ["basket"], "facing": -1}]
+    },
+    {
+      "text": "Akhirnya Boas menebus dan menikahi Rut. Mereka mendapat seorang anak, Obed.",
+      "bg": "golden", "terrain": "valley", "rays": true, "camera": "pull",
+      "elements": [{"type": "tent", "x": 0.8, "size": 0.6}, {"type": "person", "x": 0.42, "size": 0.9, "props": ["beard"], "facing": 1}, {"type": "person", "x": 0.56, "size": 0.85, "props": ["child"], "facing": -1}]
+    },
+    {
+      "text": "Obed adalah ayah Isai, dan Isai adalah ayah Raja Daud.",
+      "bg": "night", "terrain": "hill", "sun": false, "stars": true, "camera": "push",
+      "elements": [{"type": "person", "x": 0.5, "size": 0.8, "dy": -250, "props": ["crown"]}, {"type": "sheep", "x": 0.25, "size": 0.6}, {"type": "sheep", "x": 0.78, "size": 0.6}]
+    },
+    {
+      "text": "Taurat menyuruh pemilik ladang menyisakan panen bagi orang miskin dan orang asing. Rut adalah keduanya.",
+      "bg": "night", "terrain": "desert", "sun": false, "stars": true, "camera": "pan_left", "headline_y": 300,
+      "headline": [{"text": "KONTEKSNYA", "style": "label"}, {"text": "Rut: miskin dan orang asing.", "style": "point"}],
+      "elements": [{"type": "bush", "x": 0.3, "size": 0.6}, {"type": "person", "x": 0.52, "size": 0.8, "pose": "kneel", "props": ["basket"]}]
+    },
+    {
+      "text": "Kesetiaan kecil di masa gelap, Tuhan pakai untuk rencana yang besar.",
+      "bg": "dawn", "terrain": "sea", "rays": true, "camera": "push", "headline_y": 300,
+      "headline": [{"text": "MAKNANYA", "style": "label"}, {"text": "Kesetiaanmu tidak sia-sia.", "style": "point"}],
+      "elements": [{"type": "person", "x": 0.44, "size": 0.75, "dy": 120, "facing": 1}, {"type": "person", "x": 0.56, "size": 0.75, "dy": 120, "facing": -1}]
+    },
+    {
+      "text": "Hari ini, temani satu orang yang sedang berduka.",
+      "bg": "dusk", "terrain": "valley", "camera": "pan_right", "headline_y": 300,
+      "headline": [{"text": "UNTUK HIDUPMU", "style": "label"}, {"text": "Temani yang sedang berduka.", "style": "point"}],
+      "elements": [{"type": "person", "x": 0.4, "size": 0.9, "facing": 1}, {"type": "person", "x": 0.56, "size": 0.75, "pose": "kneel", "facing": -1}]
+    },
+    {
+      "text": "Siapa yang selalu setia menemanimu? Tulis di kolom komentar. Besok: kisah perempuan yang menjamah jubah Yesus. Follow, supaya tidak ketinggalan.",
+      "subtitle": "Siapa yang selalu setia menemanimu? Tulis di kolom komentar. Besok: perempuan yang menjamah jubah Yesus.",
+      "bg": "golden", "terrain": "plain", "rays": true, "camera": "pull",
+      "headline": [{"text": "\"Bangsamulah bangsaku dan Allahmulah Allahku.\"", "style": "statement"}, {"text": "Rut 1:16", "style": "ref"}],
+      "elements": [{"type": "person", "x": 0.43, "size": 0.85, "pose": "arms_up"}, {"type": "person", "x": 0.57, "size": 0.85, "pose": "arms_up"}]
+    }
+  ],
+  "cover_scene": 4,
+  "cover_title": [["RUT", "white"], ["& NAOMI", "accent"]],
+  "cover_hook": "Pulang… atau tetap setia?",
+  "tags": ["#Rut", "#RutDanNaomi", "#KitabRut"],
+  "caption": "Pulang ke keluarganya sendiri… atau setia pada mertua yang tidak punya apa-apa? 🌾\n\nKesetiaan kecil di masa gelap, Tuhan pakai untuk rencana yang besar. Rut, perempuan asing yang miskin, menjadi nenek buyut Raja Daud.\n\n\"Ke mana engkau pergi, ke situ jugalah aku pergi… bangsamulah bangsaku dan Allahmulah Allahku.\" (Rut 1:16)\n\nSiapa yang selalu setia menemanimu? Tulis di kolom komentar 👇\n\n📖 Kisah Alkitab harian. Follow untuk kisah berikutnya.\n\n#Rut #KisahAlkitab #RenunganHarian #KristenIndonesia",
+  "youtube_title": "Rut dan Naomi: Kesetiaan yang Tidak Sia-sia #shorts",
+  "youtube_tags": ["Rut dan Naomi", "Kitab Rut", "Kisah Alkitab", "Renungan", "Kesetiaan", "Kristen"]
+}
