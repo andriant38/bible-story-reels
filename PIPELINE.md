@@ -113,6 +113,20 @@ python3 engine/render.py stories/<slug>.json --audio-dir work/<slug> --out video
 ffmpeg -v error -y -i videos/$TODAY-<slug>.mp4 -vf "fps=1/3,scale=270:-1,tile=6x5" -frames:v 1 work/<slug>/sheet.jpg
 ```
 
+Then make the feed cover. Its text stays inside the centre 3:4 area that the Instagram and TikTok grids show:
+
+```bash
+python3 engine/cover.py stories/<slug>.json --out covers/$TODAY-<slug>.jpg
+```
+
+Story keys for the cover:
+
+- `cover_scene`: the scene index of the most striking picture, e.g. the climax.
+- `cover_hook`: one short line of at most 6 words.
+- `cover_bg`: optional, a brighter palette if the scene is dark.
+
+Look at the cover too. The title must be readable, and the picture must not be mostly black.
+
 Look at `work/<slug>/sheet.jpg` and check that:
 
 - the figures are visible and not hidden behind the title or the subtitles,
@@ -126,31 +140,36 @@ Fix the JSON and render again if needed. Re-rendering costs no credits.
 ```bash
 python3 engine/log_post.py <slug> "$TODAY"     # adds the story to posted.json
 # Keep the repo small: delete rendered videos older than 7 days. Metricool keeps its own copy.
-find videos -name '*.mp4' -mtime +7 -delete
+find videos -name '*.mp4' -mtime +7 -delete; find covers -name '*.jpg' -mtime +7 -delete
 git add -A && git commit -m "Reel $TODAY: <title>" && git push -u origin main
 ```
 
 The public URL is `https://raw.githubusercontent.com/andriant38/bible-story-reels/main/videos/$TODAY-<slug>.mp4`.
 
-## 5. Schedule in Metricool
+## 5. Schedule in Metricool: four posts, one per platform
 
-- `blogId` = `8002634`. The networks connected are facebook, instagram, tiktok and youtube.
-- **Time:** call `getBestTimeToPostByNetwork` with `socialNetwork=instagram`, `timezone=Asia/Jakarta`, from now to now + 24h. Pick the highest-value slot that is **at least 30 minutes from now**. If every value is 0 (the account has no data yet), use **19:00 WIB**: today if that is still at least 30 minutes away, otherwise tomorrow. Never schedule two reels on the same calendar day: check `posted.json` and `getScheduledPosts`.
-- Call `createScheduledPost` with the `date` in `+07:00`, `publicationDate.timezone` = `Asia/Jakarta`, and `info` set as follows:
-  - `autoPublish` = true, `draft` = false
-  - `media` = [the raw URL]
-  - `providers` = facebook, instagram, tiktok, youtube
-  - `text` = caption
-  - `facebookData` = `{"type":"REEL","title":<title>}`
-  - `instagramData` = `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`
-  - `firstCommentText` = "🙏 Kisah Alkitab baru setiap hari pukul 19.00 WIB. Follow supaya tidak ketinggalan! Besok: <next title>". This is a pinned-style follow call-to-action.
-  - `tiktokData` = `{"privacyOption":"PUBLIC_TO_EVERYONE","title":<title>,"isAigc":true}`
-  - `youtubeData` = `{"title":<youtube_title>,"type":"short","privacy":"public","tags":<youtube_tags>,"category":"NONPROFITS_ACTIVISM","madeForKids":false,"isAiGeneratedContent":true}`
+Each platform gets its **own post**, with its own hashtags and the same cover, because a Metricool post has only one caption.
+
+- `blogId` = `8002634`.
+- **Time:** call `getBestTimeToPostByNetwork` with `socialNetwork=instagram`, `timezone=Asia/Jakarta`, for the target day. If every value is 0 (no data yet), use **19:00 WIB**; otherwise use the highest slot. Never schedule two reels on the same calendar day: check `posted.json` and `getScheduledPosts`.
+- Captions: `python3 engine/captions.py stories/<slug>.json` prints `instagram`, `tiktok`, `youtube` and `facebook` texts:
+  - Instagram gets 8–10 niche tags.
+  - TikTok gets 4–5 tags.
+  - YouTube gets 3 tags; the first three show above the title.
+  - Facebook gets 2–3 tags.
+- **First post: Instagram.** Call `createScheduledPost` with the raw video URL. The response's `media[0]` is Metricool's own copy (`https://static.metricool.com/...mp4`). Use that copy as `media` in the other three posts so the video uploads only once.
+- Every post: `date` in `+07:00`, `publicationDate.timezone` = `Asia/Jakarta`, `autoPublish` true, `draft` false, `videoThumbnailUrl` = `https://raw.githubusercontent.com/andriant38/bible-story-reels/main/covers/$TODAY-<slug>.jpg`, and `firstCommentText` = "🙏 Kisah Alkitab baru setiap hari pukul 19.00 WIB. Follow supaya tidak ketinggalan! Besok: <next title>". On YouTube, use "Subscribe" instead of "Follow".
+- Per post, `providers` and network data:
+  - instagram: `instagramData` = `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`
+  - tiktok: `tiktokData` = `{"privacyOption":"PUBLIC_TO_EVERYONE","title":<title>,"isAigc":true}`
+  - youtube: `youtubeData` = `{"title":<youtube_title>,"type":"short","privacy":"public","tags":<youtube_tags>,"category":"NONPROFITS_ACTIVISM","madeForKids":false,"isAiGeneratedContent":true}`
+  - facebook: `facebookData` = `{"type":"REEL","title":<title>}`
 - If Metricool rejects the media, wait 1 minute (raw.githubusercontent caches) and try once more. If it fails again, report it. Do not keep retrying.
+- If one network's post is rejected because of `videoThumbnailUrl`, create that one post again without the cover and report it.
 
 ## 6. Report
 
-End with a short message in Indonesian: the story title, the scheduled time (WIB), the Metricool `plannerUrl`, and the credits used. If any step failed, say exactly which one.
+End with a short message in Indonesian: the story title, the scheduled time (WIB), the Metricool `plannerUrl` of each of the 4 posts, and the credits used. If any step failed, say exactly which one.
 
 ## Growth rules (owner's goal: monetize all 4 accounts)
 
