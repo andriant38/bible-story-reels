@@ -137,6 +137,70 @@ def text_overlay(scene, path):
     img.save(path)
 
 
+def draw_cover(cover, path):
+    """Opening cover (thumbnail-style): dark vignette, huge 2-3 line title (line 2 on a yellow box), red tilted sticker."""
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    # vignette: darker top & bottom, keep the 3D shot visible in the middle
+    grad = Image.new("L", (1, H))
+    for y in range(H):
+        a = 0.62 * max(0, 1 - y / 760) ** 1.4 + 0.75 * max(0, (y - 1150) / 770) ** 1.2 + 0.18
+        grad.putpixel((0, y), int(255 * min(a, 0.9)))
+    img.paste((0, 0, 0, 255), mask=grad.resize((W, H)))
+    d = ImageDraw.Draw(img)
+    lines = cover.get("lines", [])
+    y = cover.get("y", 430)
+    if cover.get("kicker"):
+        f = font("Bold", 44)
+        d.text((W / 2, y - 80), cover["kicker"], font=f, fill=YELLOW + (255,), anchor="ma")
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ld = ImageDraw.Draw(layer)
+    sizes = cover.get("sizes", [150, 150, 112])
+    boxes = []
+    for i, line in enumerate(lines):
+        size = sizes[min(i, len(sizes) - 1)]
+        f = font("ExtraBold", size)
+        while ld.textlength(line, font=f) > 980 and size > 60:
+            size -= 6
+            f = font("ExtraBold", size)
+        tw = ld.textlength(line, font=f)
+        if i == cover.get("highlight", 1):
+            ld.rounded_rectangle([W / 2 - tw / 2 - 34, y - 8, W / 2 + tw / 2 + 34, y + size * 1.08], 22, fill=YELLOW + (255,))
+            ld.text((W / 2, y), line, font=f, fill=(18, 18, 20, 255), anchor="ma")
+        else:
+            ld.text((W / 2, y), line, font=f, fill=(255, 255, 255, 255), anchor="ma", stroke_width=6, stroke_fill=(0, 0, 0, 255))
+        boxes.append((y, size, tw))
+        y += int(size * 1.18)
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sh.paste((0, 0, 0, 200), mask=layer.split()[3])
+    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)))
+    img.alpha_composite(layer)
+    if cover.get("sticker"):
+        f = font("ExtraBold", 54)
+        st = cover["sticker"]
+        tw = d.textlength(st, font=f)
+        stk = Image.new("RGBA", (int(tw + 90), 120), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(stk)
+        sd.rounded_rectangle([0, 10, tw + 80, 110], 18, fill=(226, 40, 40, 255))
+        sd.text(((tw + 80) / 2, 60), st, font=f, fill=(255, 255, 255, 255), anchor="mm")
+        stk = stk.rotate(cover.get("sticker_angle", 8), expand=True, resample=Image.BICUBIC)
+        y0, size0, tw0 = boxes[0] if boxes else (430, 150, 600)
+        img.alpha_composite(stk, (int(min(W - stk.width - 30, W / 2 + tw0 / 2 - stk.width * 0.45)), int(y0 - stk.height * 0.85)))
+    if cover.get("bottom"):
+        f = font("Bold", 52)
+        d2 = ImageDraw.Draw(img)
+        d2.text((W / 2, cover.get("bottom_y", 1560)), cover["bottom"], font=f, fill=(255, 255, 255, 255), anchor="ma", stroke_width=4, stroke_fill=(0, 0, 0, 255))
+    if SERIES:
+        f = font("ExtraBold", 34)
+        d3 = ImageDraw.Draw(img)
+        tw = d3.textlength(SERIES, font=f)
+        d3.rounded_rectangle([48, 132, 48 + tw + 44, 190], 12, fill=(18, 18, 20, 215))
+        d3.rounded_rectangle([48, 132, 60, 190], 6, fill=YELLOW + (255,))
+        d3.text((76, 143), SERIES, font=f, fill=YELLOW + (255,))
+    if HANDLE:
+        draw_handle(img, HANDLE)
+    img.save(path)
+
+
 def render3d(story_path, durs, out_dir, extra=()):
     subprocess.run(["node", os.path.join(HERE, "render3d.cjs"), story_path, "--durs", ",".join(f"{x:.3f}" for x in durs),
                     *extra, *(["--out-dir", out_dir] if out_dir else [])], check=True)
@@ -147,6 +211,12 @@ def sheet(story_path, story, out):
         durs = [max(3.0, len(s["text"].split()) / 2.6) for s in story["scenes"]]
         render3d(story_path, durs, None, ["--stills", tmp, "--at", "0.6"])
         tiles = []
+        if story.get("cover"):
+            cv = os.path.join(tmp, "cover.png")
+            draw_cover(story["cover"], cv)
+            bg = Image.open(os.path.join(tmp, "s01_a.jpg")).convert("RGBA")
+            bg.alpha_composite(Image.open(cv))
+            tiles.append(bg.convert("RGB").resize((270, 480)))
         for i, sc in enumerate(story["scenes"]):
             bg = Image.open(os.path.join(tmp, f"s{i + 1:02d}_a.jpg")).convert("RGBA")
             tx = os.path.join(tmp, f"tx{i:02d}.png")
@@ -199,14 +269,16 @@ def main():
         if not os.path.exists(a):
             sys.exit(f"missing narration clip: {a}")
     adur = [probe_duration(a) for a in audio]
+    cover = story.get("cover")
+    lead0 = max(LEAD, cover.get("dur", 1.1)) if cover else LEAD
     starts, durs, t = [], [], 0.0
     for i, a in enumerate(adur):
-        d = (LEAD if i == 0 else PRE) + a + POST + (TAIL if i == len(scenes) - 1 else 0)
+        d = (lead0 if i == 0 else PRE) + a + POST + (TAIL if i == len(scenes) - 1 else 0)
         starts.append(t)
         durs.append(d)
         t += d
     total = t
-    voice_at = [starts[i] + (LEAD if i == 0 else PRE) for i in range(len(scenes))]
+    voice_at = [starts[i] + (lead0 if i == 0 else PRE) for i in range(len(scenes))]
     clip_len = [durs[i] + (FADE if i < len(scenes) - 1 else 0) for i in range(len(scenes))]
 
     with tempfile.TemporaryDirectory() as tmp:
@@ -217,8 +289,22 @@ def main():
             text_overlay(sc, tx)
             out = os.path.join(tmp, f"clip{i:02d}.mp4")
             fc = "[1:v]format=rgba,fade=in:st=0.05:d=0.25:alpha=1[t];[0:v][t]overlay=0:0:format=auto,format=yuv420p[v]"
+            extra_in = []
+            if i == 0 and cover:
+                cv = os.path.join(tmp, "cover.png")
+                draw_cover(cover, cv)
+                cd = lead0 - 0.05
+                fc = (f"[2:v]format=rgba,fade=out:st={cd - 0.18:.3f}:d=0.18:alpha=1[c];"
+                      f"[1:v]format=rgba,fade=in:st={cd:.3f}:d=0.25:alpha=1[t];"
+                      "[0:v][c]overlay=0:0:format=auto[b1];[b1][t]overlay=0:0:format=auto,format=yuv420p[v]")
+                extra_in = ["-loop", "1", "-framerate", str(FPS), "-t", f"{clip_len[i]:.3f}", "-i", cv]
+                # cover still for the platform's custom thumbnail
+                cj = os.path.splitext(args.out)[0] + "-cover.jpg"
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{cover.get('frame_at', 0.5):.2f}", "-i", os.path.join(tmp, "bg01.mp4"),
+                                "-i", cv, "-filter_complex", "[0:v][1:v]overlay=0:0", "-frames:v", "1", "-q:v", "2", cj], check=True)
+                print(f"cover: {cj}")
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(tmp, f"bg{i + 1:02d}.mp4"),
-                            "-loop", "1", "-framerate", str(FPS), "-t", f"{clip_len[i]:.3f}", "-i", tx,
+                            "-loop", "1", "-framerate", str(FPS), "-t", f"{clip_len[i]:.3f}", "-i", tx, *extra_in,
                             "-filter_complex", fc, "-map", "[v]", "-t", f"{clip_len[i]:.3f}", "-r", str(FPS),
                             "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", out], check=True)
             clips.append(out)

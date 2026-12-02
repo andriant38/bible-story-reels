@@ -1188,6 +1188,31 @@ F.landslide = (s) => {
   } };
 };
 
+// ---------------------------------------------------------------- fill embankment (timbunan)
+F.embankment = (s) => {
+  // trapezoid fill along x, visible cross-section at +x end. lifts: number of layers (each lift_h m). bad: one thick lumpy dump.
+  // topsoil: dark organic layer left underneath (not stripped). anim build: lifts appear one by one. settle: top sags + cracks.
+  const g = new THREE.Group(); const L = s.length ?? 40, tw = s.top_w ?? 12, n = s.lifts ?? 8, lh = s.lift_h ?? 0.3, k = s.slope ?? 2, ey = s.ey ?? 1;
+  const H = n * lh; const parts = [];
+  const prism = (y0, y1, color, o = {}) => {
+    const hw0 = tw / 2 + (H - y0) * k, hw1 = tw / 2 + (H - y1) * k;
+    const sh = new THREE.Shape(); sh.moveTo(-hw0, y0 * ey); sh.lineTo(hw0, y0 * ey); sh.lineTo(hw1, y1 * ey); sh.lineTo(-hw1, y1 * ey); sh.lineTo(-hw0, y0 * ey);
+    const geo = new THREE.ExtrudeGeometry(sh, { depth: 1, bevelEnabled: false });
+    geo.applyMatrix4(new THREE.Matrix4().set(0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 0, 1)); geo.computeVertexNormals();
+    const m = mesh(geo, mat(color, o)); m.position.x = -L / 2; m.scale.x = L; g.add(m); return m;
+  };
+  if (s.topsoil) { const ts = prism(-0.35, 0, 0x3b2e22, { rough: 1 }); ts.position.y = 0; }
+  const cols = s.colors ?? [0xa98a63, 0x9c7f5a];
+  if (s.bad) { parts.push(prism(0, H, 0x8f7a5c, { rough: 1, flat: true })); }
+  else for (let i = 0; i < n; i++) { const m = prism(i * lh, (i + 1) * lh - 0.004 / ey, cols[i % 2], { rough: 1 }); parts.push(m); }
+  // settlement: a sagging dark wet patch + cracks on the top
+  const sag = box(L * 0.5, 0.05, tw * 0.6, mat(0x5a4632, { rough: 0.5, metal: 0.1 }), 0, H * ey + 0.02, 0); sag.visible = false; g.add(sag);
+  return { group: g, top: H * ey, update(p) {
+    if (s.anim === 'build') parts.forEach((m, i) => { const q = clamp(p * parts.length * 1.05 - i); m.visible = q > 0; m.scale.x = Math.max(L * q, 0.01); });
+    if (s.anim === 'settle') { const q = easeIO(p); parts.forEach((m, i) => { const f = (i + 1) / parts.length; m.position.y = -q * (s.sink ?? 0.6) * f * ey; }); sag.visible = q > 0.05; sag.position.y = H * ey - q * (s.sink ?? 0.6) * ey + 0.02; sag.scale.y = 1; }
+  } };
+};
+
 // ---------------------------------------------------------------- worlds
 const SKY = {
   day: { top: '#5f97d6', bottom: '#dfe9f1', sun: 3.2, hemi: 1.3, sunColor: 0xfff4e0, dir: [60, 90, 40], fog: 0xd9e4ee },

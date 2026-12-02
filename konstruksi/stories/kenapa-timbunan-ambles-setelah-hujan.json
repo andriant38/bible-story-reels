@@ -1,0 +1,1152 @@
+{
+  "slug": "kenapa-timbunan-ambles-setelah-hujan",
+  "title": "Kenapa Timbunan Ambles Setelah Hujan?",
+  "topic": "konstruksi",
+  "series": "SOLUSI LAPANGAN #3",
+  "cover": {
+    "lines": [
+      "TIMBUNAN",
+      "AMBLES",
+      "SETELAH HUJAN?"
+    ],
+    "sticker": "JANGAN SALAH!",
+    "dur": 1.2,
+    "y": 520,
+    "bottom": "5 penyebab & solusinya",
+    "frame_at": 0.6
+  },
+  "scenes": [
+    {
+      "text": "Timbunan sudah rapi, tapi setelah hujan langsung ambles, dan pinggirnya longsor.",
+      "headline": [
+        {
+          "text": "TIMBUNAN AMBLES",
+          "style": "hook"
+        },
+        {
+          "text": "SETELAH HUJAN?",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 280,
+      "world": "site",
+      "time": "rain",
+      "rain": true,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          2.304,
+          0
+        ],
+        "dist": 26,
+        "height": 8,
+        "angle": 35,
+        "sweep": 10,
+        "shake": 0.3,
+        "shake_at": 0.6
+      },
+      "shadow_size": 30,
+      "objects": [
+        {
+          "type": "embankment",
+          "length": 40,
+          "top_w": 12,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2,
+          "ey": 1.6,
+          "bad": true,
+          "anim": "settle",
+          "sink": 0.5
+        },
+        {
+          "type": "cracks",
+          "pos": [
+            0,
+            3.8699999999999997,
+            0
+          ],
+          "w": 30,
+          "d": 10,
+          "count": 12,
+          "anim": "grow",
+          "seed": 3
+        },
+        {
+          "type": "rain_puddles",
+          "pos": [
+            0,
+            3.54,
+            0
+          ],
+          "count": 8,
+          "area": [
+            22,
+            7
+          ],
+          "rut_len": 0.1
+        },
+        {
+          "type": "landslide",
+          "pos": [
+            6,
+            0,
+            12.5
+          ],
+          "w": 12,
+          "h": 3.84,
+          "at": 0.45,
+          "count": 40,
+          "size": 0.35
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "text": "Ada lima penyebab utama. Dan semuanya bisa dicegah sejak awal.",
+      "headline": [
+        {
+          "text": "TIMBUNAN",
+          "style": "big"
+        },
+        {
+          "text": "AMBLES",
+          "style": "accent"
+        },
+        {
+          "text": "5 penyebab & solusinya",
+          "style": "small"
+        }
+      ],
+      "headline_y": 190,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          1.92,
+          0
+        ],
+        "dist": 34,
+        "height": 12,
+        "angle": 40,
+        "sweep": 35
+      },
+      "shadow_size": 35,
+      "objects": [
+        {
+          "type": "embankment",
+          "length": 40,
+          "top_w": 12,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2,
+          "ey": 1.6
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "text": "Pertama, tanah humus atau lumpur di dasar tidak dikupas dulu. Lapisan lunak ini memampat, dan timbunan di atasnya ikut turun.",
+      "headline": [
+        {
+          "text": "1. DASAR TIDAK DIKUPAS",
+          "style": "label"
+        },
+        {
+          "text": "humus/lumpur memampat → ikut turun",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          20.5,
+          1.5,
+          0
+        ],
+        "dist": 26,
+        "height": 1.5,
+        "angle": 88,
+        "sweep": 6
+      },
+      "shadow_size": 30,
+      "objects": [
+        {
+          "type": "embankment",
+          "length": 40,
+          "top_w": 12,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2,
+          "ey": 1.6,
+          "topsoil": true,
+          "anim": "settle",
+          "sink": 0.35
+        },
+        {
+          "type": "label",
+          "pos": [
+            21,
+            -1.3,
+            0
+          ],
+          "text": "HUMUS / LUMPUR",
+          "size": 0.8,
+          "color": "#ff5a4a"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "text": "Kedua, material langsung ditumpuk tebal sekaligus, tanpa dipadatkan per lapis. Bagian dalamnya masih gembur.",
+      "headline": [
+        {
+          "text": "2. DITUMPUK TEBAL SEKALIGUS",
+          "style": "label"
+        },
+        {
+          "text": "tanpa pemadatan per lapis",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          2,
+          1.92,
+          0
+        ],
+        "dist": 30,
+        "height": 7,
+        "angle": 60,
+        "sweep": 20
+      },
+      "shadow_size": 30,
+      "objects": [
+        {
+          "type": "embankment",
+          "length": 40,
+          "top_w": 12,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2,
+          "ey": 1.6,
+          "bad": true
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            12,
+            3.84,
+            0
+          ],
+          "rot": 0,
+          "loaded": true,
+          "load_color": 10521198,
+          "anim": "dump"
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            5,
+            3.84,
+            0
+          ],
+          "radius": 3,
+          "h": 2,
+          "color": 10521198,
+          "anim": "grow",
+          "start": 0.4
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            7.84,
+            0
+          ],
+          "text": "GEMBUR DI DALAM",
+          "size": 1.2,
+          "color": "#ff5a4a",
+          "show_at": 0.5
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "text": "Ketiga, kadar airnya tidak pas. Terlalu kering susah padat, terlalu basah malah jadi lumpur.",
+      "headline": [
+        {
+          "text": "3. KADAR AIR TIDAK PAS",
+          "style": "label"
+        },
+        {
+          "text": "terlalu kering / terlalu basah",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          3.84,
+          0
+        ],
+        "dist": 26,
+        "height": 8,
+        "angle": 40,
+        "sweep": 25
+      },
+      "shadow_size": 30,
+      "objects": [
+        {
+          "type": "embankment",
+          "length": 40,
+          "top_w": 12,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2,
+          "ey": 1.6
+        },
+        {
+          "type": "sprayer",
+          "pos": [
+            -18,
+            3.84,
+            1.6
+          ],
+          "to": [
+            10,
+            3.84,
+            1.6
+          ],
+          "color": 3045803,
+          "spray_color": 10475775,
+          "cab": 15790320
+        },
+        {
+          "type": "roller",
+          "kind": "vibro",
+          "pos": [
+            -12,
+            3.84,
+            -2
+          ],
+          "to": [
+            2,
+            3.84,
+            -2
+          ],
+          "anim": "shuttle",
+          "period": 6
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "text": "Keempat, tidak ada drainase. Air hujan menggenang di atas timbunan, lalu meresap dan melemahkannya.",
+      "headline": [
+        {
+          "text": "4. AIR MENGGENANG",
+          "style": "label"
+        },
+        {
+          "text": "tanpa kemiringan & saluran",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "rain",
+      "rain": true,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          3.84,
+          0
+        ],
+        "dist": 24,
+        "height": 9,
+        "angle": 30,
+        "sweep": 10
+      },
+      "shadow_size": 30,
+      "objects": [
+        {
+          "type": "embankment",
+          "length": 40,
+          "top_w": 12,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2,
+          "ey": 1.6
+        },
+        {
+          "type": "rain_puddles",
+          "pos": [
+            0,
+            3.8499999999999996,
+            0
+          ],
+          "count": 14,
+          "area": [
+            30,
+            8
+          ],
+          "rut_len": 0.1
+        },
+        {
+          "type": "zone",
+          "pos": [
+            0,
+            3.8699999999999997,
+            0
+          ],
+          "w": 30,
+          "d": 10,
+          "anim": "pulse",
+          "color": 3058943
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "text": "Kelima, lereng timbunan terlalu curam. Saat jenuh air, tepinya longsor.",
+      "headline": [
+        {
+          "text": "5. LERENG TERLALU CURAM",
+          "style": "label"
+        },
+        {
+          "text": "tepi timbunan longsor",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "rain",
+      "rain": true,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          2.304,
+          6
+        ],
+        "dist": 24,
+        "height": 3,
+        "angle": 20,
+        "sweep": 8,
+        "shake": 0.25,
+        "shake_at": 0.5
+      },
+      "shadow_size": 30,
+      "objects": [
+        {
+          "type": "embankment",
+          "length": 40,
+          "top_w": 12,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 0.6,
+          "ey": 1.6
+        },
+        {
+          "type": "landslide",
+          "pos": [
+            0,
+            0,
+            7.6
+          ],
+          "w": 16,
+          "h": 3.84,
+          "at": 0.35,
+          "count": 60,
+          "size": 0.4
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "text": "Cara mencegahnya. Pertama, kupas dulu tanah humus dan lumpur, sampai ketemu tanah yang keras.",
+      "headline": [
+        {
+          "text": "CARA MENCEGAH",
+          "style": "label"
+        },
+        {
+          "text": "1. kupas humus/lumpur dulu",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          1,
+          0
+        ],
+        "dist": 24,
+        "height": 9,
+        "angle": 35,
+        "sweep": 25
+      },
+      "shadow_size": 30,
+      "objects": [
+        {
+          "type": "excavator",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "rot": 0,
+          "anim": "load",
+          "swing": 90
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            1.1,
+            0,
+            -5.4
+          ],
+          "rot": 0,
+          "loaded": true,
+          "anim": "fill",
+          "load_color": 3878434
+        },
+        {
+          "type": "zone",
+          "pos": [
+            8,
+            0,
+            0
+          ],
+          "w": 10,
+          "d": 10,
+          "color": 3878434
+        },
+        {
+          "type": "label",
+          "pos": [
+            5,
+            2.2,
+            0
+          ],
+          "text": "HUMUS DIKUPAS",
+          "size": 1,
+          "show_at": 0.3
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "text": "Lalu timbun per lapis, sekitar dua puluh sampai tiga puluh senti, dan padatkan setiap lapis dengan vibro roller.",
+      "subtitle": "Lalu timbun per lapis ±20–30 cm, dan padatkan setiap lapis dengan vibro roller.",
+      "headline": [
+        {
+          "text": "TIMBUN PER LAPIS",
+          "style": "label"
+        },
+        {
+          "text": "±20–30 cm · padatkan tiap lapis",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          20.5,
+          1.92,
+          0
+        ],
+        "dist": 30,
+        "height": 4,
+        "angle": 80,
+        "sweep": 8
+      },
+      "shadow_size": 30,
+      "objects": [
+        {
+          "type": "embankment",
+          "length": 40,
+          "top_w": 12,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2,
+          "ey": 1.6,
+          "anim": "build"
+        },
+        {
+          "type": "roller",
+          "kind": "vibro",
+          "pos": [
+            2,
+            3.84,
+            -2
+          ],
+          "to": [
+            16,
+            3.84,
+            -2
+          ],
+          "anim": "shuttle",
+          "period": 6,
+          "start": 0.85
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "text": "Atur kadar airnya mendekati optimum, lalu uji kepadatannya, misalnya dengan tes sand cone.",
+      "headline": [
+        {
+          "text": "CEK KEPADATAN",
+          "style": "label"
+        },
+        {
+          "text": "kadar air optimum · tes sand cone",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          4.64,
+          0
+        ],
+        "dist": 9,
+        "height": 2,
+        "angle": 30,
+        "sweep": 10
+      },
+      "shadow_size": 12,
+      "objects": [
+        {
+          "type": "embankment",
+          "length": 40,
+          "top_w": 12,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2,
+          "ey": 1.6
+        },
+        {
+          "type": "worker",
+          "pos": [
+            0.8,
+            3.84,
+            0.6
+          ],
+          "rot": 200
+        },
+        {
+          "type": "worker",
+          "pos": [
+            -0.8,
+            3.84,
+            0.4
+          ],
+          "rot": 160,
+          "hat": 16777215
+        },
+        {
+          "type": "cube",
+          "pos": [
+            0,
+            3.84,
+            -0.6
+          ],
+          "size": 0.35,
+          "filled": 0.4
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            5.24,
+            -0.6
+          ],
+          "text": "SAND CONE",
+          "size": 0.35
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "text": "Terakhir, buat permukaannya miring, gali saluran di kaki timbunan, landaikan lerengnya, dan tanami rumput.",
+      "headline": [
+        {
+          "text": "ATUR AIR & LERENG",
+          "style": "label"
+        },
+        {
+          "text": "permukaan miring · saluran · lereng landai + rumput",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "world": "site",
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          1.92,
+          0
+        ],
+        "dist": 30,
+        "height": 8,
+        "angle": 30,
+        "sweep": 25
+      },
+      "shadow_size": 35,
+      "objects": [
+        {
+          "type": "embankment",
+          "length": 40,
+          "top_w": 12,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2,
+          "ey": 1.6,
+          "colors": [
+            7311162,
+            6982199
+          ]
+        },
+        {
+          "type": "zone",
+          "pos": [
+            0,
+            0,
+            11
+          ],
+          "w": 40,
+          "d": 1.5,
+          "color": 4227327
+        },
+        {
+          "type": "zone",
+          "pos": [
+            0,
+            0,
+            -11
+          ],
+          "w": 40,
+          "d": 1.5,
+          "color": 4227327
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "text": "Timbunan di proyekmu pernah ambles? Apa penyebabnya? Tulis di komentar. Dan follow untuk solusi lapangan berikutnya.",
+      "headline": [
+        {
+          "text": "TIMBUNANMU PERNAH AMBLES?",
+          "style": "statement"
+        },
+        {
+          "text": "TULIS DI KOMENTAR · FOLLOW @ant_proyek",
+          "style": "ref"
+        }
+      ],
+      "headline_y": 230,
+      "world": "site",
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          1.92,
+          0
+        ],
+        "dist": 30,
+        "height": 6,
+        "angle": 140,
+        "sweep": 30
+      },
+      "shadow_size": 35,
+      "objects": [
+        {
+          "type": "embankment",
+          "length": 40,
+          "top_w": 12,
+          "lifts": 8,
+          "lift_h": 0.3,
+          "slope": 2,
+          "ey": 1.6
+        },
+        {
+          "type": "roller",
+          "kind": "vibro",
+          "pos": [
+            -6,
+            3.84,
+            0
+          ],
+          "vibrate": false
+        },
+        {
+          "type": "worker",
+          "pos": [
+            2,
+            3.84,
+            2
+          ],
+          "anim": "wave"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 30
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            35
+          ],
+          "area": [
+            160,
+            30
+          ],
+          "count": 20,
+          "seed": 9
+        }
+      ]
+    }
+  ],
+  "caption": "Timbunan sudah rapi, tapi setelah hujan langsung ambles & longsor? 😩\n\n5 penyebab utamanya:\n1️⃣ Tanah humus/lumpur di dasar tidak dikupas\n2️⃣ Material ditumpuk tebal sekaligus, tanpa dipadatkan per lapis\n3️⃣ Kadar air tidak pas: terlalu kering susah padat, terlalu basah jadi lumpur\n4️⃣ Tidak ada drainase: air menggenang lalu meresap\n5️⃣ Lereng timbunan terlalu curam\n\n✅ Cara mencegah:\n• Kupas humus/lumpur sampai ketemu tanah keras\n• Timbun per lapis ±20–30 cm, padatkan tiap lapis pakai vibro roller\n• Kadar air mendekati optimum, uji kepadatan (sand cone)\n• Permukaan miring, saluran di kaki timbunan, lereng landai + tanam rumput\n\nTimbunan di proyekmu pernah ambles? Apa penyebabnya? Tulis di komentar 👇\n🔔 Follow @ant_proyek untuk Solusi Lapangan berikutnya!\n\n#timbunan #urugan #pemadatan #solusilapangan #konstruksi",
+  "youtube_title": "Kenapa Timbunan Ambles Setelah Hujan? 5 Penyebab & Solusinya #shorts",
+  "youtube_tags": [
+    "timbunan ambles",
+    "urugan tanah",
+    "pemadatan tanah",
+    "sand cone",
+    "vibro roller",
+    "solusi lapangan",
+    "konstruksi",
+    "tambang"
+  ]
+}
