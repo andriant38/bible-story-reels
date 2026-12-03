@@ -1,0 +1,1743 @@
+{
+  "slug": "istilah-tambang-batu-bara",
+  "title": "Istilah Tambang yang Wajib Kamu Tahu",
+  "topic": "tambang",
+  "series": "KAMUS TAMBANG #1",
+  "cover": {
+    "lines": [
+      "ISTILAH",
+      "TAMBANG",
+      "WAJIB TAHU"
+    ],
+    "sticker": "SEAM? FLEET? FRONT?",
+    "dur": 1.2,
+    "y": 520,
+    "bottom": "7 istilah yang sering didengar di lapangan",
+    "frame_at": 0.6
+  },
+  "scenes": [
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Kerja di tambang batu bara, tapi masih bingung sama istilahnya?",
+      "headline": [
+        {
+          "text": "KERJA DI TAMBANG",
+          "style": "hook"
+        },
+        {
+          "text": "TAPI BINGUNG ISTILAH?",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 280,
+      "time": "golden",
+      "camera": {
+        "move": "rise",
+        "target": [
+          0,
+          -40,
+          0
+        ],
+        "dist": 230,
+        "height": 140,
+        "angle": 20,
+        "sweep": 30,
+        "height_from": 40
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 2039068
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.5
+        },
+        {
+          "name": "truk",
+          "at": 0.4,
+          "vol": 0.4,
+          "after_cover": true
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Ini Kamus Tambang. Tujuh istilah yang paling sering kamu dengar di lapangan.",
+      "headline": [
+        {
+          "text": "KAMUS",
+          "style": "big"
+        },
+        {
+          "text": "TAMBANG #1",
+          "style": "accent"
+        },
+        {
+          "text": "7 istilah wajib tahu",
+          "style": "small"
+        }
+      ],
+      "headline_y": 190,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -35,
+          0
+        ],
+        "dist": 210,
+        "height": 100,
+        "angle": 60,
+        "sweep": 35
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 2039068
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.6
+        },
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "cutaway",
+      "depth": 40,
+      "length": 160,
+      "width": 80,
+      "surface": 8022602,
+      "strata": [
+        [
+          "#5b4330",
+          2
+        ],
+        [
+          "#b8a07c",
+          5
+        ],
+        [
+          "#a68b69",
+          4
+        ],
+        [
+          "#c2a985",
+          5
+        ],
+        [
+          "#1c1a19",
+          4
+        ],
+        [
+          "#9a8f7c",
+          4
+        ],
+        [
+          "#8c826f",
+          4
+        ],
+        [
+          "#1c1a19",
+          5
+        ],
+        [
+          "#7d7466",
+          7
+        ]
+      ],
+      "shadow_size": 90,
+      "text": "Pertama, sim. Tulisannya S, E, A, M. Ini lapisan batu baranya.",
+      "subtitle": "Pertama, seam (dibaca \"sim\"). Ini lapisan batu baranya.",
+      "headline": [
+        {
+          "text": "1. SEAM (\"SIM\")",
+          "style": "label"
+        },
+        {
+          "text": "lapisan batu bara",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -20,
+          0
+        ],
+        "dist": 75,
+        "height": 2,
+        "angle": 0,
+        "sweep": 8
+      },
+      "objects": [
+        {
+          "type": "label",
+          "pos": [
+            0,
+            -18,
+            3
+          ],
+          "text": "SEAM",
+          "size": 2.6,
+          "bg": "rgba(255,196,0,0.92)",
+          "color": "#111"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.5
+        },
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "cutaway",
+      "depth": 40,
+      "length": 160,
+      "width": 80,
+      "surface": 8022602,
+      "strata": [
+        [
+          "#5b4330",
+          2
+        ],
+        [
+          "#b8a07c",
+          5
+        ],
+        [
+          "#a68b69",
+          4
+        ],
+        [
+          "#c2a985",
+          5
+        ],
+        [
+          "#1c1a19",
+          4
+        ],
+        [
+          "#9a8f7c",
+          4
+        ],
+        [
+          "#8c826f",
+          4
+        ],
+        [
+          "#1c1a19",
+          5
+        ],
+        [
+          "#7d7466",
+          7
+        ]
+      ],
+      "shadow_size": 90,
+      "text": "Satu lokasi bisa punya beberapa sim yang bertumpuk. Biasanya diberi nama, sim A, sim B, dan seterusnya.",
+      "subtitle": "Satu lokasi bisa punya beberapa seam yang bertumpuk. Biasanya diberi nama seam A, seam B, dan seterusnya.",
+      "headline": [
+        {
+          "text": "SEAM BISA BERTUMPUK",
+          "style": "label"
+        },
+        {
+          "text": "seam A, seam B, ...",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -20,
+          0
+        ],
+        "dist": 72,
+        "height": 6,
+        "angle": -12,
+        "sweep": 24
+      },
+      "objects": [
+        {
+          "type": "label",
+          "pos": [
+            0,
+            -18,
+            3
+          ],
+          "text": "SEAM A",
+          "size": 2.6,
+          "bg": "rgba(255,196,0,0.92)",
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            -30.5,
+            3
+          ],
+          "text": "SEAM B",
+          "size": 2.6,
+          "bg": "rgba(255,196,0,0.92)",
+          "color": "#111",
+          "show_at": 0.45
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.3
+        },
+        {
+          "name": "impact",
+          "at": 2.6,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "cutaway",
+      "depth": 40,
+      "length": 160,
+      "width": 80,
+      "surface": 8022602,
+      "strata": [
+        [
+          "#5b4330",
+          2
+        ],
+        [
+          "#b8a07c",
+          5
+        ],
+        [
+          "#a68b69",
+          4
+        ],
+        [
+          "#c2a985",
+          5
+        ],
+        [
+          "#1c1a19",
+          4
+        ],
+        [
+          "#9a8f7c",
+          4
+        ],
+        [
+          "#8c826f",
+          4
+        ],
+        [
+          "#1c1a19",
+          5
+        ],
+        [
+          "#7d7466",
+          7
+        ]
+      ],
+      "shadow_size": 90,
+      "text": "Kedua, OB, singkatan dari overburden. Tanah dan batuan penutup di atas sim. Lapisan di antara dua sim disebut interburden.",
+      "subtitle": "Kedua, OB (overburden): tanah & batuan penutup di atas seam. Lapisan di antara dua seam disebut interburden.",
+      "headline": [
+        {
+          "text": "2. OB = OVERBURDEN",
+          "style": "label"
+        },
+        {
+          "text": "tanah & batuan penutup",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -18,
+          0
+        ],
+        "dist": 76,
+        "height": 10,
+        "angle": 10,
+        "sweep": -20
+      },
+      "objects": [
+        {
+          "type": "label",
+          "pos": [
+            0,
+            -9,
+            3
+          ],
+          "text": "OB",
+          "size": 3,
+          "bg": "rgba(210,58,42,0.92)"
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            -18,
+            3
+          ],
+          "text": "SEAM A",
+          "size": 2.2
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            -24,
+            3
+          ],
+          "text": "INTERBURDEN",
+          "size": 2.4,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.6
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            -30.5,
+            3
+          ],
+          "text": "SEAM B",
+          "size": 2.2
+        },
+        {
+          "type": "excavator",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "rot": 20,
+          "scale": 1.6,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "excavator",
+          "loop": true,
+          "vol": 0.4
+        },
+        {
+          "name": "impact",
+          "at": 5.5,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "text": "Ketiga, stripping ratio. Berapa kubik OB yang harus dibuang untuk mendapat satu ton batu bara. SR delapan artinya delapan kubik OB untuk satu ton.",
+      "subtitle": "Ketiga, stripping ratio (SR): berapa m³ OB dibuang untuk 1 ton batu bara. SR 8 = 8 m³ OB : 1 ton.",
+      "headline": [
+        {
+          "text": "3. STRIPPING RATIO",
+          "style": "label"
+        },
+        {
+          "text": "SR 8 = 8 m³ OB : 1 ton batu bara",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          0.9,
+          0
+        ],
+        "dist": 8.5,
+        "height": 2.2,
+        "angle": 20,
+        "sweep": 20
+      },
+      "shadow_size": 8,
+      "objects": [
+        {
+          "type": "cube",
+          "pos": [
+            -1.5,
+            0,
+            -0.5
+          ],
+          "size": 1,
+          "filled": 1,
+          "color": 10190436
+        },
+        {
+          "type": "cube",
+          "pos": [
+            -1.5,
+            0,
+            0.5
+          ],
+          "size": 1,
+          "filled": 1,
+          "color": 10190436
+        },
+        {
+          "type": "cube",
+          "pos": [
+            -0.5,
+            0,
+            -0.5
+          ],
+          "size": 1,
+          "filled": 1,
+          "color": 10190436
+        },
+        {
+          "type": "cube",
+          "pos": [
+            -0.5,
+            0,
+            0.5
+          ],
+          "size": 1,
+          "filled": 1,
+          "color": 10190436
+        },
+        {
+          "type": "cube",
+          "pos": [
+            -1.5,
+            1,
+            -0.5
+          ],
+          "size": 1,
+          "filled": 1,
+          "color": 10190436
+        },
+        {
+          "type": "cube",
+          "pos": [
+            -1.5,
+            1,
+            0.5
+          ],
+          "size": 1,
+          "filled": 1,
+          "color": 10190436
+        },
+        {
+          "type": "cube",
+          "pos": [
+            -0.5,
+            1,
+            -0.5
+          ],
+          "size": 1,
+          "filled": 1,
+          "color": 10190436
+        },
+        {
+          "type": "cube",
+          "pos": [
+            -0.5,
+            1,
+            0.5
+          ],
+          "size": 1,
+          "filled": 1,
+          "color": 10190436
+        },
+        {
+          "type": "cube",
+          "pos": [
+            1.5,
+            0,
+            0
+          ],
+          "size": 0.8,
+          "filled": 1,
+          "color": 2039068
+        },
+        {
+          "type": "label",
+          "pos": [
+            -1,
+            2.5,
+            0
+          ],
+          "text": "8 m³ OB",
+          "size": 0.3
+        },
+        {
+          "type": "label",
+          "pos": [
+            1.5,
+            1.25,
+            0
+          ],
+          "text": "1 TON",
+          "size": 0.3
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.5
+        },
+        {
+          "name": "impact",
+          "at": 6.5,
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 60,
+      "text": "Keempat, front. Lokasi tempat excavator menggali dan memuat. Ada front OB, ada front coal.",
+      "headline": [
+        {
+          "text": "4. FRONT",
+          "style": "label"
+        },
+        {
+          "text": "lokasi gali & muat",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          3,
+          -26,
+          -5
+        ],
+        "dist": 52,
+        "height": 20,
+        "angle": -55,
+        "sweep": 25
+      },
+      "objects": [
+        {
+          "type": "excavator",
+          "pos": [
+            0,
+            -30,
+            0
+          ],
+          "rot": 0,
+          "scale": 2.4,
+          "anim": "load",
+          "swing": 90,
+          "period": 7
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            2.6,
+            -30,
+            -14
+          ],
+          "rot": 0,
+          "loaded": true,
+          "anim": "fill"
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            17,
+            -30,
+            2
+          ],
+          "radius": 11,
+          "h": 8,
+          "color": 10190436
+        },
+        {
+          "type": "zone",
+          "pos": [
+            6,
+            -30,
+            -4
+          ],
+          "w": 34,
+          "d": 30,
+          "color": 16761856,
+          "anim": "pulse"
+        },
+        {
+          "type": "label",
+          "pos": [
+            4,
+            -14,
+            -4
+          ],
+          "text": "FRONT",
+          "size": 3.2,
+          "bg": "rgba(255,196,0,0.92)",
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "excavator",
+          "loop": true,
+          "vol": 0.6
+        },
+        {
+          "name": "dump",
+          "at": 3.2,
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 130,
+      "text": "Kelima, fleet. Satu excavator bersama semua dump truck yang melayaninya. Satu fleet bekerja di satu front.",
+      "headline": [
+        {
+          "text": "5. FLEET",
+          "style": "label"
+        },
+        {
+          "text": "1 excavator + dump truck-nya",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          -2,
+          -26,
+          -18
+        ],
+        "dist": 100,
+        "height": 50,
+        "angle": -35,
+        "sweep": 25
+      },
+      "objects": [
+        {
+          "type": "excavator",
+          "pos": [
+            0,
+            -30,
+            0
+          ],
+          "rot": 0,
+          "scale": 2.4,
+          "anim": "load",
+          "swing": 90,
+          "period": 7
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            2.6,
+            -30,
+            -14
+          ],
+          "rot": 0,
+          "loaded": true,
+          "anim": "fill"
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            17,
+            -30,
+            2
+          ],
+          "radius": 11,
+          "h": 8,
+          "color": 10190436
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            -14,
+            -30,
+            -30
+          ],
+          "rot": 0,
+          "loaded": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            -5,
+            -30,
+            -42
+          ],
+          "to": [
+            -60,
+            -30,
+            -75
+          ],
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:150",
+          "to": "pit:2:175",
+          "ease": false
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            -12,
+            0
+          ],
+          "text": "1 FLEET",
+          "size": 4.5,
+          "bg": "rgba(255,196,0,0.92)",
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "excavator",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "truk",
+          "at": 1.5,
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 90,
+      "text": "Keenam, hauling road. Jalan angkut yang menghubungkan front dengan tempat buang dan stockpile.",
+      "headline": [
+        {
+          "text": "6. HAULING ROAD",
+          "style": "label"
+        },
+        {
+          "text": "jalan angkut",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          -137,
+          -20,
+          50
+        ],
+        "dist": 80,
+        "height": 34,
+        "angle": 110,
+        "sweep": 24
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:186",
+          "to": "pit:2:214",
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:222",
+          "to": "pit:2:196",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:190",
+          "to": "pit:1:212",
+          "loaded": true,
+          "ease": false,
+          "load_color": 2039068
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:215",
+          "to": "pit:3:192",
+          "ease": false
+        },
+        {
+          "type": "label",
+          "pos": [
+            -140,
+            -8,
+            52
+          ],
+          "text": "HAULING ROAD",
+          "size": 5,
+          "bg": "rgba(255,196,0,0.92)",
+          "color": "#111"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "truk",
+          "loop": true,
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "world": "site",
+      "text": "Ketujuh, disposal. Tempat membuang OB. Sedangkan batu baranya dibawa ke stockpile.",
+      "headline": [
+        {
+          "text": "7. DISPOSAL",
+          "style": "label"
+        },
+        {
+          "text": "tempat buang OB",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          6,
+          4,
+          4
+        ],
+        "dist": 135,
+        "height": 48,
+        "angle": 18,
+        "sweep": 16
+      },
+      "shadow_size": 90,
+      "objects": [
+        {
+          "type": "embankment",
+          "pos": [
+            -6,
+            0,
+            -14
+          ],
+          "length": 60,
+          "top_w": 22,
+          "lifts": 6,
+          "lift_h": 2.5,
+          "slope": 1.6,
+          "colors": [
+            10190436,
+            9401433
+          ]
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            -4,
+            15,
+            -2
+          ],
+          "rot": 180,
+          "loaded": true,
+          "anim": "dump"
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            34,
+            0,
+            22
+          ],
+          "radius": 9,
+          "h": 7,
+          "color": 2039068
+        },
+        {
+          "type": "label",
+          "pos": [
+            -14,
+            28,
+            -20
+          ],
+          "text": "DISPOSAL (OB)",
+          "size": 6,
+          "bg": "rgba(210,58,42,0.92)"
+        },
+        {
+          "type": "label",
+          "pos": [
+            34,
+            13,
+            22
+          ],
+          "text": "STOCKPILE",
+          "size": 6,
+          "bg": "rgba(255,196,0,0.92)",
+          "color": "#111",
+          "show_at": 0.5
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -70
+          ],
+          "area": [
+            260,
+            40
+          ],
+          "count": 30
+        }
+      ],
+      "sfx": [
+        {
+          "name": "dump",
+          "at": 0.6,
+          "vol": 0.6
+        },
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Jadi alurnya. Kupas OB, buang ke disposal. Ambil sim, angkut ke stockpile.",
+      "subtitle": "Jadi alurnya: kupas OB, buang ke disposal. Ambil seam, angkut ke stockpile.",
+      "headline": [
+        {
+          "text": "ALURNYA",
+          "style": "label"
+        },
+        {
+          "text": "OB → disposal · seam → stockpile",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -35,
+          0
+        ],
+        "dist": 220,
+        "height": 110,
+        "angle": 120,
+        "sweep": 40
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 2039068
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.5
+        },
+        {
+          "name": "truk",
+          "at": 1.0,
+          "vol": 0.4
+        },
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Istilah apa lagi yang bikin kamu bingung? Tulis di komentar, kita bahas di Kamus Tambang nomor dua. Follow supaya tidak ketinggalan.",
+      "subtitle": "Istilah apa lagi yang bikin bingung? Tulis di komentar, kita bahas di Kamus Tambang #2. Follow supaya tidak ketinggalan.",
+      "headline": [
+        {
+          "text": "ISTILAH APA LAGI?",
+          "style": "statement"
+        },
+        {
+          "text": "TULIS DI KOMENTAR · FOLLOW @ant_proyek",
+          "style": "ref"
+        }
+      ],
+      "headline_y": 230,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -40,
+          0
+        ],
+        "dist": 240,
+        "height": 120,
+        "angle": 200,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 2039068
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "whoosh",
+          "at": 0.1,
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}

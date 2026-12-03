@@ -50,6 +50,14 @@ const easeIO = (x) => 0.5 - 0.5 * Math.cos(Math.PI * clamp(x));
 const lerp = (a, b, t) => a + (b - a) * t;
 
 function strataTexture(kind) {
+  if (Array.isArray(kind)) {
+    // explicit layers, top to bottom: [[css colour, thickness], ...] scaled to the full depth
+    const c = document.createElement('canvas'); c.width = 4; c.height = 1024; const g = c.getContext('2d');
+    const tot = kind.reduce((a, l) => a + l[1], 0); let y = 0;
+    for (const [col, th] of kind) { const h = (th / tot) * 1024; g.fillStyle = col; g.fillRect(0, Math.floor(y), 4, Math.ceil(h) + 1); y += h; }
+    const r = rng(11); for (let k = 0; k < 500; k++) { g.fillStyle = `rgba(0,0,0,${r() * 0.06})`; g.fillRect(0, r() * 1024, 4, 1 + r() * 3); }
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.LinearFilter; return t;
+  }
   const pal = {
     laterite: ['#a4532a', '#c06a35', '#b25f30', '#cf8a4e', '#b98a5e', '#9c8068', '#8d7a68', '#7e7064'],
     coal: ['#6d5a45', '#8a7458', '#2b2623', '#7a6a55', '#1f1c1a', '#6a5c4b', '#26221f', '#5b5046'],
@@ -925,7 +933,7 @@ F.cube = (s) => {
   const e = []; const pts = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([x, z]) => [x * a / 2, z * a / 2]);
   for (let i = 0; i < 4; i++) { const [x0, z0] = pts[i], [x1, z1] = pts[(i + 1) % 4]; for (const y of [0, a]) e.push(beamGeo(new V3(x0, y, z0), new V3(x1, y, z1), 0.025 * a)); e.push(beamGeo(new V3(x0, 0, z0), new V3(x0, a, z0), 0.025 * a)); }
   g.add(mesh(mergeGeometries(e), mat(0xffc400, { emissive: 0x664400 })));
-  const fill = box(a * 0.98, 1, a * 0.98, mat(0x9a958c, { rough: 0.9 })); fill.geometry.translate(0, 0.5, 0); g.add(fill);
+  const fill = box(a * 0.98, 1, a * 0.98, mat(s.color ?? 0x9a958c, { rough: 0.9 })); fill.geometry.translate(0, 0.5, 0); g.add(fill);
   return { group: g, update(p) { const q = s.anim === 'fill' ? easeIO(p) : (s.filled ?? 0); fill.visible = q > 0.005; fill.scale.y = Math.max(q * a * 0.98, 0.001); } };
 };
 
@@ -1241,7 +1249,7 @@ function buildWorld(scene, sc, ctx) {
     }
     const geo = new THREE.LatheGeometry(pts, 72); strataUV(geo, -N * bh, 0);
     const pit = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ map: ctx.strata, roughness: 1, flatShading: true, side: THREE.DoubleSide }));
-    pit.receiveShadow = true; pit.castShadow = true; scene.add(pit);
+    pit.receiveShadow = true; pit.castShadow = false; scene.add(pit); // self-shadowing made the whole pit dark
     // water pond at the bottom (optional)
     if (P.water) { const w = new THREE.Mesh(new THREE.CircleGeometry(fr * 0.6, 40), mat(0x3f7f86, { rough: 0.1, metal: 0.3 })); w.rotation.x = -Math.PI / 2; w.position.y = -N * bh + 0.2; scene.add(w); }
     const ring = mesh(new THREE.RingGeometry(Rtop, 900, 72, 1), mat(groundColor, { rough: 1 })); ring.rotation.x = -Math.PI / 2; scene.add(ring);
@@ -1255,7 +1263,7 @@ function buildWorld(scene, sc, ctx) {
     sh.lineTo(0, -D);
     const geo = new THREE.ExtrudeGeometry(sh, { depth: Lx, bevelEnabled: false, curveSegments: 40 });
     // shape coords (sx, sy) -> world (z = sx, y = sy), extrude dir -> world x
-    geo.applyMatrix4(new THREE.Matrix4().set(0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1)); geo.translate(-Lx / 2, 0, 0);
+    geo.applyMatrix4(new THREE.Matrix4().set(0, 0, -1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1)); geo.translate(Lx / 2, 0, 0); // det +1: faces stay outward
     strataUV(geo, -D, 0.01); const m = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ map: ctx.strata, roughness: 1, side: THREE.DoubleSide }));
     m.receiveShadow = true; m.castShadow = true; scene.add(m);
     const top = mesh(new THREE.PlaneGeometry(Lx, Lz), mat(sc.surface ?? C.grass, { rough: 1 })); top.rotation.x = -Math.PI / 2; top.position.set(0, 0.02, -Lz / 2); scene.add(top);
