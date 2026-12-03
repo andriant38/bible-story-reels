@@ -122,6 +122,15 @@ Then make the feed cover. Its text stays inside the centre 3:4 area that the Ins
 python3 engine/cover.py stories/<slug>.json --out covers/$TODAY-<slug>.jpg
 ```
 
+**US-style packaging (cover and titles).** The audience is American. Curiosity beats description: never put the plain story name on the cover or in the titles.
+
+- **Cover title** (`cover_title`): two short lines, at most 3 words each, white then orange. Use a number, a contrast or a stake, e.g. `["12 YEARS.","white"],["ONE TOUCH.","accent"]`, `["850 PROPHETS.","white"],["ONE MAN.","accent"]`, `["THROWN IN","white"],["THE FIRE.","accent"]`.
+- **Cover hook** (`cover_hook`): one twist line of 3–6 words that opens a loop, e.g. "…and Jesus felt it.", "Then God answered with fire."
+- **`post_title`**: the TikTok and Facebook title, under 60 characters, written as a mini story with a cliffhanger: "She Touched Jesus in a Crowd… and He Felt It". Use Title Case.
+- **`youtube_title`**: the same idea plus at most one emoji and `#shorts`, e.g. "She Touched Jesus in a Crowd… and He Felt It 😳 #shorts". Keep the first 40 characters strong, because that is what shows in the feed.
+- **Caption first line:** the same hook in conversational American English, ending with one emoji.
+- Use `post_title` for `tiktokData.title` and `facebookData.title`.
+
 Story keys for the cover:
 
 - `cover_scene`: the scene index of the most striking picture, e.g. the climax.
@@ -164,9 +173,9 @@ Each platform gets its **own post**, with its own hashtags and the same cover, b
 - Every post: `date` in `+07:00`, `publicationDate.timezone` = `Asia/Jakarta`, `autoPublish` true, `draft` false, `videoThumbnailUrl` = `https://raw.githubusercontent.com/andriant38/bible-story-reels/main/covers/$TODAY-<slug>.jpg`, and `firstCommentText` = "🙏 A new Bible story every day at 8 PM ET. Follow so you don't miss it! Tomorrow: <next title>". On YouTube, use "Subscribe" instead of "Follow".
 - Per post, `providers` and network data:
   - instagram: `instagramData` = `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`
-  - tiktok: `tiktokData` = `{"privacyOption":"PUBLIC_TO_EVERYONE","title":<title>,"isAigc":true}`
+  - tiktok: `tiktokData` = `{"privacyOption":"PUBLIC_TO_EVERYONE","title":<post_title>,"isAigc":true}`
   - youtube: `youtubeData` = `{"title":<youtube_title>,"type":"short","privacy":"public","tags":<youtube_tags>,"category":"NONPROFITS_ACTIVISM","madeForKids":false,"isAiGeneratedContent":true}`
-  - facebook: `facebookData` = `{"type":"REEL","title":<title>}`
+  - facebook: `facebookData` = `{"type":"REEL","title":<post_title>}`
 - If Metricool rejects the media, wait 1 minute (raw.githubusercontent caches) and try once more. If it fails again, report it. Do not keep retrying.
 - If one network's post is rejected because of `videoThumbnailUrl`, create that one post again without the cover and report it.
 
