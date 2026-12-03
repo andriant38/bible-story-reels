@@ -1,0 +1,421 @@
+{
+ "slug": "woman-who-touched-jesus-cloak",
+ "title": "The Woman Who Touched Jesus' Cloak",
+ "reference": "Mark 5:25–34",
+ "scenes": [
+  {
+   "text": "Twelve years of sickness. Every doctor failed. But one touch was enough.",
+   "bg": "storm",
+   "terrain": "valley",
+   "camera": "push",
+   "headline_y": 420,
+   "headline": [
+    {
+     "text": "12 years sick…",
+     "style": "hook"
+    },
+    {
+     "text": "one touch was enough.",
+     "style": "hook_accent"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.6,
+     "pose": "kneel",
+     "facing": 1
+    }
+   ]
+  },
+  {
+   "text": "A woman had suffered from bleeding for twelve years.",
+   "bg": "night",
+   "terrain": "plain",
+   "sun": false,
+   "stars": true,
+   "camera": "pan_right",
+   "headline": [
+    {
+     "text": "ONE",
+     "style": "big"
+    },
+    {
+     "text": "touch of",
+     "style": "small"
+    },
+    {
+     "text": "JESUS' CLOAK",
+     "style": "accent"
+    },
+    {
+     "text": "MARK 5:25–34",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "tent",
+     "x": 0.72,
+     "size": 0.6
+    },
+    {
+     "type": "person",
+     "x": 0.4,
+     "size": 0.75,
+     "pose": "pray",
+     "facing": 1
+    }
+   ]
+  },
+  {
+   "text": "She had spent everything she had on doctors. Instead of getting better, she grew worse.",
+   "bg": "dusk",
+   "terrain": "desert",
+   "camera": "pan_left",
+   "elements": [
+    {
+     "type": "city",
+     "x": 0.75,
+     "size": 0.7
+    },
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.8,
+     "props": [
+      "beard"
+     ],
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.48,
+     "size": 0.75,
+     "pose": "kneel",
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Then she heard about Jesus. A great crowd was pressing around him.",
+   "bg": "golden",
+   "terrain": "plain",
+   "rays": true,
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.18,
+     "size": 0.7,
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.75,
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.95,
+     "props": [
+      "staff"
+     ],
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.66,
+     "size": 0.75,
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.8,
+     "size": 0.7,
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "She thought: \"If I just touch his clothes, I will be healed.\"",
+   "bg": "dawn",
+   "terrain": "hill",
+   "camera": "pull",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.8,
+     "dy": -240,
+     "pose": "pray",
+     "facing": 1
+    }
+   ]
+  },
+  {
+   "text": "She came up behind him and touched his cloak. Immediately, her bleeding stopped.",
+   "bg": "golden",
+   "terrain": "valley",
+   "rays": true,
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.25,
+     "size": 0.7,
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.58,
+     "size": 1.0,
+     "props": [
+      "staff"
+     ],
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.44,
+     "size": 0.75,
+     "pose": "point",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.8,
+     "size": 0.7,
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Jesus turned around: \"Who touched my clothes?\"",
+   "bg": "desert",
+   "terrain": "mountains",
+   "camera": "pan_right",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.4,
+     "size": 1.0,
+     "props": [
+      "staff"
+     ],
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.6,
+     "size": 0.75,
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.74,
+     "size": 0.7,
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Trembling with fear, she fell at his feet and told him the whole truth.",
+   "bg": "dusk",
+   "terrain": "plain",
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.38,
+     "size": 1.0,
+     "props": [
+      "staff"
+     ],
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.58,
+     "size": 0.75,
+     "pose": "kneel",
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Jesus said: \"Daughter, your faith has healed you. Go in peace.\"",
+   "bg": "dawn",
+   "terrain": "sea",
+   "rays": true,
+   "camera": "pull",
+   "elements": [
+    {
+     "type": "palm",
+     "x": 0.8,
+     "size": 0.85,
+     "dy": 120
+    },
+    {
+     "type": "person",
+     "x": 0.4,
+     "size": 0.95,
+     "dy": 120,
+     "pose": "point",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.56,
+     "size": 0.8,
+     "dy": 120,
+     "pose": "praise",
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Under the Law, her illness made her unclean, and anyone she touched became unclean too.",
+   "bg": "night",
+   "terrain": "desert",
+   "sun": false,
+   "stars": true,
+   "camera": "pan_left",
+   "headline_y": 300,
+   "headline": [
+    {
+     "text": "THE CONTEXT",
+     "style": "label"
+    },
+    {
+     "text": "Unclean for 12 years.",
+     "style": "point"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.75,
+     "pose": "kneel",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.68,
+     "size": 0.75,
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.8,
+     "size": 0.7,
+     "facing": 1
+    }
+   ]
+  },
+  {
+   "text": "Jesus didn't just heal her body. He called her \"daughter\" in front of everyone.",
+   "bg": "golden",
+   "terrain": "mountains",
+   "rays": true,
+   "camera": "push",
+   "headline_y": 300,
+   "headline": [
+    {
+     "text": "THE MEANING",
+     "style": "label"
+    },
+    {
+     "text": "Jesus restores completely.",
+     "style": "point"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.44,
+     "size": 0.9,
+     "pose": "point",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.58,
+     "size": 0.8,
+     "pose": "arms_up",
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Today, bring one long struggle to Jesus, as honestly as she did.",
+   "bg": "dusk",
+   "terrain": "hill",
+   "camera": "pan_right",
+   "headline_y": 300,
+   "headline": [
+    {
+     "text": "FOR YOUR LIFE",
+     "style": "label"
+    },
+    {
+     "text": "Bring him your old struggle.",
+     "style": "point"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.8,
+     "dy": -240,
+     "pose": "pray"
+    }
+   ]
+  },
+  {
+   "text": "What struggle have you carried for a long time? Tell us in the comments. Tomorrow: Elijah and the prophets of Baal. Follow so you don't miss it.",
+   "bg": "golden",
+   "terrain": "valley",
+   "rays": true,
+   "camera": "pull",
+   "headline": [
+    {
+     "text": "\"Your faith has healed you.\"",
+     "style": "statement"
+    },
+    {
+     "text": "Mark 5:34",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.85,
+     "pose": "arms_up"
+    }
+   ],
+   "subtitle": "What struggle have you carried for a long time? Tell us in the comments. Tomorrow: Elijah and the prophets of Baal."
+  }
+ ],
+ "cover_scene": 8,
+ "cover_title": [
+  [
+   "ONE",
+   "white"
+  ],
+  [
+   "TOUCH",
+   "accent"
+  ]
+ ],
+ "cover_hook": "12 years sick… healed instantly.",
+ "caption": "Twelve years of sickness. Every doctor failed. But one touch was enough. ✨\n\nJesus didn't just heal her body. He restored her life, and called her \"daughter\" in front of everyone.\n\n\"Daughter, your faith has healed you. Go in peace.\" (Mark 5:34)\n\nWhat struggle have you carried for a long time? Tell us in the comments 👇\n\n📖 A Bible story every day. Follow for the next one.\n\n#BibleStory #JesusMiracles #DailyDevotional",
+ "cover_label": "BIBLE STORY"
+}

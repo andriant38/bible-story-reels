@@ -12,6 +12,7 @@ Optional keys in the story JSON:
   "cover_title": [["LAZARUS", "white"], ["DIBANGKITKAN", "accent"]]
   "cover_hook":  one short line under the title (default: the hook headline)
   "cover_bg":    palette override for the cover picture, e.g. "dawn"
+  "cover_label": text of the series pill (default "KISAH ALKITAB")
 """
 import argparse
 import json
@@ -63,7 +64,7 @@ def make_cover(story, out):
 
     # series pill
     pf = font("Bold", 38)
-    label = "KISAH ALKITAB"
+    label = story.get("cover_label", "KISAH ALKITAB")
     tw = d.textlength(label, font=pf)
     px, py, ph = W / 2, 380, 72
     d.rounded_rectangle([px - tw / 2 - 34, py, px + tw / 2 + 34, py + ph], 36, fill=ACCENT + (255,))
