@@ -130,6 +130,7 @@ python3 engine/cover.py stories/<slug>.json --out covers/$TODAY-<slug>.jpg
 - **`youtube_title`**: the same idea plus at most one emoji and `#shorts`, e.g. "She Touched Jesus in a Crowd… and He Felt It 😳 #shorts". Keep the first 40 characters strong, because that is what shows in the feed.
 - **Caption first line:** the same hook in conversational American English, ending with one emoji.
 - Use `post_title` for `tiktokData.title` and `facebookData.title`.
+- **Inside the video, too:** scene 2's title card uses the cover title (`big` = line 1, `small` = a 2–3 word bridge, `accent` = line 2, then `ref`), never the plain story name. The scene 1 hook card must use different words from the title card (a contrast works: "Doctors gave up…" / "Jesus didn't."). Keep each hook line short enough to fit on one line (about 18 characters).
 
 Story keys for the cover:
 
