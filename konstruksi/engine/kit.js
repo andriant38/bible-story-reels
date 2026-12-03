@@ -1221,6 +1221,61 @@ F.embankment = (s) => {
   } };
 };
 
+F.coal_lump = (s) => {
+  // a lump of coal built from a few chunks. color, shine 0..1 (dull lignite .. glossy bituminous), wood (fibre streaks),
+  // drops (n water droplets; anim 'dry' shrinks them), anim 'crack' (slaking: chunks split apart, crumbs fall), spin
+  const g = new THREE.Group(); const inner = new THREE.Group(); const r = s.r ?? 0.5; inner.position.y = r * 0.85; g.add(inner);
+  const sh = s.shine ?? 0.3; const m = mat(s.color ?? 0x1c1a19, { rough: 0.95 - sh * 0.8, metal: sh * 0.12, flat: true });
+  const rr = rng(s.seed ?? 7); const n = s.pieces ?? 6; const chunks = [];
+  for (let i = 0; i < n; i++) {
+    const geo = new THREE.IcosahedronGeometry(r * (0.5 + rr() * 0.15), 1); const pos = geo.attributes.position; const sd = rr() * 100;
+    // displace by a hash of the vertex position, so shared corners move together and faces stay closed
+    const hsh = (x, y, z) => { const v = Math.sin(x * 127.1 + y * 311.7 + z * 74.7 + sd) * 43758.5453; return v - Math.floor(v); };
+    for (let k = 0; k < pos.count; k++) { const x = pos.getX(k), y = pos.getY(k), z = pos.getZ(k); const f = 0.85 + hsh(Math.round(x * 1e3), Math.round(y * 1e3), Math.round(z * 1e3)) * 0.3; pos.setXYZ(k, x * f, y * f * 0.85, z * f); }
+    geo.computeVertexNormals();
+    const a = (i / n) * Math.PI * 2 + rr(); const dir = new V3(Math.cos(a), (rr() - 0.4) * 0.8, Math.sin(a)).normalize();
+    const c = mesh(geo, m); const home = dir.clone().multiplyScalar(r * 0.32); c.position.copy(home); c.rotation.set(rr() * 3, rr() * 3, rr() * 3);
+    inner.add(c); chunks.push({ c, home, dir, rot: c.rotation.clone() });
+  }
+  if (s.wood) { const wm = mat(s.wood_color ?? 0x6b4a2e, { rough: 1 }); for (let i = 0; i < 5; i++) { const b = box(r * (0.6 + rr() * 0.4), 0.025 * r, 0.04 * r, wm, (rr() - 0.5) * r * 0.3, (rr() - 0.5) * r * 0.8, r * 0.66); b.rotation.z = (rr() - 0.5) * 0.25; b.castShadow = false; inner.add(b); } }
+  const drops = [];
+  if (s.drops) { const dm = mat(0x6fb6e8, { rough: 0.05, metal: 0.1, opacity: 0.85 }); for (let i = 0; i < s.drops; i++) { const d = mesh(new THREE.SphereGeometry(r * 0.07, 10, 8), dm, false); const a = rr() * Math.PI * 2, b = (rr() - 0.3) * 1.2; d.position.set(Math.cos(a) * Math.cos(b) * r * 0.78, Math.sin(b) * r * 0.6, Math.sin(a) * Math.cos(b) * r * 0.78); inner.add(d); drops.push(d); } }
+  const crumbs = []; if (s.anim === 'crack') { for (let i = 0; i < 14; i++) { const c = mesh(new THREE.IcosahedronGeometry(r * (0.06 + rr() * 0.08), 0), m); const a = rr() * Math.PI * 2, d = r * (0.8 + rr() * 0.9); c.position.set(Math.cos(a) * d, r * 0.05, Math.sin(a) * d); c.visible = false; g.add(c); crumbs.push([c, rr()]); } }
+  return { group: g, update(p, t) {
+    if (s.spin) inner.rotation.y = t * (s.spin === true ? 0.35 : s.spin);
+    if (s.anim === 'crack') { const q = easeIO(clamp((p - 0.15) / 0.7)); for (const k of chunks) { k.c.position.copy(k.home).addScaledVector(k.dir, q * r * 0.45); k.c.position.y -= q * r * 0.25 * (k.dir.y + 1); k.c.rotation.set(k.rot.x + q * k.dir.x * 0.6, k.rot.y, k.rot.z + q * k.dir.z * 0.6); } crumbs.forEach(([c, d]) => (c.visible = q > d * 0.9)); }
+    if (s.anim === 'dry') { const q = 1 - clamp(p / 0.85); drops.forEach((d) => d.scale.setScalar(Math.max(q, 0.001))); }
+  } };
+};
+F.streak = (s) => {
+  // streak test: white porcelain tile, a line of colour drawn across it by a small coal chip (anim draw)
+  const g = new THREE.Group(); const L = s.length ?? 0.9;
+  g.add(box(1.2, 0.04, 0.5, mat(0xf4f4f0, { rough: 0.35 }), 0, 0.02, 0));
+  const line = box(1, 0.004, 0.06, mat(s.color ?? 0x6b4a2e, { rough: 1 }), 0, 0.042, 0); line.geometry.translate(0.5, 0, 0); line.position.x = -L / 2; line.castShadow = false; g.add(line);
+  const chip = mesh(new THREE.IcosahedronGeometry(0.09, 0), mat(s.chip ?? 0x2a2420, { rough: 0.8, flat: true })); g.add(chip);
+  return { group: g, update(p) { const q = s.anim === 'draw' ? easeIO(clamp((p - 0.1) / 0.7)) : 1; line.scale.x = Math.max(L * q, 0.001); chip.position.set(-L / 2 + L * q, 0.11, 0); chip.rotation.z = -0.6; } };
+};
+F.bar = (s) => {
+  // bar of a chart: grows to h (anim grow), label above when grown
+  const g = new THREE.Group(); const h = s.h ?? 3;
+  const b = box(s.w ?? 1, 1, s.d ?? 1, mat(s.color ?? 0xffc400, { rough: 0.6, emissive: s.glow ? s.color : 0, ei: 0.15 })); b.geometry.translate(0, 0.5, 0); g.add(b);
+  const lab = s.label ? textSprite(s.label, { size: s.label_size ?? 0.45, color: s.label_color, bg: s.label_bg }) : null; if (lab) g.add(lab);
+  return { group: g, update(p) { const q = s.anim === 'grow' ? easeIO(clamp(p / 0.8)) : (s.anim === 'shrink' ? 1 - 0.0 * p : 1); b.scale.y = Math.max(h * q, 0.001); if (lab) { lab.position.y = h * q + (s.label_size ?? 0.45) * 0.9; lab.visible = q > 0.85; } } };
+};
+F.calorimeter = (s) => {
+  // bomb calorimeter on a lab bench; the reading appears at show_at
+  const g = new THREE.Group(); const wm = mat(0xe9ecef, { rough: 0.4 }), st = mat(C.steel, { rough: 0.3, metal: 0.6 });
+  g.add(box(3.2, 0.9, 1.6, mat(0x5b6670, { rough: 0.7 }), 0, 0.45, 0)); // bench
+  g.add(box(1.3, 1.0, 1.0, wm, -0.6, 1.4, 0));
+  const lid = cyl(0.32, 0.32, 0.25, st); lid.position.set(-0.6, 2.0, 0); g.add(lid);
+  const bomb = cyl(0.18, 0.18, 0.5, st); bomb.position.set(0.55, 1.15, 0.2); g.add(bomb);
+  g.add(box(0.9, 0.55, 0.06, mat(0x15191c, { rough: 0.3 }), -0.6, 1.5, 0.52));
+  const disp = textSprite(s.text ?? '5.000 kcal/kg', { size: 0.15, color: '#5dff8a', bg: 'rgba(8,18,10,0.95)' }); disp.position.set(-0.6, 1.52, 0.6); g.add(disp);
+  const tray = mesh(new THREE.CylinderGeometry(0.16, 0.12, 0.08, 16), st); tray.position.set(1.05, 0.94, -0.2); g.add(tray);
+  const powder = mesh(new THREE.CylinderGeometry(0.13, 0.13, 0.03, 16), mat(0x1c1a19)); powder.position.set(1.05, 0.99, -0.2); g.add(powder);
+  return { group: g, update(p) { disp.visible = p >= (s.show_at ?? 0.5); } };
+};
+
 // ---------------------------------------------------------------- worlds
 const SKY = {
   day: { top: '#5f97d6', bottom: '#dfe9f1', sun: 3.2, hemi: 1.3, sunColor: 0xfff4e0, dir: [60, 90, 40], fog: 0xd9e4ee },

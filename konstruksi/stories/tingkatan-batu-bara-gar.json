@@ -1,0 +1,1231 @@
+{
+  "slug": "tingkatan-batu-bara-gar",
+  "title": "Tingkatan Batu Bara (GAR) dan Cara Membedakannya",
+  "topic": "tambang",
+  "series": "FAKTA TAMBANG #3",
+  "cover": {
+    "lines": [
+      "GAR 3400",
+      "vs",
+      "GAR 6500"
+    ],
+    "highlight": 1,
+    "sticker": "BEDANYA APA?",
+    "dur": 1.2,
+    "y": 520,
+    "bottom": "cara membedakan batu bara di lapangan",
+    "frame_at": 0.6
+  },
+  "scenes": [
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Batu bara GAR tiga ribu empat ratus dan enam ribu lima ratus. Harganya bisa beda lebih dari dua kali lipat. Bedanya apa?",
+      "subtitle": "Batu bara GAR 3.400 dan GAR 6.500. Harganya bisa beda lebih dari dua kali lipat. Bedanya apa?",
+      "headline": [
+        {
+          "text": "GAR 3400 vs 6500",
+          "style": "hook"
+        },
+        {
+          "text": "BEDANYA APA?",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 280,
+      "time": "golden",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -52,
+          -6
+        ],
+        "dist": 95,
+        "height": 45,
+        "angle": 25,
+        "sweep": 16
+      },
+      "objects": [
+        {
+          "type": "ore_pile",
+          "pos": [
+            -10,
+            -60,
+            -8
+          ],
+          "radius": 14,
+          "h": 9,
+          "color": 1841689
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            14,
+            -60,
+            10
+          ],
+          "radius": 10,
+          "h": 7,
+          "color": 2827810,
+          "seed": 5
+        },
+        {
+          "type": "excavator",
+          "pos": [
+            2,
+            -60,
+            -22
+          ],
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.5
+        },
+        {
+          "name": "excavator",
+          "at": 0.5,
+          "loop": true,
+          "vol": 0.35,
+          "after_cover": true
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 4,
+      "text": "Ini tingkatan batu bara, dan cara membedakannya langsung di lapangan.",
+      "headline": [
+        {
+          "text": "FAKTA",
+          "style": "big"
+        },
+        {
+          "text": "TAMBANG #3",
+          "style": "accent"
+        },
+        {
+          "text": "tingkatan batu bara & cara membedakannya",
+          "style": "small"
+        }
+      ],
+      "headline_y": 190,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          0.5,
+          0
+        ],
+        "dist": 7.2,
+        "height": 1.6,
+        "angle": 0,
+        "sweep": 20
+      },
+      "objects": [
+        {
+          "type": "coal_lump",
+          "pos": [
+            -1.5,
+            0,
+            0
+          ],
+          "r": 0.65,
+          "color": 4864038,
+          "shine": 0.05,
+          "wood": true,
+          "spin": 0.3,
+          "seed": 3
+        },
+        {
+          "type": "coal_lump",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "r": 0.65,
+          "color": 2827810,
+          "shine": 0.35,
+          "spin": 0.3,
+          "seed": 5
+        },
+        {
+          "type": "coal_lump",
+          "pos": [
+            1.5,
+            0,
+            0
+          ],
+          "r": 0.65,
+          "color": 1118481,
+          "shine": 0.9,
+          "spin": 0.3,
+          "seed": 9
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.6
+        },
+        {
+          "name": "impact",
+          "at": 0.3,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 4,
+      "text": "GAR artinya gross as received. Nilai kalori batu bara saat diterima, kadar airnya ikut dihitung. Satuannya kilokalori per kilogram.",
+      "subtitle": "GAR = Gross As Received: nilai kalori batu bara saat diterima, kadar airnya ikut dihitung. Satuannya kkal/kg.",
+      "headline": [
+        {
+          "text": "GAR = GROSS AS RECEIVED",
+          "style": "label"
+        },
+        {
+          "text": "kalori + air ikut dihitung (kcal/kg)",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          0.5,
+          0
+        ],
+        "dist": 3.2,
+        "height": 0.7,
+        "angle": -15,
+        "sweep": 20
+      },
+      "objects": [
+        {
+          "type": "coal_lump",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "r": 0.6,
+          "color": 2827810,
+          "shine": 0.35,
+          "drops": 26,
+          "spin": 0.25,
+          "seed": 5
+        },
+        {
+          "type": "label",
+          "pos": [
+            0.75,
+            1.35,
+            0.3
+          ],
+          "text": "AIR",
+          "size": 0.18,
+          "bg": "rgba(40,120,200,0.92)",
+          "show_at": 0.3
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.25
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 8,
+      "text": "Di pasar, patokannya lima kelas. GAR tiga ribu empat ratus, empat ribu dua ratus, lima ribu, lima ribu delapan ratus, dan enam ribu lima ratus.",
+      "subtitle": "Di pasar, patokannya 5 kelas: GAR 3.400, 4.200, 5.000, 5.800, dan 6.500 kkal/kg.",
+      "headline": [
+        {
+          "text": "5 KELAS GAR",
+          "style": "label"
+        },
+        {
+          "text": "kkal/kg",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          3.0,
+          0
+        ],
+        "dist": 15,
+        "height": 1.5,
+        "angle": 0,
+        "sweep": 12
+      },
+      "objects": [
+        {
+          "type": "bar",
+          "pos": [
+            -2.4,
+            0,
+            0
+          ],
+          "w": 0.85,
+          "d": 0.85,
+          "h": 2.6153846153846154,
+          "color": 5915952,
+          "anim": "grow",
+          "label": "3.400",
+          "label_size": 0.65,
+          "start": 0.0,
+          "end": 0.35
+        },
+        {
+          "type": "bar",
+          "pos": [
+            -1.2,
+            0,
+            0
+          ],
+          "w": 0.85,
+          "d": 0.85,
+          "h": 3.230769230769231,
+          "color": 4601382,
+          "anim": "grow",
+          "label": "4.200",
+          "label_size": 0.65,
+          "start": 0.12,
+          "end": 0.47
+        },
+        {
+          "type": "bar",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "w": 0.85,
+          "d": 0.85,
+          "h": 3.8461538461538463,
+          "color": 3090724,
+          "anim": "grow",
+          "label": "5.000",
+          "label_size": 0.65,
+          "start": 0.24,
+          "end": 0.59
+        },
+        {
+          "type": "bar",
+          "pos": [
+            1.1999999999999997,
+            0,
+            0
+          ],
+          "w": 0.85,
+          "d": 0.85,
+          "h": 4.461538461538462,
+          "color": 2236188,
+          "anim": "grow",
+          "label": "5.800",
+          "label_size": 0.65,
+          "start": 0.36,
+          "end": 0.71
+        },
+        {
+          "type": "bar",
+          "pos": [
+            2.4,
+            0,
+            0
+          ],
+          "w": 0.85,
+          "d": 0.85,
+          "h": 5.0,
+          "color": 1184274,
+          "anim": "grow",
+          "label": "6.500",
+          "label_size": 0.65,
+          "start": 0.48,
+          "end": 0.83
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        },
+        {
+          "name": "impact",
+          "at": 1.2,
+          "vol": 0.25
+        },
+        {
+          "name": "impact",
+          "at": 6.0,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 8,
+      "text": "Polanya sederhana. Semakin tinggi GAR, semakin sedikit kandungan airnya, dan semakin besar panasnya.",
+      "headline": [
+        {
+          "text": "GAR NAIK",
+          "style": "label"
+        },
+        {
+          "text": "air turun · panas naik",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          3.0,
+          0
+        ],
+        "dist": 15,
+        "height": 1.5,
+        "angle": 0,
+        "sweep": -12
+      },
+      "objects": [
+        {
+          "type": "bar",
+          "pos": [
+            -2.62,
+            0,
+            0
+          ],
+          "w": 0.4,
+          "d": 0.6,
+          "h": 2.6153846153846154,
+          "color": 16747039,
+          "anim": "grow",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "type": "bar",
+          "pos": [
+            -2.1799999999999997,
+            0,
+            0
+          ],
+          "w": 0.4,
+          "d": 0.6,
+          "h": 4.05,
+          "color": 4034518,
+          "anim": "grow",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "type": "bar",
+          "pos": [
+            -1.42,
+            0,
+            0
+          ],
+          "w": 0.4,
+          "d": 0.6,
+          "h": 3.230769230769231,
+          "color": 16747039,
+          "anim": "grow",
+          "start": 0.08,
+          "end": 0.48000000000000004
+        },
+        {
+          "type": "bar",
+          "pos": [
+            -0.98,
+            0,
+            0
+          ],
+          "w": 0.4,
+          "d": 0.6,
+          "h": 3.15,
+          "color": 4034518,
+          "anim": "grow",
+          "start": 0.08,
+          "end": 0.48000000000000004
+        },
+        {
+          "type": "bar",
+          "pos": [
+            -0.22,
+            0,
+            0
+          ],
+          "w": 0.4,
+          "d": 0.6,
+          "h": 3.8461538461538463,
+          "color": 16747039,
+          "anim": "grow",
+          "start": 0.16,
+          "end": 0.56
+        },
+        {
+          "type": "bar",
+          "pos": [
+            0.22,
+            0,
+            0
+          ],
+          "w": 0.4,
+          "d": 0.6,
+          "h": 2.3400000000000003,
+          "color": 4034518,
+          "anim": "grow",
+          "start": 0.16,
+          "end": 0.56
+        },
+        {
+          "type": "bar",
+          "pos": [
+            0.9799999999999998,
+            0,
+            0
+          ],
+          "w": 0.4,
+          "d": 0.6,
+          "h": 4.461538461538462,
+          "color": 16747039,
+          "anim": "grow",
+          "start": 0.24,
+          "end": 0.64
+        },
+        {
+          "type": "bar",
+          "pos": [
+            1.4199999999999997,
+            0,
+            0
+          ],
+          "w": 0.4,
+          "d": 0.6,
+          "h": 1.53,
+          "color": 4034518,
+          "anim": "grow",
+          "start": 0.24,
+          "end": 0.64
+        },
+        {
+          "type": "bar",
+          "pos": [
+            2.1799999999999997,
+            0,
+            0
+          ],
+          "w": 0.4,
+          "d": 0.6,
+          "h": 5.0,
+          "color": 16747039,
+          "anim": "grow",
+          "start": 0.32,
+          "end": 0.72
+        },
+        {
+          "type": "bar",
+          "pos": [
+            2.62,
+            0,
+            0
+          ],
+          "w": 0.4,
+          "d": 0.6,
+          "h": 1.08,
+          "color": 4034518,
+          "anim": "grow",
+          "start": 0.32,
+          "end": 0.72
+        },
+        {
+          "type": "label",
+          "pos": [
+            -1.6,
+            6.0,
+            0
+          ],
+          "text": "KALORI",
+          "size": 0.7,
+          "bg": "rgba(255,138,31,0.95)",
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            1.6,
+            6.0,
+            0
+          ],
+          "text": "AIR",
+          "size": 0.7,
+          "bg": "rgba(61,143,214,0.95)",
+          "color": "#fff"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 4,
+      "text": "Yang paling rendah disebut lignit. Warnanya cokelat kehitaman, kusam, ringan, dan kadang masih terlihat serat kayunya.",
+      "headline": [
+        {
+          "text": "KALORI RENDAH: LIGNIT",
+          "style": "label"
+        },
+        {
+          "text": "cokelat kehitaman · kusam · serat kayu",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          0.55,
+          0
+        ],
+        "dist": 2.9,
+        "height": 0.8,
+        "angle": -20,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "color": 4864038,
+          "shine": 0.05,
+          "wood": true,
+          "seed": 3,
+          "type": "coal_lump",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "r": 0.6,
+          "spin": 0.2
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 4,
+      "text": "Di tengah ada sub bituminus. Hitam kecokelatan dan agak mengkilap. Inilah yang paling banyak ditambang di Indonesia.",
+      "subtitle": "Di tengah ada sub-bituminus. Hitam kecokelatan dan agak mengkilap. Inilah yang paling banyak ditambang di Indonesia.",
+      "headline": [
+        {
+          "text": "KALORI MENENGAH: SUB-BITUMINUS",
+          "style": "label"
+        },
+        {
+          "text": "hitam kecokelatan · agak mengkilap",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          0.55,
+          0
+        ],
+        "dist": 2.9,
+        "height": 0.8,
+        "angle": 10,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "color": 2827810,
+          "shine": 0.35,
+          "seed": 5,
+          "type": "coal_lump",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "r": 0.6,
+          "spin": 0.2
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 4,
+      "text": "Yang paling tinggi, bituminus. Hitam pekat, mengkilap, keras, dan terasa lebih berat.",
+      "headline": [
+        {
+          "text": "KALORI TINGGI: BITUMINUS",
+          "style": "label"
+        },
+        {
+          "text": "hitam pekat · mengkilap · keras",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          0.55,
+          0
+        ],
+        "dist": 2.9,
+        "height": 0.8,
+        "angle": 40,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "color": 1118481,
+          "shine": 0.9,
+          "seed": 9,
+          "type": "coal_lump",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "r": 0.6,
+          "spin": 0.2
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        },
+        {
+          "name": "impact",
+          "at": 0.4,
+          "vol": 0.25
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 4,
+      "text": "Cara cepat di lapangan. Pertama, gores ke bagian belakang keramik yang tidak mengkilap. Lignit meninggalkan garis cokelat, bituminus garis hitam.",
+      "subtitle": "Cara cepat di lapangan: gores ke bagian belakang keramik yang tidak mengkilap. Lignit = garis cokelat, bituminus = garis hitam.",
+      "headline": [
+        {
+          "text": "CARA 1: UJI GORES",
+          "style": "label"
+        },
+        {
+          "text": "cokelat = lignit · hitam = bituminus",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          0.05,
+          0.05
+        ],
+        "dist": 1.0,
+        "height": 2.4,
+        "angle": 0,
+        "sweep": 6
+      },
+      "objects": [
+        {
+          "type": "streak",
+          "pos": [
+            0,
+            0,
+            -0.35
+          ],
+          "color": 8017204,
+          "chip": 4864038,
+          "anim": "draw"
+        },
+        {
+          "type": "streak",
+          "pos": [
+            0,
+            0,
+            0.35
+          ],
+          "color": 1447446,
+          "chip": 1118481,
+          "anim": "draw",
+          "start": 0.25
+        },
+        {
+          "type": "label",
+          "pos": [
+            -0.3,
+            0.06,
+            -0.52
+          ],
+          "text": "LIGNIT",
+          "size": 0.09,
+          "bg": "rgba(255,196,0,0.92)",
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            -0.25,
+            0.06,
+            0.18
+          ],
+          "text": "BITUMINUS",
+          "size": 0.09,
+          "bg": "rgba(255,196,0,0.92)",
+          "color": "#111",
+          "show_at": 0.3
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "golden",
+      "shadow_size": 4,
+      "text": "Kedua, jemur beberapa hari. Lignit cepat retak dan hancur karena airnya menguap. Batu bara kalori tinggi tetap utuh.",
+      "headline": [
+        {
+          "text": "CARA 2: JEMUR",
+          "style": "label"
+        },
+        {
+          "text": "lignit retak · kalori tinggi utuh",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          0.55,
+          0
+        ],
+        "dist": 6.2,
+        "height": 1.6,
+        "angle": -8,
+        "sweep": 16
+      },
+      "objects": [
+        {
+          "type": "coal_lump",
+          "pos": [
+            -0.8,
+            0,
+            0
+          ],
+          "r": 0.55,
+          "color": 4864038,
+          "shine": 0.05,
+          "wood": true,
+          "anim": "crack",
+          "seed": 3
+        },
+        {
+          "type": "coal_lump",
+          "pos": [
+            0.8,
+            0,
+            0
+          ],
+          "r": 0.55,
+          "color": 1118481,
+          "shine": 0.9,
+          "seed": 9
+        },
+        {
+          "type": "label",
+          "pos": [
+            -0.8,
+            1.45,
+            0
+          ],
+          "text": "LIGNIT",
+          "size": 0.17,
+          "bg": "rgba(255,196,0,0.92)",
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            0.8,
+            1.45,
+            0
+          ],
+          "text": "BITUMINUS",
+          "size": 0.17,
+          "bg": "rgba(255,196,0,0.92)",
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "longsor",
+          "at": 2.0,
+          "len": 2.5,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 6,
+      "text": "Tapi itu hanya perkiraan. Angka GAR yang pasti hanya dari uji laboratorium, pakai alat bom kalorimeter.",
+      "headline": [
+        {
+          "text": "ANGKA PASTI?",
+          "style": "label"
+        },
+        {
+          "text": "uji lab · bom kalorimeter",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "push",
+        "target": [
+          0.2,
+          1.3,
+          0
+        ],
+        "dist": 7.0,
+        "height": 1.0,
+        "angle": -12,
+        "sweep": 10
+      },
+      "objects": [
+        {
+          "type": "calorimeter",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "text": "5.012 kcal/kg",
+          "show_at": 0.45
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 3.0,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Batu bara di tambangmu GAR berapa? Tulis di komentar. Dan follow untuk fakta tambang berikutnya.",
+      "headline": [
+        {
+          "text": "TAMBANGMU GAR BERAPA?",
+          "style": "statement"
+        },
+        {
+          "text": "TULIS DI KOMENTAR · FOLLOW @ant_proyek",
+          "style": "ref"
+        }
+      ],
+      "headline_y": 230,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -40,
+          0
+        ],
+        "dist": 240,
+        "height": 120,
+        "angle": 200,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "type": "ore_pile",
+          "pos": [
+            -10,
+            -60,
+            -8
+          ],
+          "radius": 14,
+          "h": 9,
+          "color": 1841689
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            14,
+            -60,
+            10
+          ],
+          "radius": 10,
+          "h": 7,
+          "color": 2827810,
+          "seed": 5
+        },
+        {
+          "type": "excavator",
+          "pos": [
+            2,
+            -60,
+            -22
+          ],
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "whoosh",
+          "at": 0.1,
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}
