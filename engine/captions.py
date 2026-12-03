@@ -18,14 +18,16 @@ import re
 import sys
 
 GENERIC = {"kisahalkitab", "renunganharian", "kristenindonesia", "ayatalkitab", "imankristen", "biblestory",
-           "renungankristen", "firmantuhan", "reelsindonesia", "kristentiktok", "fyp", "shorts"}
+           "renungankristen", "firmantuhan", "reelsindonesia", "kristentiktok", "fyp", "shorts",
+           "dailydevotional", "christianreels", "bibleverse", "wordofgod", "faithinjesus", "christiantiktok",
+           "christianfaith", "jesus"}
 
 PLATFORM_TAGS = {
-    "instagram": (3, ["#KisahAlkitab", "#RenunganHarian", "#RenunganKristen", "#KristenIndonesia",
-                      "#AyatAlkitab", "#FirmanTuhan", "#ReelsIndonesia"]),
-    "tiktok": (1, ["#KisahAlkitab", "#RenunganKristen", "#KristenTikTok", "#fyp"]),
-    "youtube": (1, ["#Shorts", "#KisahAlkitab"]),
-    "facebook": (1, ["#KisahAlkitab", "#RenunganHarian"]),
+    "instagram": (3, ["#BibleStory", "#DailyDevotional", "#ChristianReels", "#BibleVerse",
+                      "#WordOfGod", "#FaithInJesus", "#ChristianFaith"]),
+    "tiktok": (1, ["#BibleStory", "#ChristianTikTok", "#Jesus", "#fyp"]),
+    "youtube": (1, ["#Shorts", "#BibleStory"]),
+    "facebook": (1, ["#BibleStory", "#DailyDevotional"]),
 }
 
 

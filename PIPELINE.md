@@ -1,6 +1,6 @@
 # Daily Bible-story reel: how to run it
 
-This is the full procedure for one daily run. Every day the run creates **one new** Indonesian Bible-story reel in the silhouette style, then schedules it in Metricool for Facebook, Instagram, TikTok and YouTube Shorts. It publishes **automatically, with no human review**, as the owner asked.
+This is the full procedure for one daily run. Every day the run creates **one new** English Bible-story reel in the silhouette style, then schedules it in Metricool for Facebook, Instagram, TikTok and YouTube Shorts. It publishes **automatically, with no human review**, as the owner asked.
 
 Tools needed: the ElevenLabs connector (`creative_*`), the Metricool connector, Bash with ffmpeg and Python (Pillow and numpy), and git push access to this repo.
 
@@ -13,40 +13,41 @@ cd /home/user/bible-story-reels && git pull --ff-only origin main
 TODAY=$(TZ=Asia/Jakarta date +%F)
 ```
 
-- Read `posted.json`. **Do not repeat** a story (slug) that is already in it.
+- Read `posted.json`. **Do not repeat** a story that is already in it, in either language (entries before 2026-12-04 are Indonesian slugs of the same stories, e.g. `yunus-dan-ikan-besar` = Jonah).
 - If `posted.json` already has an entry for `$TODAY`, stop: today is done.
 
 ## 1. Choose a story and write the script
 
 - **Take the first title in `queue.json`** and remove it from the queue in the same commit. The *new* first title is tomorrow's story; tease it in the closing scene. If the queue has fewer than 5 titles left, append new ones that are not in `posted.json`. (Otherwise) pick a well-known Bible story that is not in `posted.json`. Vary it: alternate Old and New Testament, and mix stories, parables and miracles. Ideas: Nuh & bahtera, Abraham & Ishak, Yusuf dijual saudaranya, Musa & semak menyala, Laut Teberau terbelah, Tembok Yerikho, Gideon & 300 orang, Simson, Rut & Naomi, Samuel dipanggil Tuhan, Elia & nabi Baal, Daniel di gua singa, Sadrakh Mesakh Abednego, Yunus & ikan besar, Ester, Kelahiran Yesus, Yesus meredakan badai, Yesus memberi makan 5000 orang, Petrus berjalan di atas air, Zakheus, Anak yang hilang, Orang Samaria yang baik hati, Lazarus dibangkitkan, Perjamuan terakhir, Penyaliban, Kebangkitan, Saulus bertobat, and so on.
-- Language: **Indonesian**. Stay faithful to the Bible text; use wording close to the Terjemahan Baru (TB) for any quoted verse. Do not add details that are not in the Bible.
-- Length: **12–14 scenes**, total narration **140–160 words** (the Deden Cahya voice runs about 0.5 s per word; 174 words gave a 97 s video) (keep the final video UNDER 90 seconds, because Facebook Reels may reject longer videos).
+- Language: **English** (the owner switched every platform to English on 2026-12-03). Stay faithful to the Bible text; quote verses in the wording of the **World English Bible (WEB)**, which is public domain. Do not quote NIV/ESV/NLT word for word. Do not add details that are not in the Bible.
+- Length: **12–14 scenes**, total narration **160–180 words** (the English voice runs about 0.4 s per word; 173 words gave an 81 s video) (keep the final video UNDER 90 seconds, because Facebook Reels may reject longer videos).
 - Structure. The owner wants every video to have **a strong hook** and **real understanding for the viewer**:
   1. **HOOK, scene 1 (3–5 s, no title yet).** One or two short sentences that stop the scroll. Use one of these patterns, and vary them from day to day:
-     - a shocking contrast ("Seluruh dunia menertawakannya. Tapi ia tetap membangun.")
-     - a direct question to the viewer ("Pernah merasa doamu tidak dijawab?")
-     - a surprising fact ("Raja paling bijak di dunia… berakhir menyembah berhala.")
-     - "what would you do" ("Kalau kamu harus memilih: berhenti berdoa, atau dilempar ke gua singa?")
-     Put the hook ON SCREEN as big text: a `headline` with style `hook` (and `hook_accent` for the key word), `headline_y` about 420. Its `subtitle` can be a short line. Never start with "Pada suatu hari" or with the title.
+     - a shocking contrast ("The whole world laughed at him. He kept building anyway.")
+     - a direct question to the viewer ("Ever felt like your prayers go unanswered?")
+     - a surprising fact ("The wisest king who ever lived… ended up worshipping idols.")
+     - "what would you do" ("Stop praying, or be thrown to the lions. What would you choose?")
+     Put the hook ON SCREEN as big text: a `headline` with style `hook` (and `hook_accent` for the key word), `headline_y` about 420. Its `subtitle` can be a short line. Never start with "Once upon a time" or with the title.
   2. **TITLE, scene 2.** The title card (`big`, `small`, `accent`, `ref`) on the first story beat.
   3. **The story**, scene by scene, as short narrative sentences that build tension.
   4. **The climax.**
-  5. **UNDERSTANDING, 2–3 scenes.** This is what the viewer takes home. Each scene gets a `headline` that starts with a `label` (orange, e.g. "MAKNANYA", "KONTEKSNYA", "UNTUK HIDUPMU") and continues with a `point` (one short line):
+  5. **UNDERSTANDING, 2–3 scenes.** This is what the viewer takes home. Each scene gets a `headline` that starts with a `label` (orange, e.g. "THE CONTEXT", "THE MEANING", "FOR YOUR LIFE") and continues with a `point` (one short line):
      - **Context or meaning:** explain something the viewer may not know, for example why it mattered then, what a word means, or the cultural background. Keep it accurate to the Bible; do not invent history.
      - **The lesson:** the one truth of this story, said plainly.
-     - **Application:** one concrete thing to do today ("Hari ini, coba…"), something practical, not preachy.
-  6. **The closing scene:** the key verse (`statement` plus `ref`), then a specific question to the viewer plus "Tulis di kolom komentar."
-  7. **Follow teaser, the last line of the closing narration.** Example: "Besok: kisah Petrus berjalan di atas air. Follow, supaya tidak ketinggalan." Use the next title in `queue.json`. Followers are the main monetization requirement, so never skip this.
-  - Speak directly to the viewer with "kamu". Keep every sentence short enough to read in one breath.
-- Write it to `stories/<slug>.json` using the format below. **Copy `stories/daud-melawan-goliat.json` as the model.**
+     - **Application:** one concrete thing to do today ("Today, try…"), something practical, not preachy.
+  6. **The closing scene:** the key verse (`statement` plus `ref`), then a specific question to the viewer plus "Tell us in the comments."
+  7. **Follow teaser, the last line of the closing narration.** Example: "Tomorrow: Peter walks on water. Follow so you don't miss it." Use the next title in `queue.json`. Followers are the main monetization requirement, so never skip this.
+  - Speak directly to the viewer with "you". Keep every sentence short enough to read in one breath.
+- The cover pill reads "BIBLE STORY" by default.
+- Write it to `stories/<slug>.json` using the format below. **Copy `stories/woman-who-touched-jesus-cloak.json` as the model** (the older stories are the Indonesian versions).
 
 ### Story JSON format
 
 ```jsonc
 {
-  "slug": "nuh-dan-bahtera",            // lowercase-with-dashes, unique
-  "title": "Nuh dan Bahtera",
-  "reference": "Kejadian 6–9",
+  "slug": "noah-and-the-ark",           // lowercase-with-dashes, unique
+  "title": "Noah and the Ark",
+  "reference": "Genesis 6–9",
   "scenes": [
     {
       "text": "Narration spoken for this scene (1–2 sentences).",
@@ -55,12 +56,13 @@ TODAY=$(TZ=Asia/Jakarta date +%F)
       "terrain": "mountains|valley|plain|desert|sea|hill",
       "camera": "push|pull|pan_left|pan_right|static",   // optional
       "sun_x": 0.5, "stars": false, "rays": false, "clouds": false, "rainbow": false, "parted": false,  // optional (parted = Red Sea walls of water)
-      "headline": [ {"text": "NUH", "style": "big"}, {"text": "dan", "style": "small"},
-                    {"text": "BAHTERA", "style": "accent"}, {"text": "KEJADIAN 6–9", "style": "ref"} ],
+      "headline": [ {"text": "NOAH", "style": "big"}, {"text": "and the", "style": "small"},
+                    {"text": "ARK", "style": "accent"}, {"text": "GENESIS 6–9", "style": "ref"} ],
       "elements": [ {"type": "person", "x": 0.3, "size": 1.0, "pose": "stand", "props": ["staff"], "facing": 1} ]
     }
   ],
-  "caption": "Starts with the hook line, then 1–2 lines of the lesson, then the question + 6–9 hashtags",
+  "caption": "Hook line, 1–2 lines of the lesson, the verse, the question, the series line, then a hashtag paragraph",
+  "tags": ["#StoryTag1", "#StoryTag2", "#StoryTag3"],   // story-specific; captions.py adds the generic ones per platform
   "youtube_title": "Max 90 chars, ends with #shorts",
   "youtube_tags": ["...", "..."]
 }
@@ -88,11 +90,12 @@ TODAY=$(TZ=Asia/Jakarta date +%F)
 
 - Create one flow: `creative_create_flow` with the name `Reel <slug>`.
 - For **each scene**, call `creative_generate_speech`:
-  - `voice_id` = `3rL9ZxRgBgIkh4tcbrEH` (Deden Cahya)
+  - `voice_id` = `z6zqEwo6ZfPIjLgH6K2P` (Michael – Warm, Deep & Expressive, American English)
   - `model_id` = `eleven_v4`
   - `generations_count` = 1
   - the shared `flow_id`
   - `prompt` = that scene's line from `python3 engine/tts_text.py stories/<slug>.json`, **not** the raw `text`. This applies the owner's pronunciation rules: "Allah" is sent as "Alah" so the voice uses the Indonesian pronunciation, not the Arabic one. Subtitles and captions keep "Allah". To add a rule, edit `PRONUNCIATION` in that file.
+- **What works now (Creator plan):** two combined calls, scenes 1–7 and 8–13, each scene's line separated by a blank line; both can run at the same time. The status response lists `words` with start/end times: cut each scene between the last word of one line and the first word of the next, checked against `ffmpeg -af silencedetect=n=-35dB:d=0.1`, with `ffmpeg -ss A -to B`. If the video comes out over 89 s, tighten the clips with `silenceremove=start_periods=1:start_threshold=-35dB:stop_periods=-1:stop_duration=0.3:stop_threshold=-35dB,atempo=1.05` and render again.
 - **Run the scenes one at a time.** The free ElevenLabs plan allows only one generation at a time, and parallel calls fail with "Free generations are busy". Start a scene, poll `creative_get_flow_run_status` until it completes, download its file, and only then start the next scene.
 - Keep a list of `scene number → session_id → content_url`, so no scene is generated twice.
 - **If "busy" keeps coming back**, wait about 90 seconds. Then send **all the remaining scenes in one call**: their TTS lines joined with a blank line between them. Split the result with `python3 engine/split_audio.py combo.mp3 work/<slug> <scene numbers…> --story stories/<slug>.json`, and check that the printed cut times look sensible.
@@ -158,7 +161,7 @@ Each platform gets its **own post**, with its own hashtags and the same cover, b
   - YouTube gets 3 tags; the first three show above the title.
   - Facebook gets 2–3 tags.
 - **First post: Instagram.** Call `createScheduledPost` with the raw video URL. The response's `media[0]` is Metricool's own copy (`https://static.metricool.com/...mp4`). Use that copy as `media` in the other three posts so the video uploads only once.
-- Every post: `date` in `+07:00`, `publicationDate.timezone` = `Asia/Jakarta`, `autoPublish` true, `draft` false, `videoThumbnailUrl` = `https://raw.githubusercontent.com/andriant38/bible-story-reels/main/covers/$TODAY-<slug>.jpg`, and `firstCommentText` = "🙏 Kisah Alkitab baru setiap hari pukul 19.00 WIB. Follow supaya tidak ketinggalan! Besok: <next title>". On YouTube, use "Subscribe" instead of "Follow".
+- Every post: `date` in `+07:00`, `publicationDate.timezone` = `Asia/Jakarta`, `autoPublish` true, `draft` false, `videoThumbnailUrl` = `https://raw.githubusercontent.com/andriant38/bible-story-reels/main/covers/$TODAY-<slug>.jpg`, and `firstCommentText` = "🙏 A new Bible story every day at 7 PM (WIB). Follow so you don't miss it! Tomorrow: <next title>". On YouTube, use "Subscribe" instead of "Follow".
 - Per post, `providers` and network data:
   - instagram: `instagramData` = `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`
   - tiktok: `tiktokData` = `{"privacyOption":"PUBLIC_TO_EVERYONE","title":<title>,"isAigc":true}`
@@ -169,7 +172,7 @@ Each platform gets its **own post**, with its own hashtags and the same cover, b
 
 ## 6. Report
 
-End with a short message in Indonesian: the story title, the scheduled time (WIB), the Metricool `plannerUrl` of each of the 4 posts, and the credits used. If any step failed, say exactly which one.
+End with a short message **in Indonesian** (the owner reads Indonesian; only the content is English): the story title, the scheduled time (WIB), the Metricool `plannerUrl` of each of the 4 posts, and the credits used. If any step failed, say exactly which one.
 
 ## Growth rules (owner's goal: monetize all 4 accounts)
 
@@ -178,4 +181,4 @@ End with a short message in Indonesian: the story title, the scheduled time (WIB
   - Never reuse a hook pattern two days in a row.
 - **Retention:** the hook must land in the first 2 seconds, and no scene may run longer than about 9 seconds.
 - **Length:** 61–89 seconds. Over 60 seconds counts for TikTok Creator Rewards; under 90 seconds keeps it safe for Facebook Reels.
-- **Series identity:** every caption ends with the same line before the hashtags: "📖 Kisah Alkitab harian. Follow untuk kisah berikutnya." Keep 6–9 hashtags, always including #KisahAlkitab #RenunganHarian #KristenIndonesia.
+- **Series identity:** every caption ends with the same line before the hashtags: "📖 A Bible story every day. Follow for the next one." The hashtag paragraph in `caption` is replaced per platform by `captions.py`; put 3 story-specific tags in `tags`.
