@@ -154,14 +154,14 @@ The public URL is `https://raw.githubusercontent.com/andriant38/bible-story-reel
 Each platform gets its **own post**, with its own hashtags and the same cover, because a Metricool post has only one caption.
 
 - `blogId` = `8002634`.
-- **Time:** call `getBestTimeToPostByNetwork` with `socialNetwork=instagram`, `timezone=Asia/Jakarta`, for the target day. If every value is 0 (no data yet), use **19:00 WIB**; otherwise use the highest slot. Never schedule two reels on the same calendar day: check `posted.json` and `getScheduledPosts`.
+- **Time:** the audience is in the **United States**, so post in the US evening. Default: **08:00 WIB on the target date** (= 8 PM New York / 5 PM Los Angeles the evening before; 9 PM New York during US daylight saving time). Call `getBestTimeToPostByNetwork` with `socialNetwork=instagram`, `timezone=America/New_York` for the US evening before the target date; if every value is 0 (no data yet), use 08:00 WIB; otherwise use the highest slot between 17:00 and 23:00 New York time, converted to WIB. Never schedule two reels on the same calendar day: check `posted.json` and `getScheduledPosts`.
 - Captions: `python3 engine/captions.py stories/<slug>.json` prints `instagram`, `tiktok`, `youtube` and `facebook` texts:
   - Instagram gets 8–10 niche tags.
   - TikTok gets 4–5 tags.
   - YouTube gets 3 tags; the first three show above the title.
   - Facebook gets 2–3 tags.
 - **First post: Instagram.** Call `createScheduledPost` with the raw video URL. The response's `media[0]` is Metricool's own copy (`https://static.metricool.com/...mp4`). Use that copy as `media` in the other three posts so the video uploads only once.
-- Every post: `date` in `+07:00`, `publicationDate.timezone` = `Asia/Jakarta`, `autoPublish` true, `draft` false, `videoThumbnailUrl` = `https://raw.githubusercontent.com/andriant38/bible-story-reels/main/covers/$TODAY-<slug>.jpg`, and `firstCommentText` = "🙏 A new Bible story every day at 7 PM (WIB). Follow so you don't miss it! Tomorrow: <next title>". On YouTube, use "Subscribe" instead of "Follow".
+- Every post: `date` in `+07:00`, `publicationDate.timezone` = `Asia/Jakarta`, `autoPublish` true, `draft` false, `videoThumbnailUrl` = `https://raw.githubusercontent.com/andriant38/bible-story-reels/main/covers/$TODAY-<slug>.jpg`, and `firstCommentText` = "🙏 A new Bible story every day at 8 PM ET. Follow so you don't miss it! Tomorrow: <next title>". On YouTube, use "Subscribe" instead of "Follow".
 - Per post, `providers` and network data:
   - instagram: `instagramData` = `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`
   - tiktok: `tiktokData` = `{"privacyOption":"PUBLIC_TO_EVERYONE","title":<title>,"isAigc":true}`
