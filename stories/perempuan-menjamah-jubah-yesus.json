@@ -1,0 +1,86 @@
+{
+  "slug": "perempuan-menjamah-jubah-yesus",
+  "title": "Perempuan yang Menjamah Jubah Yesus",
+  "reference": "Markus 5:25–34",
+  "scenes": [
+    {
+      "text": "Dua belas tahun sakit. Semua tabib gagal. Tapi cukup satu sentuhan.",
+      "bg": "storm", "terrain": "valley", "camera": "push", "headline_y": 420,
+      "headline": [{"text": "12 tahun sakit…", "style": "hook"}, {"text": "cukup satu sentuhan.", "style": "hook_accent"}],
+      "elements": [{"type": "person", "x": 0.5, "size": 0.6, "pose": "kneel", "facing": 1}]
+    },
+    {
+      "text": "Seorang perempuan sudah dua belas tahun menderita pendarahan.",
+      "bg": "night", "terrain": "plain", "sun": false, "stars": true, "camera": "pan_right",
+      "headline": [{"text": "SATU", "style": "big"}, {"text": "sentuhan", "style": "small"}, {"text": "JUBAH YESUS", "style": "accent"}, {"text": "MARKUS 5:25–34", "style": "ref"}],
+      "elements": [{"type": "tent", "x": 0.72, "size": 0.6}, {"type": "person", "x": 0.4, "size": 0.75, "pose": "pray", "facing": 1}]
+    },
+    {
+      "text": "Ia sudah berobat ke banyak tabib. Hartanya habis, tetapi sakitnya makin parah.",
+      "bg": "dusk", "terrain": "desert", "camera": "pan_left",
+      "elements": [{"type": "city", "x": 0.75, "size": 0.7}, {"type": "person", "x": 0.3, "size": 0.8, "props": ["beard"], "facing": 1}, {"type": "person", "x": 0.48, "size": 0.75, "pose": "kneel", "facing": -1}]
+    },
+    {
+      "text": "Ia mendengar tentang Yesus. Orang banyak berdesak-desakan mengelilingi-Nya.",
+      "bg": "golden", "terrain": "plain", "rays": true, "camera": "push",
+      "elements": [{"type": "person", "x": 0.18, "size": 0.7, "facing": 1}, {"type": "person", "x": 0.3, "size": 0.75, "facing": 1}, {"type": "person", "x": 0.5, "size": 0.95, "props": ["staff"], "facing": 1}, {"type": "person", "x": 0.66, "size": 0.75, "facing": -1}, {"type": "person", "x": 0.8, "size": 0.7, "facing": -1}]
+    },
+    {
+      "text": "Katanya dalam hati: \"Asal kujamah saja jubah-Nya, aku akan sembuh.\"",
+      "bg": "dawn", "terrain": "hill", "camera": "pull",
+      "elements": [{"type": "person", "x": 0.5, "size": 0.8, "dy": -240, "pose": "pray", "facing": 1}]
+    },
+    {
+      "text": "Ia mendekat dari belakang, lalu menjamah jubah Yesus. Seketika itu juga, pendarahannya berhenti.",
+      "bg": "golden", "terrain": "valley", "rays": true, "camera": "push",
+      "elements": [{"type": "person", "x": 0.25, "size": 0.7, "facing": 1}, {"type": "person", "x": 0.58, "size": 1.0, "props": ["staff"], "facing": 1}, {"type": "person", "x": 0.44, "size": 0.75, "pose": "point", "facing": 1}, {"type": "person", "x": 0.8, "size": 0.7, "facing": -1}]
+    },
+    {
+      "text": "Yesus berpaling: \"Siapa yang menjamah jubah-Ku?\"",
+      "bg": "desert", "terrain": "mountains", "camera": "pan_right",
+      "elements": [{"type": "person", "x": 0.4, "size": 1.0, "props": ["staff"], "facing": -1}, {"type": "person", "x": 0.6, "size": 0.75, "facing": -1}, {"type": "person", "x": 0.74, "size": 0.7, "facing": -1}]
+    },
+    {
+      "text": "Dengan takut dan gemetar, perempuan itu tersungkur, lalu menceritakan semuanya dengan terus terang.",
+      "bg": "dusk", "terrain": "plain", "camera": "push",
+      "elements": [{"type": "person", "x": 0.38, "size": 1.0, "props": ["staff"], "facing": 1}, {"type": "person", "x": 0.58, "size": 0.75, "pose": "kneel", "facing": -1}]
+    },
+    {
+      "text": "Kata Yesus: \"Hai anak-Ku, imanmu telah menyelamatkan engkau. Pergilah dengan selamat.\"",
+      "bg": "dawn", "terrain": "sea", "rays": true, "camera": "pull",
+      "elements": [{"type": "palm", "x": 0.8, "size": 0.85, "dy": 120}, {"type": "person", "x": 0.4, "size": 0.95, "dy": 120, "pose": "point", "facing": 1}, {"type": "person", "x": 0.56, "size": 0.8, "dy": 120, "pose": "praise", "facing": -1}]
+    },
+    {
+      "text": "Menurut Taurat, sakitnya membuat ia najis, dan siapa pun yang ia sentuh ikut najis.",
+      "bg": "night", "terrain": "desert", "sun": false, "stars": true, "camera": "pan_left", "headline_y": 300,
+      "headline": [{"text": "KONTEKSNYA", "style": "label"}, {"text": "12 tahun dianggap najis.", "style": "point"}],
+      "elements": [{"type": "person", "x": 0.3, "size": 0.75, "pose": "kneel", "facing": 1}, {"type": "person", "x": 0.68, "size": 0.75, "facing": 1}, {"type": "person", "x": 0.8, "size": 0.7, "facing": 1}]
+    },
+    {
+      "text": "Yesus tidak hanya menyembuhkan tubuhnya. Ia memanggilnya \"anak-Ku\" di depan semua orang.",
+      "bg": "golden", "terrain": "mountains", "rays": true, "camera": "push", "headline_y": 300,
+      "headline": [{"text": "MAKNANYA", "style": "label"}, {"text": "Yesus memulihkan seutuhnya.", "style": "point"}],
+      "elements": [{"type": "person", "x": 0.44, "size": 0.9, "pose": "point", "facing": 1}, {"type": "person", "x": 0.58, "size": 0.8, "pose": "arms_up", "facing": -1}]
+    },
+    {
+      "text": "Hari ini, bawa satu pergumulan lamamu kepada Yesus, sejujur perempuan itu.",
+      "bg": "dusk", "terrain": "hill", "camera": "pan_right", "headline_y": 300,
+      "headline": [{"text": "UNTUK HIDUPMU", "style": "label"}, {"text": "Bawa pergumulan lamamu.", "style": "point"}],
+      "elements": [{"type": "person", "x": 0.5, "size": 0.8, "dy": -240, "pose": "pray"}]
+    },
+    {
+      "text": "Pergumulan apa yang sudah lama kamu bawa? Tulis di kolom komentar. Besok: kisah Elia dan nabi-nabi Baal. Follow, supaya tidak ketinggalan.",
+      "subtitle": "Pergumulan apa yang sudah lama kamu bawa? Tulis di kolom komentar. Besok: Elia dan nabi-nabi Baal.",
+      "bg": "golden", "terrain": "valley", "rays": true, "camera": "pull",
+      "headline": [{"text": "\"Imanmu telah menyelamatkan engkau.\"", "style": "statement"}, {"text": "Markus 5:34", "style": "ref"}],
+      "elements": [{"type": "person", "x": 0.5, "size": 0.85, "pose": "arms_up"}]
+    }
+  ],
+  "cover_scene": 8,
+  "cover_title": [["SATU", "white"], ["SENTUHAN", "accent"]],
+  "cover_hook": "12 tahun sakit… sembuh seketika.",
+  "tags": ["#MujizatYesus", "#Markus5", "#ImanmuMenyelamatkanmu"],
+  "caption": "Dua belas tahun sakit. Semua tabib gagal. Tapi cukup satu sentuhan. ✨\n\nYesus tidak hanya menyembuhkan tubuhnya. Ia memulihkan hidupnya, dan memanggilnya \"anak-Ku\" di depan semua orang.\n\n\"Hai anak-Ku, imanmu telah menyelamatkan engkau. Pergilah dengan selamat.\" (Markus 5:34)\n\nPergumulan apa yang sudah lama kamu bawa? Tulis di kolom komentar 👇\n\n📖 Kisah Alkitab harian. Follow untuk kisah berikutnya.\n\n#MujizatYesus #KisahAlkitab #RenunganHarian #KristenIndonesia",
+  "youtube_title": "Perempuan yang Menjamah Jubah Yesus: Satu Sentuhan Iman #shorts",
+  "youtube_tags": ["Perempuan pendarahan", "Markus 5", "Kisah Alkitab", "Mujizat Yesus", "Renungan", "Kristen"]
+}
