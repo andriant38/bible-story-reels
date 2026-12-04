@@ -167,6 +167,10 @@ python3 konstruksi/engine/split_audio.py work/k-<slug>/combo.mp3 work/k-<slug> -
 
 The splitter prints each scene's duration next to its character count; the two should be roughly proportional (about 13–15 characters per second). If one scene is clearly too long and the next too short, list the pauses (`ffmpeg -i combo.mp3 -af silencedetect=n=-40dB:d=0.25 -f null -`), find the pause that really separates the two sentences, and cut those two clips again by hand with `ffmpeg -ss … -to …`. Check that the printed cut times make sense. Never re-run a generation that already started.
 
+
+**Best split (recommended):** transcribe the narration with ElevenLabs Scribe (`creative_transcribe_audio`, connect_from = the speech node; costs 0 credits), download `words_download_url` to `work/k-<slug>/words.json`, then
+`python3 konstruksi/engine/split_by_words.py combo.mp3 words.json work/k-<slug> --story <story>`. It cuts between the last word of one scene and the first word of the next.
+
 ## 4. Render
 
 ```bash
