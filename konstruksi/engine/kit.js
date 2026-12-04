@@ -1276,6 +1276,25 @@ F.calorimeter = (s) => {
   return { group: g, update(p) { disp.visible = p >= (s.show_at ?? 0.5); } };
 };
 
+F.smoke = (s) => {
+  // rising grey puffs (engine smoke from a broken-down unit); size = puff radius, rate via count
+  const g = new THREE.Group(); const n = s.count ?? 14, r0 = s.size ?? 0.6, H = s.h ?? 6; const rr = rng(s.seed ?? 4); const puffs = [];
+  for (let i = 0; i < n; i++) { const m = mesh(new THREE.IcosahedronGeometry(r0, 1), mat(s.color ?? 0x55524e, { rough: 1, opacity: 0.55 }), false); g.add(m); puffs.push([m, rr(), (rr() - 0.5) * 0.6, (rr() - 0.5) * 0.6]); }
+  return { group: g, update(p, t) { for (const [m, ph, dx, dz] of puffs) { const k = ((t * (s.speed ?? 0.35)) + ph) % 1; m.position.set(dx + k * (s.drift ?? 1.5), k * H, dz); m.scale.setScalar(0.4 + k * 1.6); m.material.opacity = 0.6 * (1 - k); } } };
+};
+F.meal = (s) => {
+  // open styrofoam lunch box: rice dome, fried egg, greens, sambal
+  const g = new THREE.Group(); const w = mat(0xf6f5f0, { rough: 0.6 });
+  g.add(box(0.36, 0.02, 0.26, w, 0, 0.01, 0)); for (const [x, z, a, b] of [[0, 0.13, 0.36, 0.02], [0, -0.13, 0.36, 0.02], [0.18, 0, 0.02, 0.26], [-0.18, 0, 0.02, 0.26]]) g.add(box(a, 0.06, b, w, x, 0.04, z));
+  const lid = box(0.36, 0.02, 0.26, w, 0, 0.14, -0.26); lid.rotation.x = -1.2; g.add(lid);
+  const rice = mesh(new THREE.SphereGeometry(0.08, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2), mat(0xffffff, { rough: 0.9 })); rice.position.set(-0.08, 0.02, 0); rice.scale.set(1, 0.8, 1.1); g.add(rice);
+  const egg = cyl(0.055, 0.055, 0.012, mat(0xffffff)); egg.position.set(0.07, 0.03, -0.04); g.add(egg);
+  const yolk = mesh(new THREE.SphereGeometry(0.025, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), mat(0xffa500, { rough: 0.3 })); yolk.position.set(0.07, 0.036, -0.04); g.add(yolk);
+  const veg = mesh(new THREE.IcosahedronGeometry(0.04, 0), mat(0x3f8a2e, { flat: true })); veg.position.set(0.08, 0.04, 0.06); veg.scale.set(1.3, 0.6, 1); g.add(veg);
+  const sam = mesh(new THREE.SphereGeometry(0.022, 8, 6), mat(0xc0281b)); sam.position.set(0.0, 0.03, 0.08); g.add(sam);
+  return { group: g, update() {} };
+};
+
 // ---------------------------------------------------------------- worlds
 const SKY = {
   day: { top: '#5f97d6', bottom: '#dfe9f1', sun: 3.2, hemi: 1.3, sunColor: 0xfff4e0, dir: [60, 90, 40], fog: 0xd9e4ee },

@@ -1,0 +1,1470 @@
+{
+  "slug": "bahasa-lapangan-anak-tambang",
+  "title": "Bahasa Lapangan Anak Tambang",
+  "topic": "tambang",
+  "series": "KAMUS TAMBANG #2",
+  "cover": {
+    "lines": [
+      "KATA TERAKHIR",
+      "JANGAN SAMPAI",
+      "DIDENGAR BOS!"
+    ],
+    "highlight": 1,
+    "sticker": "BAHASA ANAK TAMBANG",
+    "dur": 1.2,
+    "y": 520,
+    "bottom": "P2H · B/D · pelanduk · mekilo · ...",
+    "frame_at": 0.6
+  },
+  "scenes": [
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Istilah terakhir di video ini jangan sembarangan diucap. Apalagi sampai terdengar atasan.",
+      "headline": [
+        {
+          "text": "KATA TERAKHIR INI",
+          "style": "hook"
+        },
+        {
+          "text": "JANGAN SAMPAI DIDENGAR BOS!",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 280,
+      "time": "golden",
+      "camera": {
+        "move": "rise",
+        "target": [
+          0,
+          -40,
+          0
+        ],
+        "dist": 230,
+        "height": 140,
+        "angle": 20,
+        "sweep": 30,
+        "height_from": 40
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.5
+        },
+        {
+          "name": "truk",
+          "at": 0.5,
+          "vol": 0.4,
+          "after_cover": true
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Ini Kamus Tambang nomor dua. Bahasa sehari-hari anak tambang di lapangan.",
+      "subtitle": "Ini Kamus Tambang #2: bahasa sehari-hari anak tambang di lapangan.",
+      "headline": [
+        {
+          "text": "KAMUS",
+          "style": "big"
+        },
+        {
+          "text": "TAMBANG #2",
+          "style": "accent"
+        },
+        {
+          "text": "bahasa lapangan anak tambang",
+          "style": "small"
+        }
+      ],
+      "headline_y": 190,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -35,
+          0
+        ],
+        "dist": 210,
+        "height": 100,
+        "angle": 60,
+        "sweep": 35
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.6
+        },
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 40,
+      "text": "Pertama, pe dua ha. Pemeriksaan pra penggunaan harian. Sebelum jalan, cek dulu oli, ban, rem, dan lampu.",
+      "subtitle": "Pertama, P2H: Pemeriksaan Pra-penggunaan Harian. Sebelum jalan, cek dulu oli, ban, rem, dan lampu.",
+      "headline": [
+        {
+          "text": "1. P2H",
+          "style": "label"
+        },
+        {
+          "text": "cek unit sebelum dipakai",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          3,
+          -27,
+          3
+        ],
+        "dist": 24,
+        "height": 5,
+        "angle": 55,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            0,
+            -30,
+            0
+          ],
+          "rot": 0
+        },
+        {
+          "type": "worker",
+          "pos": [
+            6.5,
+            -30,
+            4.5
+          ],
+          "rot": -60,
+          "anim": "walk"
+        },
+        {
+          "type": "label",
+          "pos": [
+            4,
+            -23.8,
+            4
+          ],
+          "text": "OLI · BAN · REM · LAMPU",
+          "size": 0.75,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 40,
+      "text": "Kedua, be de, singkatan dari breakdown. Artinya unit rusak dan tidak bisa beroperasi.",
+      "subtitle": "Kedua, B/D = breakdown. Artinya unit rusak dan tidak bisa beroperasi.",
+      "headline": [
+        {
+          "text": "2. B/D",
+          "style": "label"
+        },
+        {
+          "text": "breakdown · unit rusak",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          2,
+          -27,
+          0
+        ],
+        "dist": 30,
+        "height": 7,
+        "angle": 40,
+        "sweep": 12
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            0,
+            -30,
+            0
+          ],
+          "rot": 0
+        },
+        {
+          "type": "smoke",
+          "pos": [
+            4,
+            -23.5,
+            0
+          ],
+          "count": 16,
+          "size": 0.8,
+          "h": 9
+        },
+        {
+          "type": "zone",
+          "pos": [
+            0,
+            -30,
+            0
+          ],
+          "w": 20,
+          "d": 12,
+          "anim": "pulse"
+        },
+        {
+          "type": "cones",
+          "pos": [
+            -6,
+            -30,
+            7
+          ],
+          "count": 5,
+          "spacing": 3
+        },
+        {
+          "type": "worker",
+          "pos": [
+            8,
+            -30,
+            5
+          ],
+          "rot": -90
+        },
+        {
+          "type": "label",
+          "pos": [
+            -2,
+            -21.4,
+            0
+          ],
+          "text": "B/D",
+          "size": 1.4,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 0.3,
+          "vol": 0.35
+        },
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 40,
+      "text": "Ketiga, pelanduk. Julukan buat yang pintar cari alasan supaya tidak kerja. Bilangnya unit rusak, padahal sehat-sehat saja.",
+      "headline": [
+        {
+          "text": "3. PELANDUK",
+          "style": "label"
+        },
+        {
+          "text": "jago cari alasan biar tidak kerja",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          5,
+          -27.5,
+          4
+        ],
+        "dist": 17,
+        "height": 3,
+        "angle": 60,
+        "sweep": 24
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            0,
+            -30,
+            0
+          ],
+          "rot": 0
+        },
+        {
+          "type": "worker",
+          "pos": [
+            6,
+            -30,
+            4
+          ],
+          "rot": -90
+        },
+        {
+          "type": "worker",
+          "pos": [
+            8.6,
+            -30,
+            5.4
+          ],
+          "rot": 120,
+          "hat": 16777215,
+          "color": 3108277
+        },
+        {
+          "type": "label",
+          "pos": [
+            5.6,
+            -27.4,
+            4
+          ],
+          "text": "\"UNIT RUSAK, PAK!\"",
+          "size": 0.55,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            5.6,
+            -26.4,
+            4
+          ],
+          "text": "PADAHAL SEHAT",
+          "size": 0.6,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.6
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.3
+        },
+        {
+          "name": "impact",
+          "at": 5.8,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 50,
+      "text": "Keempat, standby. Unit dan operator siap, tapi belum ada kerjaan. Misalnya menunggu antrian atau menunggu perintah.",
+      "headline": [
+        {
+          "text": "4. STANDBY",
+          "style": "label"
+        },
+        {
+          "text": "siap, tapi belum ada kerjaan",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -27,
+          0
+        ],
+        "dist": 55,
+        "height": 18,
+        "angle": 30,
+        "sweep": 24
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            -18,
+            -30,
+            0
+          ],
+          "rot": 0
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            -6,
+            -30,
+            0
+          ],
+          "rot": 0
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            6,
+            -30,
+            0
+          ],
+          "rot": 0
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            18,
+            -30,
+            0
+          ],
+          "rot": 0
+        },
+        {
+          "type": "worker",
+          "pos": [
+            -10,
+            -30,
+            7
+          ],
+          "rot": 0
+        },
+        {
+          "type": "worker",
+          "pos": [
+            2,
+            -30,
+            7
+          ],
+          "rot": 30
+        },
+        {
+          "type": "worker",
+          "pos": [
+            14,
+            -30,
+            7
+          ],
+          "rot": -20
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            -19,
+            0
+          ],
+          "text": "STANDBY",
+          "size": 2.4,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "golden",
+      "shadow_size": 3,
+      "text": "Kelima, mekilo. Artinya makan. Sudah jam istirahat? Waktunya mekilo.",
+      "headline": [
+        {
+          "text": "5. MEKILO",
+          "style": "label"
+        },
+        {
+          "text": "= makan",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          0.85,
+          0
+        ],
+        "dist": 1.5,
+        "height": 0.75,
+        "angle": 10,
+        "sweep": 16
+      },
+      "objects": [
+        {
+          "type": "bar",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "w": 1.1,
+          "d": 0.7,
+          "h": 0.8,
+          "color": 8018490
+        },
+        {
+          "type": "meal",
+          "pos": [
+            -0.22,
+            0.8,
+            0
+          ],
+          "rot": 10
+        },
+        {
+          "type": "meal",
+          "pos": [
+            0.24,
+            0.8,
+            0.05
+          ],
+          "rot": -15
+        },
+        {
+          "type": "worker",
+          "pos": [
+            0.6,
+            0,
+            -4.5
+          ],
+          "rot": 0
+        },
+        {
+          "type": "worker",
+          "pos": [
+            -1.0,
+            0,
+            -5
+          ],
+          "rot": 20,
+          "anim": "wave"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 50,
+      "text": "Keenam, slippery. Habis hujan, jalan tambang licin. Semua unit berhenti sampai jalan aman.",
+      "headline": [
+        {
+          "text": "6. SLIPPERY",
+          "style": "label"
+        },
+        {
+          "text": "jalan licin · unit stop",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "rain",
+      "rain": true,
+      "rain_box": 60,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -27,
+          0
+        ],
+        "dist": 55,
+        "height": 16,
+        "angle": -20,
+        "sweep": 20
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            -12,
+            -30,
+            0
+          ],
+          "rot": 0,
+          "loaded": true,
+          "load_color": 1841689
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            2,
+            -30,
+            0
+          ],
+          "rot": 0
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            16,
+            -30,
+            0
+          ],
+          "rot": 0,
+          "loaded": true
+        },
+        {
+          "type": "rain_puddles",
+          "pos": [
+            0,
+            -29.98,
+            10
+          ],
+          "count": 14,
+          "area": [
+            60,
+            14
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            2,
+            -19,
+            0
+          ],
+          "text": "STOP: SLIPPERY",
+          "size": 2.0,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0
+        }
+      ],
+      "sfx": [
+        {
+          "name": "hujan",
+          "loop": true,
+          "vol": 0.55
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 40,
+      "text": "Dan yang terakhir, kuluk-kuluk. Artinya minta hujan turun. Kalau hujan, jalan slippery, unit berhenti, kru bisa istirahat.",
+      "headline": [
+        {
+          "text": "7. KULUK-KULUK",
+          "style": "hook"
+        },
+        {
+          "text": "= minta hujan turun",
+          "style": "point"
+        }
+      ],
+      "headline_y": 230,
+      "time": "rain",
+      "rain": true,
+      "rain_box": 30,
+      "camera": {
+        "move": "push",
+        "target": [
+          2,
+          -28,
+          3
+        ],
+        "dist": 14,
+        "height": 2,
+        "angle": 50,
+        "sweep": 14
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            -4,
+            -30,
+            -4
+          ],
+          "rot": 0
+        },
+        {
+          "type": "worker",
+          "pos": [
+            2,
+            -30,
+            3
+          ],
+          "rot": 40,
+          "anim": "wave"
+        },
+        {
+          "type": "worker",
+          "pos": [
+            3.4,
+            -30,
+            1.6
+          ],
+          "rot": 60,
+          "anim": "wave"
+        },
+        {
+          "type": "rain_puddles",
+          "pos": [
+            2,
+            -29.98,
+            3
+          ],
+          "count": 8,
+          "area": [
+            14,
+            8
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 0.2,
+          "vol": 0.5
+        },
+        {
+          "name": "hujan",
+          "loop": true,
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 40,
+      "text": "Makanya jangan sampai terdengar atasan. Buat atasan, hujan artinya produksi berhenti.",
+      "headline": [
+        {
+          "text": "JANGAN SAMPAI",
+          "style": "label"
+        },
+        {
+          "text": "terdengar atasan!",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "rain",
+      "rain": true,
+      "rain_box": 30,
+      "camera": {
+        "move": "push",
+        "target": [
+          4,
+          -28,
+          3
+        ],
+        "dist": 15,
+        "height": 2.5,
+        "angle": 70,
+        "sweep": 12
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            -4,
+            -30,
+            -4
+          ],
+          "rot": 0
+        },
+        {
+          "type": "worker",
+          "pos": [
+            2,
+            -30,
+            3
+          ],
+          "rot": 40
+        },
+        {
+          "type": "worker",
+          "pos": [
+            6.5,
+            -30,
+            4.6
+          ],
+          "rot": -120,
+          "hat": 16777215,
+          "color": 3108277
+        },
+        {
+          "type": "label",
+          "pos": [
+            6.8,
+            -27.3,
+            3.4
+          ],
+          "text": "PRODUKSI STOP!",
+          "size": 0.55,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.45
+        }
+      ],
+      "sfx": [
+        {
+          "name": "hujan",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "impact",
+          "at": 2.6,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Di site kamu, ada istilah yang lebih lucu? Tulis di komentar. Follow untuk Kamus Tambang berikutnya.",
+      "headline": [
+        {
+          "text": "ISTILAH DI SITE-MU?",
+          "style": "statement"
+        },
+        {
+          "text": "TULIS DI KOMENTAR · FOLLOW @ant_proyek",
+          "style": "ref"
+        }
+      ],
+      "headline_y": 230,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -40,
+          0
+        ],
+        "dist": 240,
+        "height": 120,
+        "angle": 200,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "whoosh",
+          "at": 0.1,
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}
