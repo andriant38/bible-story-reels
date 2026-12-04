@@ -343,8 +343,8 @@
         ]
       ],
       "shadow_size": 40,
-      "text": "Pertama, pe dua ha. Pemeriksaan pra penggunaan harian. Sebelum jalan, cek dulu oli, ban, rem, dan lampu.",
-      "subtitle": "Pertama, P2H: Pemeriksaan Pra-penggunaan Harian. Sebelum jalan, cek dulu oli, ban, rem, dan lampu.",
+      "text": "Pertama, pe dua ha. Pemeriksaan dan perawatan harian. Sebelum jalan, cek dulu oli, ban, rem, dan lampu.",
+      "subtitle": "Pertama, P2H: Pemeriksaan dan Perawatan Harian. Sebelum jalan, cek dulu oli, ban, rem, dan lampu.",
       "headline": [
         {
           "text": "1. P2H",
@@ -1117,21 +1117,19 @@
         ]
       ],
       "shadow_size": 40,
-      "text": "Dan yang terakhir, kuluk-kuluk. Artinya minta hujan turun. Kalau hujan, jalan slippery, unit berhenti, kru bisa istirahat.",
+      "text": "Dan yang terakhir, kuluk-kuluk. Artinya minta hujan turun. Biasanya diteriakkan ramai-ramai, seperti ini.",
       "headline": [
         {
           "text": "7. KULUK-KULUK",
-          "style": "hook"
+          "style": "label"
         },
         {
           "text": "= minta hujan turun",
           "style": "point"
         }
       ],
-      "headline_y": 230,
-      "time": "rain",
-      "rain": true,
-      "rain_box": 30,
+      "headline_y": 210,
+      "time": "golden",
       "camera": {
         "move": "push",
         "target": [
@@ -1139,10 +1137,125 @@
           -28,
           3
         ],
-        "dist": 14,
-        "height": 2,
+        "dist": 15,
+        "height": 2.5,
         "angle": 50,
-        "sweep": 14
+        "sweep": 10
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            -4,
+            -30,
+            -4
+          ],
+          "rot": 0
+        },
+        {
+          "type": "worker",
+          "pos": [
+            2,
+            -30,
+            3
+          ],
+          "rot": 40
+        },
+        {
+          "type": "worker",
+          "pos": [
+            3.4,
+            -30,
+            1.6
+          ],
+          "rot": 60
+        },
+        {
+          "type": "worker",
+          "pos": [
+            0.6,
+            -30,
+            4.2
+          ],
+          "rot": 30
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 40,
+      "text": "KULUK-KULUK! KULUK-KULUK! KULUK-KULUK!",
+      "headline": [
+        {
+          "text": "KULUK-KULUK!",
+          "style": "hook"
+        }
+      ],
+      "headline_y": 260,
+      "time": "rain",
+      "rain": true,
+      "rain_box": 30,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          2,
+          -28.2,
+          3
+        ],
+        "dist": 11,
+        "height": 1.2,
+        "angle": 40,
+        "sweep": 30,
+        "shake": 0.25,
+        "shake_at": 0.15
       },
       "objects": [
         {
@@ -1162,7 +1275,8 @@
             3
           ],
           "rot": 40,
-          "anim": "wave"
+          "anim": "cheer",
+          "phase": 0.0
         },
         {
           "type": "worker",
@@ -1172,7 +1286,19 @@
             1.6
           ],
           "rot": 60,
-          "anim": "wave"
+          "anim": "cheer",
+          "phase": 1.7
+        },
+        {
+          "type": "worker",
+          "pos": [
+            0.6,
+            -30,
+            4.2
+          ],
+          "rot": 30,
+          "anim": "cheer",
+          "phase": 3.4
         },
         {
           "type": "rain_puddles",
@@ -1190,12 +1316,12 @@
       ],
       "sfx": [
         {
-          "name": "impact",
-          "at": 0.2,
-          "vol": 0.5
+          "name": "petir",
+          "vol": 0.9
         },
         {
           "name": "hujan",
+          "at": 0.5,
           "loop": true,
           "vol": 0.5
         }
@@ -1245,7 +1371,142 @@
         ]
       ],
       "shadow_size": 40,
-      "text": "Makanya jangan sampai terdengar atasan. Buat atasan, hujan artinya produksi berhenti.",
+      "text": "WOI! Siapa yang kuluk-kuluk?!",
+      "headline": [
+        {
+          "text": "WOI!",
+          "style": "hook"
+        },
+        {
+          "text": "SIAPA YANG KULUK-KULUK?!",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 260,
+      "time": "rain",
+      "rain": true,
+      "rain_box": 30,
+      "camera": {
+        "move": "push",
+        "target": [
+          6.5,
+          -28.4,
+          4.6
+        ],
+        "dist": 7,
+        "height": 0.4,
+        "angle": 75,
+        "sweep": 6,
+        "shake": 0.35,
+        "shake_at": 0.2
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            -4,
+            -30,
+            -4
+          ],
+          "rot": 0
+        },
+        {
+          "type": "worker",
+          "pos": [
+            2,
+            -30,
+            3
+          ],
+          "rot": 40
+        },
+        {
+          "type": "worker",
+          "pos": [
+            3.4,
+            -30,
+            1.6
+          ],
+          "rot": 60
+        },
+        {
+          "type": "worker",
+          "pos": [
+            0.6,
+            -30,
+            4.2
+          ],
+          "rot": 30
+        },
+        {
+          "type": "worker",
+          "pos": [
+            6.5,
+            -30,
+            4.6
+          ],
+          "rot": -120,
+          "hat": 16777215,
+          "color": 3108277
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "vol": 0.6
+        },
+        {
+          "name": "hujan",
+          "loop": true,
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 40,
+      "text": "Waduh. Makanya jangan sampai terdengar atasan. Kalau hujan, jalan slippery, dan produksi berhenti.",
+      "subtitle": "Waduh. Makanya jangan sampai terdengar atasan. Kalau hujan, jalan slippery dan produksi berhenti.",
       "headline": [
         {
           "text": "JANGAN SAMPAI",
@@ -1294,6 +1555,24 @@
         {
           "type": "worker",
           "pos": [
+            3.4,
+            -30,
+            1.6
+          ],
+          "rot": 60
+        },
+        {
+          "type": "worker",
+          "pos": [
+            0.6,
+            -30,
+            4.2
+          ],
+          "rot": 30
+        },
+        {
+          "type": "worker",
+          "pos": [
             6.5,
             -30,
             4.6
@@ -1312,7 +1591,7 @@
           "text": "PRODUKSI STOP!",
           "size": 0.55,
           "bg": "rgba(210,58,42,0.92)",
-          "show_at": 0.45
+          "show_at": 0.5
         }
       ],
       "sfx": [
@@ -1323,8 +1602,8 @@
         },
         {
           "name": "impact",
-          "at": 2.6,
-          "vol": 0.35
+          "at": 3.5,
+          "vol": 0.3
         }
       ]
     },

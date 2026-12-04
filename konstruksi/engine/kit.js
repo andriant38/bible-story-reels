@@ -111,6 +111,10 @@ F.worker = (s) => {
   g.add(legL, legR, torso, stripe, head, hat, brim, armL, armR);
   return {
     group: g, update(p, t) {
+      if (s.anim === 'cheer') { // both arms to the sky, pumping, small hop
+        const k = Math.sin(t * 9 + (s.phase ?? 0)); armL.rotation.z = -(Math.PI * 0.85 + k * 0.2); armR.rotation.z = Math.PI * 0.85 + k * 0.2;
+        g.position.y = (s.pos?.[1] ?? 0) + Math.max(0, k) * 0.12;
+      }
       if (s.anim === 'walk' || s.anim === 'wave') {
         const sw = s.anim === 'walk' ? Math.sin(t * 7) * 0.5 : 0;
         legL.rotation.x = sw; legR.rotation.x = -sw; armL.rotation.x = -sw; armR.rotation.x = sw;
