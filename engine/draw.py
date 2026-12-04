@@ -360,7 +360,19 @@ def stone(d, x, y, s, col):
     d.ellipse([x - 24 * s, y - 18 * s, x + 24 * s, y + 18 * s], fill=(235, 228, 215, 255))
 
 
-ELEMENTS = dict(sheep=sheep, tent=tent, palm=palm, tree=tree, boat=boat, ark=ark, cross=cross, tomb=tomb,
+def altar(d, x, gy, s, col):
+    """A low altar of piled stones (12 stones, 1 Kings 18:31)."""
+    rows = [(4, 0), (3, 1), (3, 2), (2, 3)]
+    sw, sh = 46 * s, 30 * s
+    for n, r in rows:
+        y1 = gy - r * sh
+        x0 = x - n * sw / 2 + (r % 2) * sw * 0.15
+        for k in range(n):
+            bx = x0 + k * sw
+            d.rounded_rectangle([bx + 2, y1 - sh + 2, bx + sw - 2, y1], radius=int(8 * s), fill=col)
+
+
+ELEMENTS = dict(altar=altar, sheep=sheep, tent=tent, palm=palm, tree=tree, boat=boat, ark=ark, cross=cross, tomb=tomb,
                 city=city, tower=tower, fire=fire, bush=bush, well=well, manger=manger)
 AIR = dict(fish=fish, dove=dove, star=star, stone=stone)
 

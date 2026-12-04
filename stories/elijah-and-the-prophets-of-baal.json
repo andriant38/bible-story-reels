@@ -1,0 +1,489 @@
+{
+ "slug": "elijah-and-the-prophets-of-baal",
+ "title": "Elijah and the Prophets of Baal",
+ "reference": "1 Kings 18:20–39",
+ "lang": "en",
+ "scenes": [
+  {
+   "text": "Four hundred fifty prophets against one man. Only one God would answer with fire.",
+   "bg": "storm",
+   "terrain": "mountains",
+   "camera": "push",
+   "headline_y": 420,
+   "headline": [
+    {
+     "text": "450 against 1…",
+     "style": "hook"
+    },
+    {
+     "text": "Fire decided it.",
+     "style": "hook_accent"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.12,
+     "size": 0.55,
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.2,
+     "size": 0.6,
+     "facing": 1,
+     "pose": "arms_up"
+    },
+    {
+     "type": "person",
+     "x": 0.28,
+     "size": 0.55,
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.36,
+     "size": 0.6,
+     "facing": 1,
+     "pose": "arms_up"
+    },
+    {
+     "type": "person",
+     "x": 0.78,
+     "size": 0.85,
+     "props": [
+      "staff",
+      "beard"
+     ],
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Israel had turned to Baal. So Elijah called the people to Mount Carmel.",
+   "bg": "dusk",
+   "terrain": "desert",
+   "camera": "pan_right",
+   "headline": [
+    {
+     "text": "450 PROPHETS.",
+     "style": "big"
+    },
+    {
+     "text": "versus…",
+     "style": "small"
+    },
+    {
+     "text": "ONE MAN.",
+     "style": "accent"
+    },
+    {
+     "text": "1 KINGS 18",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "city",
+     "x": 0.78,
+     "size": 0.6
+    },
+    {
+     "type": "person",
+     "x": 0.35,
+     "size": 0.8,
+     "props": [
+      "staff",
+      "beard"
+     ],
+     "facing": 1
+    }
+   ]
+  },
+  {
+   "text": "He said: \"How long will you waver? If Yahweh is God, follow him.\"",
+   "bg": "golden",
+   "terrain": "mountains",
+   "camera": "push",
+   "rays": true,
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.95,
+     "props": [
+      "staff",
+      "beard"
+     ],
+     "pose": "point",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.55,
+     "size": 0.7,
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.67,
+     "size": 0.72,
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.8,
+     "size": 0.68,
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Two altars. Two bulls. No fire. \"The God who answers by fire, let him be God.\"",
+   "bg": "dawn",
+   "terrain": "hill",
+   "camera": "pan_left",
+   "elements": [
+    {
+     "type": "altar",
+     "x": 0.28,
+     "size": 1.4
+    },
+    {
+     "type": "altar",
+     "x": 0.72,
+     "size": 1.4
+    },
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.8,
+     "props": [
+      "staff",
+      "beard"
+     ],
+     "facing": 1
+    }
+   ]
+  },
+  {
+   "text": "Baal's prophets cried out all morning. Elijah mocked them: \"Cry aloud! Maybe he is asleep.\"",
+   "bg": "desert",
+   "terrain": "plain",
+   "camera": "push",
+   "elements": [
+    {
+     "type": "altar",
+     "x": 0.4,
+     "size": 1.26
+    },
+    {
+     "type": "person",
+     "x": 0.2,
+     "size": 0.7,
+     "pose": "arms_up",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.72,
+     "pose": "arms_up",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.52,
+     "size": 0.7,
+     "pose": "arms_up",
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.6,
+     "size": 0.68,
+     "pose": "kneel",
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.84,
+     "size": 0.85,
+     "props": [
+      "staff",
+      "beard"
+     ],
+     "pose": "point",
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Then Elijah drenched his altar with water, three times, until the trench overflowed.",
+   "bg": "sea",
+   "terrain": "valley",
+   "camera": "pan_right",
+   "elements": [
+    {
+     "type": "altar",
+     "x": 0.55,
+     "size": 1.54
+    },
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.9,
+     "props": [
+      "beard"
+     ],
+     "pose": "arms_up",
+     "facing": 1
+    }
+   ]
+  },
+  {
+   "text": "He prayed: \"Hear me, Yahweh, so this people may know that you are God.\"",
+   "bg": "dusk",
+   "terrain": "mountains",
+   "camera": "pull",
+   "elements": [
+    {
+     "type": "altar",
+     "x": 0.62,
+     "size": 1.4
+    },
+    {
+     "type": "person",
+     "x": 0.36,
+     "size": 0.85,
+     "props": [
+      "beard"
+     ],
+     "pose": "kneel",
+     "facing": 1
+    }
+   ]
+  },
+  {
+   "text": "Fire fell. It burned the offering, the wood, the stones, and even the water.",
+   "bg": "golden",
+   "terrain": "hill",
+   "rays": true,
+   "camera": "push",
+   "elements": [
+    {
+     "type": "altar",
+     "x": 0.55,
+     "size": 1.54
+    },
+    {
+     "type": "fire",
+     "x": 0.55,
+     "size": 1.7,
+     "dy": -178
+    },
+    {
+     "type": "person",
+     "x": 0.22,
+     "size": 0.8,
+     "props": [
+      "beard"
+     ],
+     "pose": "arms_up",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.84,
+     "size": 0.7,
+     "pose": "kneel",
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Baal was worshiped as the god of storm and lightning. Yet he couldn't light a single spark.",
+   "bg": "storm",
+   "terrain": "plain",
+   "camera": "pan_left",
+   "headline_y": 300,
+   "headline": [
+    {
+     "text": "THE CONTEXT",
+     "style": "label"
+    },
+    {
+     "text": "The \"storm god\" stayed silent.",
+     "style": "point"
+    }
+   ],
+   "elements": [
+    {
+     "type": "altar",
+     "x": 0.5,
+     "size": 1.4
+    },
+    {
+     "type": "person",
+     "x": 0.25,
+     "size": 0.7,
+     "pose": "kneel",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.75,
+     "size": 0.7,
+     "pose": "kneel",
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "God doesn't need a show. One honest prayer was louder than four hundred fifty voices.",
+   "bg": "dawn",
+   "terrain": "sea",
+   "rays": true,
+   "camera": "push",
+   "headline_y": 300,
+   "headline": [
+    {
+     "text": "THE MEANING",
+     "style": "label"
+    },
+    {
+     "text": "One prayer beat 450 voices.",
+     "style": "point"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.9,
+     "props": [
+      "beard"
+     ],
+     "pose": "pray",
+     "facing": 1,
+     "dy": 120
+    },
+    {
+     "type": "palm",
+     "x": 0.82,
+     "size": 0.8,
+     "dy": 120
+    }
+   ]
+  },
+  {
+   "text": "Stop wavering. Today, choose who you will follow, and pray like Elijah did.",
+   "bg": "night",
+   "terrain": "hill",
+   "sun": false,
+   "stars": true,
+   "camera": "pan_right",
+   "headline_y": 300,
+   "headline": [
+    {
+     "text": "FOR YOUR LIFE",
+     "style": "label"
+    },
+    {
+     "text": "Choose. Then pray boldly.",
+     "style": "point"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.8,
+     "dy": -240,
+     "pose": "pray"
+    }
+   ]
+  },
+  {
+   "text": "\"Yahweh, he is God!\" What would you have done on that mountain? Tell us in the comments. Tomorrow: Blind Bartimaeus. Follow so you don't miss it.",
+   "bg": "golden",
+   "terrain": "valley",
+   "rays": true,
+   "camera": "pull",
+   "headline": [
+    {
+     "text": "\"Yahweh, he is God!\"",
+     "style": "statement"
+    },
+    {
+     "text": "1 Kings 18:39",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.25,
+     "size": 0.7,
+     "pose": "kneel",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.4,
+     "size": 0.75,
+     "pose": "kneel",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.6,
+     "size": 0.85,
+     "props": [
+      "staff",
+      "beard"
+     ],
+     "pose": "arms_up",
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.78,
+     "size": 0.7,
+     "pose": "kneel",
+     "facing": -1
+    }
+   ],
+   "subtitle": "What would you have done on that mountain? Tell us in the comments. Tomorrow: Blind Bartimaeus."
+  }
+ ],
+ "cover_scene": 7,
+ "cover_title": [
+  [
+   "450 PROPHETS.",
+   "white"
+  ],
+  [
+   "ONE MAN.",
+   "accent"
+  ]
+ ],
+ "cover_hook": "Then God answered with fire.",
+ "cover_label": "BIBLE STORY",
+ "caption": "450 prophets screamed to their god all morning. Then one man prayed once… and fire fell from the sky. 🔥\n\nElijah soaked his altar with water so no one could call it a trick. God answered one honest prayer louder than 450 voices.\n\n\"Yahweh, he is God! Yahweh, he is God!\" (1 Kings 18:39)\n\nWhat would you have done on that mountain? Tell us in the comments 👇\n\n📖 A Bible story every day. Follow for the next one.\n\n#BibleStory #Elijah #DailyDevotional",
+ "tags": [
+  "#Elijah",
+  "#1Kings18",
+  "#PowerOfPrayer"
+ ],
+ "post_title": "450 Prophets vs. One Man… Then Fire Fell",
+ "youtube_title": "450 Prophets vs. One Man… Then Fire Fell 🔥 #shorts",
+ "youtube_tags": [
+  "Elijah",
+  "Mount Carmel",
+  "Prophets of Baal",
+  "1 Kings 18",
+  "Bible story",
+  "Christian"
+ ]
+}
