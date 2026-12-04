@@ -1,0 +1,387 @@
+{
+ "slug": "parting-of-the-red-sea",
+ "title": "The Parting of the Red Sea",
+ "reference": "Exodus 14",
+ "scenes": [
+  {
+   "text": "The sea in front. Pharaoh's army behind. No way out… or is there?",
+   "bg": "storm",
+   "terrain": "sea",
+   "camera": "push",
+   "headline_y": 420,
+   "headline": [
+    {
+     "text": "No way out…",
+     "style": "hook"
+    },
+    {
+     "text": "or is there?",
+     "style": "hook_accent"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.35,
+     "size": 0.75,
+     "dy": 120,
+     "pose": "arms_up"
+    },
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.7,
+     "dy": 120
+    },
+    {
+     "type": "person",
+     "x": 0.65,
+     "size": 0.75,
+     "dy": 120,
+     "pose": "arms_up"
+    }
+   ]
+  },
+  {
+   "text": "After leaving Egypt, the Israelites camped by the Red Sea.",
+   "bg": "dawn",
+   "terrain": "sea",
+   "camera": "pan_right",
+   "headline": [
+    {
+     "text": "TRAPPED.",
+     "style": "big"
+    },
+    {
+     "text": "at the",
+     "style": "small"
+    },
+    {
+     "text": "RED SEA.",
+     "style": "accent"
+    },
+    {
+     "text": "EXODUS 14",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "tent",
+     "x": 0.2,
+     "size": 0.55,
+     "dy": 120
+    },
+    {
+     "type": "tent",
+     "x": 0.42,
+     "size": 0.45,
+     "dy": 120
+    },
+    {
+     "type": "tent",
+     "x": 0.65,
+     "size": 0.55,
+     "dy": 120
+    },
+    {
+     "type": "person",
+     "x": 0.82,
+     "size": 0.7,
+     "dy": 120,
+     "props": [
+      "staff",
+      "beard"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But Pharaoh changed his mind, and chased them with six hundred chosen chariots.",
+   "bg": "dusk",
+   "terrain": "desert",
+   "clouds": true,
+   "camera": "pan_left",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 1.05,
+     "props": [
+      "crown",
+      "sword"
+     ],
+     "pose": "point",
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.68,
+     "size": 0.85,
+     "props": [
+      "spear",
+      "shield"
+     ]
+    },
+    {
+     "type": "person",
+     "x": 0.8,
+     "size": 0.85,
+     "props": [
+      "spear",
+      "shield"
+     ]
+    },
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.85,
+     "props": [
+      "spear",
+      "shield"
+     ],
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "The people were terrified, and cried out to the LORD.",
+   "bg": "night",
+   "terrain": "sea",
+   "sun": false,
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.75,
+     "dy": 120,
+     "pose": "arms_up"
+    },
+    {
+     "type": "person",
+     "x": 0.45,
+     "size": 0.7,
+     "dy": 120,
+     "pose": "pray"
+    },
+    {
+     "type": "person",
+     "x": 0.6,
+     "size": 0.75,
+     "dy": 120,
+     "pose": "arms_up"
+    },
+    {
+     "type": "person",
+     "x": 0.74,
+     "size": 0.65,
+     "dy": 120,
+     "pose": "kneel"
+    }
+   ]
+  },
+  {
+   "text": "Moses said: \"Don't be afraid! The LORD will fight for you, and you shall be still.\"",
+   "bg": "storm",
+   "terrain": "sea",
+   "rays": true,
+   "camera": "pull",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 1.0,
+     "dy": 120,
+     "pose": "arms_up",
+     "props": [
+      "staff",
+      "beard"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Moses stretched out his hand over the sea, and the LORD drove the sea back with a strong east wind all night.",
+   "bg": "night",
+   "terrain": "sea",
+   "sun": false,
+   "clouds": true,
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.32,
+     "size": 0.95,
+     "dy": 120,
+     "pose": "point",
+     "props": [
+      "beard"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Israel walked through the middle of the sea on dry ground. The water was a wall on their right and on their left.",
+   "bg": "dawn",
+   "terrain": "plain",
+   "parted": true,
+   "rays": true,
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.46,
+     "size": 0.55
+    },
+    {
+     "type": "person",
+     "x": 0.54,
+     "size": 0.5,
+     "props": [
+      "staff"
+     ]
+    },
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.4,
+     "dy": -40
+    }
+   ]
+  },
+  {
+   "text": "The wind blew all night. The miracle didn't come in a moment. Israel had to hold on through the dark.",
+   "bg": "night",
+   "terrain": "sea",
+   "sun": false,
+   "stars": true,
+   "camera": "pull",
+   "headline_y": 300,
+   "headline": [
+    {
+     "text": "THE CONTEXT",
+     "style": "label"
+    },
+    {
+     "text": "The miracle took all night.",
+     "style": "point"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.75,
+     "dy": 120,
+     "pose": "pray"
+    }
+   ]
+  },
+  {
+   "text": "When there is no way, God makes a way.",
+   "bg": "golden",
+   "terrain": "plain",
+   "parted": true,
+   "camera": "push",
+   "headline_y": 300,
+   "headline": [
+    {
+     "text": "THE MEANING",
+     "style": "label"
+    },
+    {
+     "text": "No way? God makes one.",
+     "style": "point"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.55,
+     "pose": "arms_up"
+    }
+   ]
+  },
+  {
+   "text": "Today, give God one problem that has you stuck, and keep walking.",
+   "bg": "dawn",
+   "terrain": "desert",
+   "camera": "pan_right",
+   "headline_y": 300,
+   "headline": [
+    {
+     "text": "FOR YOUR LIFE",
+     "style": "label"
+    },
+    {
+     "text": "Give it to God. Keep walking.",
+     "style": "point"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.4,
+     "size": 0.9,
+     "props": [
+      "staff"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "text": "What sea is standing in front of you right now? Tell us in the comments, and follow for a new Bible story every day.",
+   "bg": "golden",
+   "terrain": "sea",
+   "rays": true,
+   "camera": "pull",
+   "headline": [
+    {
+     "text": "\"The LORD will fight for you.\"",
+     "style": "statement"
+    },
+    {
+     "text": "Exodus 14:14",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.8,
+     "dy": 120,
+     "pose": "arms_up",
+     "props": [
+      "staff"
+     ]
+    }
+   ],
+   "subtitle": "What \"sea\" is standing in front of you right now? Tell us in the comments."
+  }
+ ],
+ "lang": "en",
+ "translated_from": "laut-teberau-terbelah",
+ "cover_title": [
+  [
+   "NO WAY",
+   "white"
+  ],
+  [
+   "OUT.",
+   "accent"
+  ]
+ ],
+ "cover_hook": "Then God split the sea.",
+ "cover_scene": 6,
+ "post_title": "Trapped Between an Army and the Sea… Then God Moved",
+ "tags": [
+  "#RedSea",
+  "#Exodus14",
+  "#GodMakesAWay"
+ ],
+ "caption": "An army behind them. The sea in front. No way out… until God split the sea. 🌊\n\nWhen there is no way, God makes a way, even if the wind has to blow all night.\n\n\"The LORD will fight for you, and you shall be still.\" (Exodus 14:14)\n\nWhat sea is standing in front of you right now? Tell us in the comments 👇\n\n📖 A Bible story every day. Follow for the next one.\n\n#RedSea #Exodus14 #GodMakesAWay"
+}

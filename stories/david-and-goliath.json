@@ -1,0 +1,366 @@
+{
+ "slug": "david-and-goliath",
+ "title": "David and Goliath",
+ "reference": "1 Samuel 17",
+ "scenes": [
+  {
+   "text": "A giant challenged an entire army. The only one who answered was a shepherd boy.",
+   "bg": "dusk",
+   "terrain": "valley",
+   "camera": "push",
+   "sun_x": 0.3,
+   "headline": [
+    {
+     "text": "ONE GIANT.",
+     "style": "big"
+    },
+    {
+     "text": "vs.",
+     "style": "small"
+    },
+    {
+     "text": "ONE BOY.",
+     "style": "accent"
+    },
+    {
+     "text": "1 SAMUEL 17",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "giant",
+     "x": 0.66,
+     "size": 1.25,
+     "props": [
+      "spear",
+      "shield"
+     ],
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.18,
+     "size": 0.75,
+     "props": [
+      "staff"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In the Valley of Elah, the Philistines and Israel camped on two hills facing each other.",
+   "bg": "dusk",
+   "terrain": "mountains",
+   "camera": "pan_right",
+   "elements": [
+    {
+     "type": "tent",
+     "x": 0.12,
+     "size": 0.45,
+     "dy": -60
+    },
+    {
+     "type": "tent",
+     "x": 0.24,
+     "size": 0.35,
+     "dy": -70
+    },
+    {
+     "type": "tent",
+     "x": 0.78,
+     "size": 0.45,
+     "dy": -60
+    },
+    {
+     "type": "tent",
+     "x": 0.9,
+     "size": 0.35,
+     "dy": -70
+    }
+   ]
+  },
+  {
+   "text": "For forty days, morning and evening, Goliath of Gath stepped out into the valley.",
+   "bg": "dusk",
+   "terrain": "mountains",
+   "camera": "pull",
+   "elements": [
+    {
+     "type": "giant",
+     "x": 0.72,
+     "size": 1.0,
+     "props": [
+      "spear"
+     ],
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.15,
+     "size": 0.5
+    },
+    {
+     "type": "person",
+     "x": 0.22,
+     "size": 0.5
+    }
+   ]
+  },
+  {
+   "text": "He was over nine feet tall. He shouted: \"Choose a man to fight me!\" No one dared.",
+   "bg": "dusk",
+   "terrain": "mountains",
+   "camera": "push",
+   "elements": [
+    {
+     "type": "giant",
+     "x": 0.5,
+     "size": 1.2,
+     "pose": "arms_up",
+     "props": [
+      "spear"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then came David, a young shepherd bringing food for his brothers.",
+   "bg": "golden",
+   "terrain": "plain",
+   "camera": "pan_left",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.45,
+     "size": 0.9,
+     "props": [
+      "staff",
+      "basket"
+     ]
+    },
+    {
+     "type": "sheep",
+     "x": 0.2,
+     "size": 0.8
+    },
+    {
+     "type": "sheep",
+     "x": 0.3,
+     "size": 0.7
+    },
+    {
+     "type": "sheep",
+     "x": 0.72,
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "text": "He told King Saul: \"Your servant will go and fight him.\"",
+   "bg": "golden",
+   "terrain": "plain",
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.32,
+     "size": 0.85,
+     "props": [
+      "staff"
+     ]
+    },
+    {
+     "type": "person",
+     "x": 0.68,
+     "size": 1.05,
+     "props": [
+      "crown",
+      "spear"
+     ],
+     "facing": -1
+    },
+    {
+     "type": "tent",
+     "x": 0.88,
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "text": "David refused the king's armor. He took only his staff, his sling, and five smooth stones from the brook.",
+   "bg": "sea",
+   "terrain": "sea",
+   "camera": "pull",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.9,
+     "pose": "kneel",
+     "props": [
+      "staff"
+     ]
+    },
+    {
+     "type": "stone",
+     "x": 0.3,
+     "y": 0.73,
+     "size": 1
+    },
+    {
+     "type": "stone",
+     "x": 0.4,
+     "y": 0.74,
+     "size": 1
+    },
+    {
+     "type": "stone",
+     "x": 0.6,
+     "y": 0.74,
+     "size": 1
+    },
+    {
+     "type": "stone",
+     "x": 0.7,
+     "y": 0.73,
+     "size": 1
+    },
+    {
+     "type": "stone",
+     "x": 0.8,
+     "y": 0.74,
+     "size": 1
+    }
+   ]
+  },
+  {
+   "text": "\"You come to me with a sword and a spear, but I come to you in the name of the LORD.\"",
+   "bg": "dusk",
+   "terrain": "valley",
+   "camera": "push",
+   "elements": [
+    {
+     "type": "giant",
+     "x": 0.68,
+     "size": 1.2,
+     "props": [
+      "spear",
+      "shield"
+     ],
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.2,
+     "size": 0.7,
+     "props": [
+      "staff"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "David swung his sling. The stone flew and sank into Goliath's forehead,",
+   "bg": "dusk",
+   "terrain": "plain",
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 1.5,
+     "pose": "sling",
+     "props": [
+      "sling"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "and the giant fell facedown to the ground.",
+   "bg": "dusk",
+   "terrain": "plain",
+   "camera": "pull",
+   "elements": [
+    {
+     "type": "fallen_giant",
+     "x": 0.6,
+     "size": 1.0
+    },
+    {
+     "type": "person",
+     "x": 0.18,
+     "size": 0.7,
+     "props": [
+      "staff"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The battle belongs to the LORD.",
+   "bg": "golden",
+   "terrain": "hill",
+   "rays": true,
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.75,
+     "dy": -250,
+     "pose": "arms_up"
+    }
+   ]
+  },
+  {
+   "text": "You don't fight alone. What giant are you facing today? Tell us in the comments, and follow for a new Bible story every day.",
+   "bg": "golden",
+   "terrain": "hill",
+   "rays": true,
+   "camera": "pull",
+   "headline": [
+    {
+     "text": "You don't fight alone.",
+     "style": "statement"
+    },
+    {
+     "text": "1 Samuel 17:47",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.75,
+     "dy": -250,
+     "pose": "arms_up"
+    }
+   ],
+   "subtitle": "What giant are you facing today? Tell us in the comments."
+  }
+ ],
+ "lang": "en",
+ "translated_from": "daud-melawan-goliat",
+ "cover_title": [
+  [
+   "ONE GIANT.",
+   "white"
+  ],
+  [
+   "ONE STONE.",
+   "accent"
+  ]
+ ],
+ "cover_hook": "No one dared… except a kid.",
+ "cover_scene": 9,
+ "post_title": "Everyone Was Afraid of the Giant… Except One Kid",
+ "tags": [
+  "#DavidAndGoliath",
+  "#1Samuel17",
+  "#FaithOverFear"
+ ],
+ "caption": "A whole army was terrified of one giant… except a shepherd boy with a sling. 🪨\n\nThe battle belongs to the LORD. You don't have to be the strongest. You just have to trust the One who is.\n\n\"The battle is the LORD's.\" (1 Samuel 17:47)\n\nWhat giant are you facing today? Tell us in the comments 👇\n\n📖 A Bible story every day. Follow for the next one.\n\n#DavidAndGoliath #1Samuel17 #FaithOverFear"
+}

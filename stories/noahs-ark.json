@@ -1,0 +1,292 @@
+{
+ "slug": "noahs-ark",
+ "title": "Noah's Ark",
+ "reference": "Genesis 6–9",
+ "scenes": [
+  {
+   "text": "The whole world laughed at him. He kept building anyway, because God had spoken.",
+   "bg": "dusk",
+   "terrain": "plain",
+   "camera": "push",
+   "headline": [
+    {
+     "text": "MOCKED.",
+     "style": "big"
+    },
+    {
+     "text": "but he kept",
+     "style": "small"
+    },
+    {
+     "text": "BUILDING.",
+     "style": "accent"
+    },
+    {
+     "text": "GENESIS 6–9",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "ark",
+     "x": 0.58,
+     "size": 0.75
+    },
+    {
+     "type": "person",
+     "x": 0.16,
+     "size": 0.75,
+     "props": [
+      "staff",
+      "beard"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The earth was corrupt before God, and filled with violence.",
+   "bg": "storm",
+   "terrain": "mountains",
+   "camera": "pan_right",
+   "elements": [
+    {
+     "type": "city",
+     "x": 0.5,
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "text": "But Noah found favor in the eyes of the LORD. He was a righteous man, and he walked with God.",
+   "bg": "dawn",
+   "terrain": "hill",
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.8,
+     "dy": -250,
+     "pose": "pray",
+     "props": [
+      "beard"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "God said: \"Make yourself a ship of gopher wood.\"",
+   "bg": "golden",
+   "terrain": "plain",
+   "rays": true,
+   "camera": "pull",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.95,
+     "pose": "arms_up",
+     "props": [
+      "beard"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Day after day, Noah built, exactly as God had commanded him.",
+   "bg": "desert",
+   "terrain": "plain",
+   "camera": "pan_left",
+   "elements": [
+    {
+     "type": "ark",
+     "x": 0.55,
+     "size": 0.85
+    },
+    {
+     "type": "person",
+     "x": 0.14,
+     "size": 0.65,
+     "props": [
+      "staff"
+     ]
+    },
+    {
+     "type": "person",
+     "x": 0.86,
+     "size": 0.6,
+     "pose": "point",
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Then the animals came, two by two, into the ship.",
+   "bg": "golden",
+   "terrain": "plain",
+   "camera": "pan_right",
+   "elements": [
+    {
+     "type": "ark",
+     "x": 0.68,
+     "size": 0.7
+    },
+    {
+     "type": "lion",
+     "x": 0.18,
+     "size": 0.7
+    },
+    {
+     "type": "lion",
+     "x": 0.33,
+     "size": 0.6
+    },
+    {
+     "type": "sheep",
+     "x": 0.42,
+     "size": 0.9
+    },
+    {
+     "type": "sheep",
+     "x": 0.5,
+     "size": 0.8
+    },
+    {
+     "type": "dove",
+     "x": 0.3,
+     "y": 0.45,
+     "size": 0.7
+    }
+   ]
+  },
+  {
+   "text": "And the LORD shut him in.",
+   "bg": "storm",
+   "terrain": "plain",
+   "camera": "push",
+   "elements": [
+    {
+     "type": "ark",
+     "x": 0.5,
+     "size": 0.95
+    }
+   ]
+  },
+  {
+   "text": "Rain fell for forty days and forty nights. The water covered the highest mountains.",
+   "bg": "storm",
+   "terrain": "sea",
+   "camera": "pull",
+   "elements": [
+    {
+     "type": "ark",
+     "x": 0.5,
+     "size": 0.7,
+     "dy": -40
+    }
+   ]
+  },
+  {
+   "text": "But God remembered Noah. The waters went down, and the ship rested on the mountains of Ararat.",
+   "bg": "dawn",
+   "terrain": "mountains",
+   "camera": "push",
+   "elements": [
+    {
+     "type": "ark",
+     "x": 0.5,
+     "size": 0.6,
+     "dy": -120
+    }
+   ]
+  },
+  {
+   "text": "A dove came back with a fresh olive leaf in its beak.",
+   "bg": "dawn",
+   "terrain": "sea",
+   "camera": "pan_left",
+   "elements": [
+    {
+     "type": "dove",
+     "x": 0.5,
+     "y": 0.42,
+     "size": 1.6
+    },
+    {
+     "type": "ark",
+     "x": 0.75,
+     "size": 0.45,
+     "dy": -40
+    }
+   ]
+  },
+  {
+   "text": "God set his rainbow in the clouds, a sign of his faithful covenant.",
+   "bg": "golden",
+   "terrain": "hill",
+   "rays": false,
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.75,
+     "dy": -250,
+     "pose": "arms_up",
+     "props": [
+      "beard"
+     ]
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "text": "Obey, even before you see it. What is God asking you to build today? Tell us in the comments, and follow for a new Bible story every day.",
+   "bg": "golden",
+   "terrain": "hill",
+   "rays": true,
+   "camera": "pull",
+   "headline": [
+    {
+     "text": "Obey, even before you see it.",
+     "style": "statement"
+    },
+    {
+     "text": "Hebrews 11:7",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "ark",
+     "x": 0.5,
+     "size": 0.45,
+     "dy": -250
+    }
+   ],
+   "subtitle": "What is God asking you to build today? Tell us in the comments."
+  }
+ ],
+ "lang": "en",
+ "translated_from": "nuh-dan-bahtera",
+ "cover_title": [
+  [
+   "THEY LAUGHED.",
+   "white"
+  ],
+  [
+   "HE BUILT.",
+   "accent"
+  ]
+ ],
+ "cover_hook": "Then the rain came.",
+ "cover_scene": 7,
+ "post_title": "Everyone Laughed at Him… Until the Rain Came",
+ "tags": [
+  "#NoahsArk",
+  "#Genesis",
+  "#FaithAndObedience"
+ ],
+ "caption": "Everyone laughed at the man building a giant boat on dry land… until the rain came. 🌧️\n\nNoah obeyed before he saw a single raindrop. Faith builds before the proof arrives.\n\n\"By faith Noah, being warned about things not yet seen, prepared a ship.\" (Hebrews 11:7)\n\nWhat is God asking you to build today? Tell us in the comments 👇\n\n📖 A Bible story every day. Follow for the next one.\n\n#NoahsArk #Genesis #FaithAndObedience",
+ "cover_bg": "dusk"
+}

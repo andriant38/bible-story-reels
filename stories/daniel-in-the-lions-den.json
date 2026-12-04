@@ -1,0 +1,346 @@
+{
+ "slug": "daniel-in-the-lions-den",
+ "title": "Daniel in the Lions' Den",
+ "reference": "Daniel 6",
+ "scenes": [
+  {
+   "text": "Stop praying, or be thrown to the lions. Daniel still knelt down.",
+   "bg": "night",
+   "terrain": "plain",
+   "camera": "push",
+   "sun": false,
+   "headline": [
+    {
+     "text": "PRAY…",
+     "style": "big"
+    },
+    {
+     "text": "or face the",
+     "style": "small"
+    },
+    {
+     "text": "LIONS.",
+     "style": "accent"
+    },
+    {
+     "text": "DANIEL 6",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.75,
+     "pose": "kneel",
+     "props": [
+      "beard"
+     ]
+    },
+    {
+     "type": "lion",
+     "x": 0.72,
+     "size": 0.85,
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Daniel served King Darius faithfully, and the king planned to set him over the whole kingdom.",
+   "bg": "golden",
+   "terrain": "valley",
+   "camera": "pan_right",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.85,
+     "props": [
+      "beard"
+     ]
+    },
+    {
+     "type": "person",
+     "x": 0.68,
+     "size": 1.05,
+     "props": [
+      "crown"
+     ],
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "The other officials grew jealous, but they could find nothing to accuse him of.",
+   "bg": "dusk",
+   "terrain": "plain",
+   "camera": "pull",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.2,
+     "size": 0.8,
+     "pose": "point"
+    },
+    {
+     "type": "person",
+     "x": 0.32,
+     "size": 0.75
+    },
+    {
+     "type": "person",
+     "x": 0.75,
+     "size": 0.85,
+     "props": [
+      "beard"
+     ],
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "So they got the king to sign a law: for thirty days, pray only to the king.",
+   "bg": "dusk",
+   "terrain": "plain",
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 1.15,
+     "props": [
+      "crown"
+     ]
+    },
+    {
+     "type": "person",
+     "x": 0.22,
+     "size": 0.75,
+     "pose": "point"
+    },
+    {
+     "type": "person",
+     "x": 0.8,
+     "size": 0.75,
+     "pose": "point",
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "But Daniel went home, opened his windows toward Jerusalem, and prayed three times a day, as before.",
+   "bg": "dawn",
+   "terrain": "hill",
+   "camera": "pan_left",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.85,
+     "dy": -250,
+     "pose": "kneel",
+     "props": [
+      "beard"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He was caught. With a heavy heart, the king ordered Daniel thrown into the lions' den.",
+   "bg": "night",
+   "terrain": "plain",
+   "camera": "push",
+   "sun": false,
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.85,
+     "props": [
+      "beard"
+     ]
+    },
+    {
+     "type": "person",
+     "x": 0.7,
+     "size": 1.0,
+     "props": [
+      "crown"
+     ],
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.15,
+     "size": 0.85,
+     "props": [
+      "spear"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The king told him: \"Your God, whom you serve continually, will deliver you.\"",
+   "bg": "night",
+   "terrain": "plain",
+   "camera": "pull",
+   "sun": false,
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.58,
+     "size": 1.05,
+     "props": [
+      "crown"
+     ],
+     "pose": "point",
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.32,
+     "size": 0.85,
+     "props": [
+      "beard"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A stone was laid over the den, and the king could not sleep all night.",
+   "bg": "night",
+   "terrain": "hill",
+   "camera": "push",
+   "sun": false,
+   "elements": [
+    {
+     "type": "tomb",
+     "x": 0.5,
+     "size": 0.9,
+     "dy": -150,
+     "open": false
+    },
+    {
+     "type": "lion",
+     "x": 0.8,
+     "size": 0.5,
+     "dy": -40,
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "At dawn, the king hurried to the den and called out to Daniel.",
+   "bg": "dawn",
+   "terrain": "plain",
+   "camera": "pan_right",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.68,
+     "size": 1.0,
+     "props": [
+      "crown"
+     ],
+     "pose": "arms_up",
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Daniel answered: \"My God has sent his angel, and has shut the lions' mouths.\"",
+   "bg": "golden",
+   "terrain": "plain",
+   "rays": true,
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.9,
+     "pose": "praise",
+     "props": [
+      "beard"
+     ]
+    },
+    {
+     "type": "lion",
+     "x": 0.2,
+     "size": 0.75
+    },
+    {
+     "type": "lion",
+     "x": 0.8,
+     "size": 0.7,
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Daniel was lifted out without a single wound, because he trusted in his God.",
+   "bg": "golden",
+   "terrain": "hill",
+   "camera": "pull",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.8,
+     "dy": -250,
+     "pose": "arms_up",
+     "props": [
+      "beard"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Stay faithful, whatever it costs. Where is your faith being tested right now? Tell us in the comments, and follow for a new Bible story every day.",
+   "bg": "golden",
+   "terrain": "hill",
+   "rays": true,
+   "camera": "pull",
+   "headline": [
+    {
+     "text": "Stay faithful, whatever it costs.",
+     "style": "statement"
+    },
+    {
+     "text": "Daniel 6:23",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.75,
+     "dy": -250,
+     "pose": "kneel"
+    }
+   ],
+   "subtitle": "Where is your faith being tested right now? Tell us in the comments."
+  }
+ ],
+ "lang": "en",
+ "translated_from": "daniel-di-gua-singa",
+ "cover_title": [
+  [
+   "PRAY…",
+   "white"
+  ],
+  [
+   "OR DIE.",
+   "accent"
+  ]
+ ],
+ "cover_hook": "He prayed anyway.",
+ "cover_scene": 4,
+ "post_title": "Stop Praying or Face the Lions… He Chose to Pray",
+ "tags": [
+  "#DanielAndTheLions",
+  "#Daniel6",
+  "#FaithOverFear"
+ ],
+ "caption": "Stop praying, or be thrown to the lions. He prayed anyway. 🦁\n\nDaniel didn't change his habits when it became dangerous. Faithfulness is decided before the test comes.\n\n\"My God has sent his angel, and has shut the lions' mouths.\" (Daniel 6:22)\n\nWhere is your faith being tested right now? Tell us in the comments 👇\n\n📖 A Bible story every day. Follow for the next one.\n\n#DanielAndTheLions #Daniel6 #FaithOverFear"
+}

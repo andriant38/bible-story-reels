@@ -1,0 +1,358 @@
+{
+ "slug": "peter-walks-on-water",
+ "title": "Peter Walks on Water",
+ "reference": "Matthew 14:22–33",
+ "scenes": [
+  {
+   "text": "If Jesus called you to walk on water… would you step out?",
+   "bg": "night",
+   "terrain": "sea",
+   "sun": false,
+   "camera": "push",
+   "headline_y": 420,
+   "headline": [
+    {
+     "text": "Would you step out",
+     "style": "hook"
+    },
+    {
+     "text": "onto the water?",
+     "style": "hook_accent"
+    }
+   ],
+   "elements": [
+    {
+     "type": "boat",
+     "x": 0.72,
+     "size": 0.6,
+     "dy": -20
+    },
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.6,
+     "dy": -60
+    }
+   ]
+  },
+  {
+   "text": "That night, the disciples were alone in a boat, battered by the waves.",
+   "bg": "storm",
+   "terrain": "sea",
+   "clouds": true,
+   "camera": "pan_right",
+   "headline": [
+    {
+     "text": "HE WALKED",
+     "style": "big"
+    },
+    {
+     "text": "on the",
+     "style": "small"
+    },
+    {
+     "text": "WATER.",
+     "style": "accent"
+    },
+    {
+     "text": "MATTHEW 14:22–33",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "boat",
+     "x": 0.5,
+     "size": 0.85,
+     "dy": 10
+    },
+    {
+     "type": "person",
+     "x": 0.4,
+     "size": 0.45,
+     "dy": -55,
+     "pose": "arms_up"
+    }
+   ]
+  },
+  {
+   "text": "Before dawn, Jesus came to them, walking on the sea.",
+   "bg": "dawn",
+   "terrain": "sea",
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.85,
+     "dy": -60
+    },
+    {
+     "type": "boat",
+     "x": 0.75,
+     "size": 0.6,
+     "dy": -20
+    }
+   ]
+  },
+  {
+   "text": "They cried out in fear. But Jesus said: \"Cheer up! It is I! Don't be afraid.\"",
+   "bg": "storm",
+   "terrain": "sea",
+   "rays": true,
+   "camera": "pull",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.9,
+     "dy": -60,
+     "pose": "point",
+     "facing": 1
+    },
+    {
+     "type": "boat",
+     "x": 0.72,
+     "size": 0.7,
+     "dy": -20
+    },
+    {
+     "type": "person",
+     "x": 0.64,
+     "size": 0.45,
+     "dy": -65,
+     "pose": "arms_up"
+    }
+   ]
+  },
+  {
+   "text": "Peter answered: \"Lord, if it is you, command me to come to you.\" Jesus said: \"Come!\"",
+   "bg": "dawn",
+   "terrain": "sea",
+   "camera": "pan_left",
+   "elements": [
+    {
+     "type": "boat",
+     "x": 0.68,
+     "size": 0.85,
+     "dy": -20
+    },
+    {
+     "type": "person",
+     "x": 0.58,
+     "size": 0.55,
+     "dy": -80,
+     "pose": "praise",
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.22,
+     "size": 0.85,
+     "dy": -60,
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "text": "Peter stepped out of the boat, and walked on the water.",
+   "bg": "golden",
+   "terrain": "sea",
+   "camera": "push",
+   "elements": [
+    {
+     "type": "boat",
+     "x": 0.82,
+     "size": 0.6,
+     "dy": -20
+    },
+    {
+     "type": "person",
+     "x": 0.55,
+     "size": 0.75,
+     "dy": -60
+    },
+    {
+     "type": "person",
+     "x": 0.22,
+     "size": 0.85,
+     "dy": -60,
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "text": "But when he saw the wind, he was afraid and began to sink. \"Lord, save me!\"",
+   "bg": "storm",
+   "terrain": "sea",
+   "clouds": true,
+   "camera": "pull",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.8,
+     "dy": 40,
+     "pose": "arms_up"
+    }
+   ]
+  },
+  {
+   "text": "Immediately Jesus reached out his hand: \"You of little faith, why did you doubt?\"",
+   "bg": "dawn",
+   "terrain": "sea",
+   "rays": true,
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.4,
+     "size": 0.9,
+     "dy": -60,
+     "pose": "point",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.6,
+     "size": 0.75,
+     "dy": 10,
+     "pose": "arms_up",
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Of all the disciples in that boat, only Peter dared to step out.",
+   "bg": "dusk",
+   "terrain": "sea",
+   "camera": "pan_right",
+   "headline_y": 300,
+   "headline": [
+    {
+     "text": "THE CONTEXT",
+     "style": "label"
+    },
+    {
+     "text": "Only Peter left the boat.",
+     "style": "point"
+    }
+   ],
+   "elements": [
+    {
+     "type": "boat",
+     "x": 0.65,
+     "size": 0.75,
+     "dy": -20
+    },
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.7,
+     "dy": -60
+    }
+   ]
+  },
+  {
+   "text": "Peter sank when his eyes moved from Jesus to the wind.",
+   "bg": "storm",
+   "terrain": "sea",
+   "rays": true,
+   "camera": "push",
+   "headline_y": 300,
+   "headline": [
+    {
+     "text": "THE MEANING",
+     "style": "label"
+    },
+    {
+     "text": "Look at Jesus, not the storm.",
+     "style": "point"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.9,
+     "dy": -60,
+     "pose": "praise"
+    }
+   ]
+  },
+  {
+   "text": "Today, take one step of faith you've been putting off.",
+   "bg": "golden",
+   "terrain": "plain",
+   "camera": "pull",
+   "headline_y": 300,
+   "headline": [
+    {
+     "text": "FOR YOUR LIFE",
+     "style": "label"
+    },
+    {
+     "text": "Take one step of faith today.",
+     "style": "point"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.45,
+     "size": 0.9,
+     "pose": "point",
+     "facing": 1
+    }
+   ]
+  },
+  {
+   "text": "What step of faith are you afraid to take? Tell us in the comments, and follow for a new Bible story every day.",
+   "bg": "golden",
+   "terrain": "sea",
+   "rays": true,
+   "camera": "push",
+   "headline": [
+    {
+     "text": "\"It is I! Don't be afraid.\"",
+     "style": "statement"
+    },
+    {
+     "text": "Matthew 14:27",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.7,
+     "dy": -60,
+     "pose": "arms_up"
+    }
+   ],
+   "subtitle": "What step of faith are you afraid to take? Tell us in the comments."
+  }
+ ],
+ "lang": "en",
+ "translated_from": "petrus-berjalan-di-atas-air",
+ "cover_title": [
+  [
+   "HE WALKED",
+   "white"
+  ],
+  [
+   "ON WATER.",
+   "accent"
+  ]
+ ],
+ "cover_hook": "Then he looked down.",
+ "cover_scene": 5,
+ "post_title": "He Walked on Water… Until He Looked at the Storm",
+ "tags": [
+  "#PeterWalksOnWater",
+  "#Matthew14",
+  "#FaithOverFear"
+ ],
+ "caption": "Peter actually walked on water… until he took his eyes off Jesus. 🌊\n\nYou don't sink because the storm is big. You sink when you stop looking at Jesus.\n\n\"Cheer up! It is I! Don't be afraid.\" (Matthew 14:27)\n\nWhat step of faith are you afraid to take? Tell us in the comments 👇\n\n📖 A Bible story every day. Follow for the next one.\n\n#PeterWalksOnWater #Matthew14 #FaithOverFear"
+}
