@@ -1286,6 +1286,21 @@ F.smoke = (s) => {
   for (let i = 0; i < n; i++) { const m = mesh(new THREE.IcosahedronGeometry(r0, 1), mat(s.color ?? 0x55524e, { rough: 1, opacity: 0.55 }), false); g.add(m); puffs.push([m, rr(), (rr() - 0.5) * 0.6, (rr() - 0.5) * 0.6]); }
   return { group: g, update(p, t) { for (const [m, ph, dx, dz] of puffs) { const k = ((t * (s.speed ?? 0.35)) + ph) % 1; m.position.set(dx + k * (s.drift ?? 1.5), k * H, dz); m.scale.setScalar(0.4 + k * 1.6); m.material.opacity = 0.6 * (1 - k); } } };
 };
+F.drone = (s) => {
+  // survey quadcopter: body, 4 arms, spinning rotors, camera; hovers (bob) and flies pos -> to (moveAlong); scale via `scale`
+  const g = new THREE.Group(); const dk = mat(0x222222, { rough: 0.5 }); const wh = mat(s.color ?? 0xf2f2f2, { rough: 0.4 });
+  g.add(box(0.5, 0.18, 0.5, wh, 0, 0, 0)); const cam = box(0.16, 0.14, 0.16, dk, 0.12, -0.16, 0); g.add(cam);
+  const rot = [];
+  for (const [x, z] of [[1, 1], [1, -1], [-1, 1], [-1, -1]]) {
+    const arm = box(0.62, 0.05, 0.06, dk, x * 0.3, 0.04, z * 0.3); arm.rotation.y = x * z > 0 ? -Math.PI / 4 : Math.PI / 4; g.add(arm);
+    const m = cyl(0.05, 0.05, 0.08, dk, 8); m.position.set(x * 0.5, 0.08, z * 0.5); g.add(m);
+    const r = box(0.6, 0.01, 0.06, mat(0x444444), x * 0.5, 0.13, z * 0.5); g.add(r); rot.push(r);
+  }
+  const led = mesh(new THREE.SphereGeometry(0.04, 8, 6), mat(0xff2a2a, { emissive: 0xff0000, ei: 2 })); led.position.set(-0.26, 0.05, 0); g.add(led);
+  g.scale.setScalar(s.scale ?? 1);
+  return { group: g, update(p, t) { if (s.to) moveAlong(s, g, p); else g.position.y = s.pos?.[1] ?? 0; g.position.y += Math.sin(t * 2.2) * 0.08 * (s.scale ?? 1); rot.forEach((r, i) => { r.rotation.y = t * 40 + i; }); led.visible = Math.sin(t * 8) > 0; } };
+};
+
 F.meal = (s) => {
   // open styrofoam lunch box: rice dome, fried egg, greens, sambal
   const g = new THREE.Group(); const w = mat(0xf6f5f0, { rough: 0.6 });
