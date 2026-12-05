@@ -1,0 +1,1445 @@
+{
+  "slug": "stripping-ratio-batu-bara",
+  "title": "1 Ton Batu Bara, Buang Tanah Berapa? (Stripping Ratio)",
+  "topic": "tambang",
+  "series": "HITUNGAN PROYEK #9",
+  "cover": {
+    "lines": [
+      "1 TON",
+      "BATU BARA",
+      "BUANG TANAH BERAPA?"
+    ],
+    "highlight": 0,
+    "sticker": "STRIPPING RATIO",
+    "dur": 1.2,
+    "y": 500,
+    "bottom": "angka paling penting di tambang",
+    "frame_at": 0.6
+  },
+  "scenes": [
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Mau dapat satu ton batu bara, harus buang tanah berapa banyak? Jawabannya bikin kaget.",
+      "headline": [
+        {
+          "text": "1 TON BATU BARA",
+          "style": "hook"
+        },
+        {
+          "text": "BUANG TANAH BERAPA?",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 280,
+      "time": "golden",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -45,
+          0
+        ],
+        "dist": 200,
+        "height": 110,
+        "angle": 30,
+        "sweep": 14
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:4:250",
+          "to": "pit:4:290",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.5
+        },
+        {
+          "name": "truk",
+          "at": 0.5,
+          "vol": 0.4,
+          "after_cover": true
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Ini Hitungan Proyek nomor sembilan. Namanya stripping ratio, angka paling penting di tambang batu bara.",
+      "subtitle": "Ini Hitungan Proyek #9. Namanya stripping ratio, angka paling penting di tambang batu bara.",
+      "headline": [
+        {
+          "text": "HITUNGAN",
+          "style": "big"
+        },
+        {
+          "text": "PROYEK #9",
+          "style": "accent"
+        },
+        {
+          "text": "stripping ratio (SR)",
+          "style": "small"
+        }
+      ],
+      "headline_y": 190,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -35,
+          0
+        ],
+        "dist": 210,
+        "height": 100,
+        "angle": 70,
+        "sweep": 35
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:4:250",
+          "to": "pit:4:290",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.6
+        },
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 8,
+      "text": "Stripping ratio, atau es er, adalah perbandingan tanah penutup yang harus dibuang, disebut o be, dengan batu bara yang didapat.",
+      "subtitle": "Stripping ratio (SR) = perbandingan tanah penutup yang harus dibuang (OB, overburden) dengan batu bara yang didapat.",
+      "headline": [
+        {
+          "text": "SR = OB ÷ BATU BARA",
+          "style": "label"
+        },
+        {
+          "text": "BCM tanah per ton batu bara",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          2.0,
+          0
+        ],
+        "dist": 17,
+        "height": 2,
+        "angle": -20,
+        "sweep": 24
+      },
+      "objects": [
+        {
+          "type": "bar",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "w": 4,
+          "d": 4,
+          "h": 0.5,
+          "color": 1841689,
+          "anim": "grow",
+          "start": 0,
+          "end": 0.25
+        },
+        {
+          "type": "bar",
+          "pos": [
+            0,
+            0.5,
+            0
+          ],
+          "w": 4,
+          "d": 4,
+          "h": 3.2,
+          "color": 9136714,
+          "anim": "grow",
+          "start": 0.15,
+          "end": 0.5
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            2.1,
+            2.1
+          ],
+          "text": "OB (TANAH PENUTUP)",
+          "size": 0.55,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.45,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            0.25,
+            2.4
+          ],
+          "text": "BATU BARA",
+          "size": 0.5,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.55,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        },
+        {
+          "name": "impact",
+          "at": 2.0,
+          "vol": 0.25
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 8,
+      "text": "Contoh, es er delapan. Artinya, untuk dapat satu ton batu bara, delapan kubik tanah harus dibuang dulu.",
+      "subtitle": "Contoh, SR 8. Artinya, untuk dapat 1 ton batu bara, 8 kubik tanah harus dibuang dulu.",
+      "headline": [
+        {
+          "text": "CONTOH: SR 8",
+          "style": "label"
+        },
+        {
+          "text": "1 ton = buang 8 BCM tanah",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "push",
+        "target": [
+          -0.4,
+          1.0,
+          0
+        ],
+        "dist": 17,
+        "height": 4,
+        "angle": 0,
+        "sweep": 10
+      },
+      "objects": [
+        {
+          "type": "bar",
+          "pos": [
+            -3.0,
+            0,
+            0
+          ],
+          "w": 1,
+          "d": 1,
+          "h": 1,
+          "color": 1841689,
+          "anim": "grow",
+          "start": 0,
+          "end": 0.2,
+          "label": "1 TON",
+          "label_size": 0.4
+        },
+        {
+          "type": "bar",
+          "pos": [
+            -0.9,
+            0,
+            -0.6
+          ],
+          "w": 1,
+          "d": 1,
+          "h": 1,
+          "color": 9136714,
+          "anim": "grow",
+          "start": 0.25,
+          "end": 0.4
+        },
+        {
+          "type": "bar",
+          "pos": [
+            0.29999999999999993,
+            0,
+            -0.6
+          ],
+          "w": 1,
+          "d": 1,
+          "h": 1,
+          "color": 9136714,
+          "anim": "grow",
+          "start": 0.29,
+          "end": 0.44
+        },
+        {
+          "type": "bar",
+          "pos": [
+            1.5,
+            0,
+            -0.6
+          ],
+          "w": 1,
+          "d": 1,
+          "h": 1,
+          "color": 9136714,
+          "anim": "grow",
+          "start": 0.33,
+          "end": 0.48000000000000004
+        },
+        {
+          "type": "bar",
+          "pos": [
+            2.6999999999999997,
+            0,
+            -0.6
+          ],
+          "w": 1,
+          "d": 1,
+          "h": 1,
+          "color": 9136714,
+          "anim": "grow",
+          "start": 0.37,
+          "end": 0.52
+        },
+        {
+          "type": "bar",
+          "pos": [
+            -0.9,
+            0,
+            0.6
+          ],
+          "w": 1,
+          "d": 1,
+          "h": 1,
+          "color": 9136714,
+          "anim": "grow",
+          "start": 0.41000000000000003,
+          "end": 0.56
+        },
+        {
+          "type": "bar",
+          "pos": [
+            0.29999999999999993,
+            0,
+            0.6
+          ],
+          "w": 1,
+          "d": 1,
+          "h": 1,
+          "color": 9136714,
+          "anim": "grow",
+          "start": 0.45,
+          "end": 0.6000000000000001
+        },
+        {
+          "type": "bar",
+          "pos": [
+            1.5,
+            0,
+            0.6
+          ],
+          "w": 1,
+          "d": 1,
+          "h": 1,
+          "color": 9136714,
+          "anim": "grow",
+          "start": 0.49,
+          "end": 0.64
+        },
+        {
+          "type": "bar",
+          "pos": [
+            2.6999999999999997,
+            0,
+            0.6
+          ],
+          "w": 1,
+          "d": 1,
+          "h": 1,
+          "color": 9136714,
+          "anim": "grow",
+          "start": 0.53,
+          "end": 0.68
+        },
+        {
+          "type": "label",
+          "pos": [
+            0.9,
+            2.3,
+            0
+          ],
+          "text": "8 BCM TANAH",
+          "size": 0.5,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.6,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        },
+        {
+          "name": "impact",
+          "at": 2.5,
+          "vol": 0.25
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Target sebulan seratus ribu ton batu bara? Berarti delapan ratus ribu kubik tanah harus dikupas.",
+      "subtitle": "Target sebulan 100.000 ton batu bara? Berarti 800.000 kubik tanah harus dikupas.",
+      "headline": [
+        {
+          "text": "100.000 ton × 8 =",
+          "style": "point"
+        },
+        {
+          "text": "800.000",
+          "style": "stat"
+        },
+        {
+          "text": "BCM OB / BULAN",
+          "style": "unit"
+        }
+      ],
+      "headline_y": 200,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -45,
+          0
+        ],
+        "dist": 190,
+        "height": 95,
+        "angle": -40,
+        "sweep": 25
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:4:250",
+          "to": "pit:4:290",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.4
+        },
+        {
+          "name": "impact",
+          "at": 2.6,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 50,
+      "text": "Makanya armada pengangkut tanah jauh lebih banyak dari armada batu bara. Sebagian besar kerja tambang, sebenarnya buang tanah.",
+      "headline": [
+        {
+          "text": "ARMADA OB > BATU BARA",
+          "style": "label"
+        },
+        {
+          "text": "mayoritas kerja = buang tanah",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          -2,
+          -27,
+          2
+        ],
+        "dist": 70,
+        "height": 24,
+        "angle": 15,
+        "sweep": 14
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            -22,
+            -30,
+            -6
+          ],
+          "rot": 0,
+          "loaded": true,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            -10,
+            -30,
+            -6
+          ],
+          "rot": 0,
+          "loaded": true,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            2,
+            -30,
+            -6
+          ],
+          "rot": 0,
+          "loaded": true,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            14,
+            -30,
+            -6
+          ],
+          "rot": 0,
+          "loaded": true,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            -16,
+            -30,
+            8
+          ],
+          "rot": 0,
+          "loaded": true,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            -4,
+            -30,
+            8
+          ],
+          "rot": 0,
+          "loaded": true,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            16,
+            -30,
+            10
+          ],
+          "rot": 0,
+          "loaded": true,
+          "load_color": 1841689
+        },
+        {
+          "type": "label",
+          "pos": [
+            -4,
+            -20,
+            0
+          ],
+          "text": "ANGKUT OB",
+          "size": 2.4,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            16,
+            -21,
+            10
+          ],
+          "text": "BATU BARA",
+          "size": 1.8,
+          "bg": "rgba(30,30,30,0.92)",
+          "show_at": 0.4
+        }
+      ],
+      "sfx": [
+        {
+          "name": "truk",
+          "loop": true,
+          "vol": 0.4
+        },
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 8,
+      "text": "Semakin dalam batu baranya, tanah penutupnya makin tebal. Es er makin besar, dan biayanya makin mahal.",
+      "subtitle": "Semakin dalam batu baranya, tanah penutupnya makin tebal. SR makin besar, dan biayanya makin mahal.",
+      "headline": [
+        {
+          "text": "MAKIN DALAM",
+          "style": "label"
+        },
+        {
+          "text": "OB tebal · SR naik · biaya naik",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          3.0,
+          0
+        ],
+        "dist": 25,
+        "height": 3,
+        "angle": -8,
+        "sweep": 14
+      },
+      "objects": [
+        {
+          "type": "bar",
+          "pos": [
+            -3.6,
+            0,
+            0
+          ],
+          "w": 2.2,
+          "d": 2.2,
+          "h": 0.4,
+          "color": 1841689,
+          "anim": "grow",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "type": "bar",
+          "pos": [
+            -3.6,
+            0.4,
+            0
+          ],
+          "w": 2.2,
+          "d": 2.2,
+          "h": 1.6,
+          "color": 9136714,
+          "anim": "grow",
+          "start": 0.15,
+          "end": 0.5
+        },
+        {
+          "type": "label",
+          "pos": [
+            -3.6,
+            2.8,
+            0
+          ],
+          "text": "SR 4",
+          "size": 0.6,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.55,
+          "color": "#111"
+        },
+        {
+          "type": "bar",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "w": 2.2,
+          "d": 2.2,
+          "h": 0.4,
+          "color": 1841689,
+          "anim": "grow",
+          "start": 0.1,
+          "end": 0.30000000000000004
+        },
+        {
+          "type": "bar",
+          "pos": [
+            0.0,
+            0.4,
+            0
+          ],
+          "w": 2.2,
+          "d": 2.2,
+          "h": 3.2,
+          "color": 9136714,
+          "anim": "grow",
+          "start": 0.25,
+          "end": 0.6
+        },
+        {
+          "type": "label",
+          "pos": [
+            0.0,
+            4.4,
+            0
+          ],
+          "text": "SR 8",
+          "size": 0.6,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.55,
+          "color": "#111"
+        },
+        {
+          "type": "bar",
+          "pos": [
+            3.6,
+            0,
+            0
+          ],
+          "w": 2.2,
+          "d": 2.2,
+          "h": 0.4,
+          "color": 1841689,
+          "anim": "grow",
+          "start": 0.2,
+          "end": 0.4
+        },
+        {
+          "type": "bar",
+          "pos": [
+            3.6,
+            0.4,
+            0
+          ],
+          "w": 2.2,
+          "d": 2.2,
+          "h": 4.8,
+          "color": 9136714,
+          "anim": "grow",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "type": "label",
+          "pos": [
+            3.6,
+            6.0,
+            0
+          ],
+          "text": "SR 12",
+          "size": 0.6,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.55,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 8,
+      "text": "Kalau harga batu bara turun, tambang dengan es er tinggi bisa rugi. Batasnya disebut be e es er, break even stripping ratio.",
+      "subtitle": "Kalau harga batu bara turun, tambang dengan SR tinggi bisa rugi. Batasnya disebut BESR: Break Even Stripping Ratio.",
+      "headline": [
+        {
+          "text": "BESR",
+          "style": "label"
+        },
+        {
+          "text": "SR lewat batas = rugi",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          3.0,
+          0
+        ],
+        "dist": 25,
+        "height": 3,
+        "angle": 6,
+        "sweep": 8
+      },
+      "objects": [
+        {
+          "type": "bar",
+          "pos": [
+            -3.6,
+            0,
+            0
+          ],
+          "w": 2.2,
+          "d": 2.2,
+          "h": 0.4,
+          "color": 1841689,
+          "anim": "grow",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "type": "bar",
+          "pos": [
+            -3.6,
+            0.4,
+            0
+          ],
+          "w": 2.2,
+          "d": 2.2,
+          "h": 1.6,
+          "color": 9136714,
+          "anim": "grow",
+          "start": 0.15,
+          "end": 0.5
+        },
+        {
+          "type": "label",
+          "pos": [
+            -3.6,
+            2.8,
+            0
+          ],
+          "text": "SR 4",
+          "size": 0.6,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.55,
+          "color": "#111"
+        },
+        {
+          "type": "bar",
+          "pos": [
+            0.0,
+            0,
+            0
+          ],
+          "w": 2.2,
+          "d": 2.2,
+          "h": 0.4,
+          "color": 1841689,
+          "anim": "grow",
+          "start": 0.1,
+          "end": 0.30000000000000004
+        },
+        {
+          "type": "bar",
+          "pos": [
+            0.0,
+            0.4,
+            0
+          ],
+          "w": 2.2,
+          "d": 2.2,
+          "h": 3.2,
+          "color": 9136714,
+          "anim": "grow",
+          "start": 0.25,
+          "end": 0.6
+        },
+        {
+          "type": "label",
+          "pos": [
+            0.0,
+            4.4,
+            0
+          ],
+          "text": "SR 8",
+          "size": 0.6,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.55,
+          "color": "#111"
+        },
+        {
+          "type": "bar",
+          "pos": [
+            3.6,
+            0,
+            0
+          ],
+          "w": 2.2,
+          "d": 2.2,
+          "h": 0.4,
+          "color": 1841689,
+          "anim": "grow",
+          "start": 0.2,
+          "end": 0.4
+        },
+        {
+          "type": "bar",
+          "pos": [
+            3.6,
+            0.4,
+            0
+          ],
+          "w": 2.2,
+          "d": 2.2,
+          "h": 4.8,
+          "color": 9136714,
+          "anim": "grow",
+          "start": 0.35,
+          "end": 0.7
+        },
+        {
+          "type": "label",
+          "pos": [
+            3.6,
+            6.0,
+            0
+          ],
+          "text": "SR 12",
+          "size": 0.6,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.55,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            3.6,
+            6.9,
+            0
+          ],
+          "text": "RUGI!",
+          "size": 0.8,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.35
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 2.4,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Es er di tambangmu berapa? Tulis di komentar. Dan follow, besok kita hitung lagi.",
+      "subtitle": "SR di tambangmu berapa? Tulis di komentar. Dan follow, besok kita hitung lagi.",
+      "headline": [
+        {
+          "text": "SR TAMBANGMU BERAPA?",
+          "style": "statement"
+        },
+        {
+          "text": "TULIS DI KOMENTAR · FOLLOW @ant_proyek",
+          "style": "ref"
+        }
+      ],
+      "headline_y": 230,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -40,
+          0
+        ],
+        "dist": 240,
+        "height": 120,
+        "angle": 200,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:4:250",
+          "to": "pit:4:290",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "whoosh",
+          "at": 0.1,
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}
