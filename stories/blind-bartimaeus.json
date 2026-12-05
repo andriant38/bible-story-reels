@@ -1,0 +1,428 @@
+{
+ "slug": "blind-bartimaeus",
+ "title": "Blind Bartimaeus",
+ "reference": "Mark 10:46–52",
+ "lang": "en",
+ "scenes": [
+  {
+   "text": "A blind beggar. A huge crowd. And one shout Jesus could not ignore.",
+   "bg": "dawn",
+   "terrain": "plain",
+   "camera": "push",
+   "headline_y": 420,
+   "headline": [
+    {
+     "text": "Blind. Begging.",
+     "style": "hook"
+    },
+    {
+     "text": "Then Jesus passed.",
+     "style": "hook_accent"
+    }
+   ],
+   "elements": [
+    {
+     "type": "city",
+     "x": 0.8,
+     "size": 0.55
+    },
+    {
+     "type": "palm",
+     "x": 0.18,
+     "size": 0.8
+    },
+    {
+     "type": "person",
+     "x": 0.42,
+     "size": 0.75,
+     "pose": "kneel",
+     "facing": 1
+    }
+   ]
+  },
+  {
+   "text": "Outside Jericho, blind Bartimaeus sat by the road, begging.",
+   "bg": "golden",
+   "terrain": "desert",
+   "camera": "pan_left",
+   "headline": [
+    {
+     "text": "THEY SAID",
+     "style": "big"
+    },
+    {
+     "text": "to the blind man…",
+     "style": "small"
+    },
+    {
+     "text": "\"BE QUIET.\"",
+     "style": "accent"
+    },
+    {
+     "text": "MARK 10:46–52",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "palm",
+     "x": 0.75,
+     "size": 0.9
+    },
+    {
+     "type": "city",
+     "x": 0.9,
+     "size": 0.5
+    },
+    {
+     "type": "person",
+     "x": 0.35,
+     "size": 0.8,
+     "pose": "kneel",
+     "facing": 1
+    }
+   ]
+  },
+  {
+   "text": "He heard that Jesus was passing by, and began to cry out: \"Jesus, son of David, have mercy on me!\"",
+   "bg": "dusk",
+   "terrain": "hill",
+   "camera": "pull",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.25,
+     "size": 0.8,
+     "pose": "arms_up",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.55,
+     "size": 0.65,
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.68,
+     "size": 0.75,
+     "props": [
+      "staff"
+     ],
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.8,
+     "size": 0.65,
+     "facing": 1
+    }
+   ]
+  },
+  {
+   "text": "Many told him to be quiet. But he cried out even louder.",
+   "bg": "desert",
+   "terrain": "valley",
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.3,
+     "size": 0.8,
+     "pose": "arms_up",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.75,
+     "pose": "point",
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.64,
+     "size": 0.72,
+     "pose": "point",
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.78,
+     "size": 0.7,
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Jesus stood still and said: \"Call him.\"",
+   "bg": "golden",
+   "terrain": "mountains",
+   "rays": true,
+   "camera": "pan_right",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.62,
+     "size": 1.0,
+     "props": [
+      "staff"
+     ],
+     "pose": "point",
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.44,
+     "size": 0.75,
+     "facing": -1
+    },
+    {
+     "type": "person",
+     "x": 0.8,
+     "size": 0.72,
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Casting away his cloak, he sprang up and came to Jesus.",
+   "bg": "dawn",
+   "terrain": "desert",
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.32,
+     "size": 0.85,
+     "pose": "arms_up",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.72,
+     "size": 0.95,
+     "props": [
+      "staff"
+     ],
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Jesus asked: \"What do you want me to do for you?\" \"Rabboni, that I may see again.\"",
+   "bg": "dusk",
+   "terrain": "plain",
+   "camera": "pull",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.4,
+     "size": 1.0,
+     "props": [
+      "staff"
+     ],
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.6,
+     "size": 0.8,
+     "pose": "kneel",
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "\"Go your way. Your faith has made you well.\" Immediately he could see, and he followed Jesus.",
+   "bg": "golden",
+   "terrain": "hill",
+   "rays": true,
+   "camera": "push",
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.4,
+     "size": 0.95,
+     "props": [
+      "staff"
+     ],
+     "pose": "point",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.6,
+     "size": 0.85,
+     "pose": "praise",
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "A beggar's cloak was often all he owned. He threw it away before he could even see.",
+   "bg": "night",
+   "terrain": "desert",
+   "sun": false,
+   "stars": true,
+   "camera": "pan_left",
+   "headline_y": 300,
+   "headline": [
+    {
+     "text": "THE CONTEXT",
+     "style": "label"
+    },
+    {
+     "text": "He dropped all he had.",
+     "style": "point"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.85,
+     "pose": "arms_up",
+     "facing": 1
+    },
+    {
+     "type": "palm",
+     "x": 0.2,
+     "size": 0.75
+    }
+   ]
+  },
+  {
+   "text": "The crowd wanted him silent. Jesus wanted him near.",
+   "bg": "dawn",
+   "terrain": "mountains",
+   "rays": true,
+   "camera": "push",
+   "headline_y": 300,
+   "headline": [
+    {
+     "text": "THE MEANING",
+     "style": "label"
+    },
+    {
+     "text": "Jesus stops for you.",
+     "style": "point"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.42,
+     "size": 0.9,
+     "props": [
+      "staff"
+     ],
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.58,
+     "size": 0.8,
+     "facing": -1
+    }
+   ]
+  },
+  {
+   "text": "Never let anyone quiet your prayer. Today, tell Jesus exactly what you need.",
+   "bg": "sea",
+   "terrain": "sea",
+   "camera": "pan_right",
+   "headline_y": 300,
+   "headline": [
+    {
+     "text": "FOR YOUR LIFE",
+     "style": "label"
+    },
+    {
+     "text": "Pray louder, not quieter.",
+     "style": "point"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.5,
+     "size": 0.85,
+     "dy": 120,
+     "pose": "pray"
+    }
+   ]
+  },
+  {
+   "text": "What would you ask Jesus for? Tell us in the comments. Tomorrow: Queen Esther. Follow so you don't miss it.",
+   "bg": "golden",
+   "terrain": "valley",
+   "rays": true,
+   "camera": "pull",
+   "headline": [
+    {
+     "text": "\"Your faith has made you well.\"",
+     "style": "statement"
+    },
+    {
+     "text": "Mark 10:52",
+     "style": "ref"
+    }
+   ],
+   "elements": [
+    {
+     "type": "person",
+     "x": 0.35,
+     "size": 0.9,
+     "props": [
+      "staff"
+     ],
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.55,
+     "size": 0.85,
+     "pose": "arms_up",
+     "facing": 1
+    },
+    {
+     "type": "person",
+     "x": 0.72,
+     "size": 0.7,
+     "facing": 1
+    }
+   ],
+   "subtitle": "What would you ask Jesus for? Tell us in the comments. Tomorrow: Queen Esther."
+  }
+ ],
+ "cover_scene": 7,
+ "cover_title": [
+  [
+   "THEY SAID",
+   "white"
+  ],
+  [
+   "\"BE QUIET.\"",
+   "accent"
+  ]
+ ],
+ "cover_hook": "He shouted louder.",
+ "cover_label": "BIBLE STORY",
+ "caption": "The crowd told the blind man to shut up. He shouted even louder… and Jesus stopped. 😮\n\nBartimaeus threw away his cloak, maybe all he owned, before he could even see. The crowd wanted him silent. Jesus wanted him near.\n\n\"Go your way. Your faith has made you well.\" (Mark 10:52)\n\nWhat would you ask Jesus for? Tell us in the comments 👇\n\n📖 A Bible story every day. Follow for the next one.\n\n#BibleStory #Bartimaeus #DailyDevotional",
+ "tags": [
+  "#Bartimaeus",
+  "#Mark10",
+  "#JesusHeals"
+ ],
+ "post_title": "They Told the Blind Man to Shut Up… He Got Louder",
+ "youtube_title": "They Told the Blind Man to Shut Up… He Got Louder 😮 #shorts",
+ "youtube_tags": [
+  "Blind Bartimaeus",
+  "Mark 10",
+  "Jesus heals",
+  "Bible story",
+  "Devotional",
+  "Christian"
+ ]
+}
