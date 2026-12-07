@@ -1,0 +1,1137 @@
+{
+  "slug": "cara-hitung-besr",
+  "title": "Cara Hitung BESR: Batas SR Supaya Tambang Tidak Rugi",
+  "topic": "tambang",
+  "series": "HITUNGAN PROYEK #11",
+  "cover": {
+    "lines": [
+      "BATU BARA",
+      "MASIH BANYAK",
+      "TAPI RUGI?"
+    ],
+    "highlight": 2,
+    "sticker": "CARA HITUNG BESR",
+    "dur": 1.2,
+    "y": 500,
+    "bottom": "batas SR supaya tambang tidak rugi",
+    "frame_at": 0.6
+  },
+  "scenes": [
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Tambang batu bara bisa rugi, padahal batu baranya masih banyak. Kok bisa?",
+      "headline": [
+        {
+          "text": "BATU BARA MASIH BANYAK",
+          "style": "hook"
+        },
+        {
+          "text": "TAPI RUGI?",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 280,
+      "time": "golden",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -45,
+          0
+        ],
+        "dist": 200,
+        "height": 110,
+        "angle": 30,
+        "sweep": 14
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.5
+        },
+        {
+          "name": "impact",
+          "at": 2.8,
+          "vol": 0.35,
+          "after_cover": true
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Ini Hitungan Proyek nomor sebelas. Cara hitung be e es er, batas es er supaya tambang tidak rugi.",
+      "subtitle": "Ini Hitungan Proyek #11. Cara hitung BESR, batas SR supaya tambang tidak rugi.",
+      "headline": [
+        {
+          "text": "HITUNGAN",
+          "style": "big"
+        },
+        {
+          "text": "PROYEK #11",
+          "style": "accent"
+        },
+        {
+          "text": "BESR · break even stripping ratio",
+          "style": "small"
+        }
+      ],
+      "headline_y": 190,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -35,
+          0
+        ],
+        "dist": 210,
+        "height": 100,
+        "angle": 70,
+        "sweep": 35
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.6
+        },
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 14,
+      "text": "Rumusnya. Harga jual batu bara, dikurangi biaya selain buang tanah. Lalu dibagi biaya buang tanah per kubik.",
+      "headline": [
+        {
+          "text": "BESR =",
+          "style": "label"
+        },
+        {
+          "text": "(harga − biaya) ÷ biaya OB",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          3.2,
+          0
+        ],
+        "dist": 30,
+        "height": 3,
+        "angle": -12,
+        "sweep": 14
+      },
+      "objects": [
+        {
+          "type": "bar",
+          "pos": [
+            -4,
+            0,
+            0
+          ],
+          "w": 2,
+          "d": 2,
+          "h": 6.0,
+          "color": 3054158,
+          "start": 0,
+          "end": 0.3,
+          "anim": "grow",
+          "label": "HARGA $60",
+          "label_size": 0.9
+        },
+        {
+          "type": "bar",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "w": 2,
+          "d": 2,
+          "h": 3.5,
+          "color": 9079434,
+          "start": 0.25,
+          "end": 0.55,
+          "anim": "grow",
+          "label": "BIAYA $35",
+          "label_size": 0.9
+        },
+        {
+          "type": "bar",
+          "pos": [
+            4,
+            0,
+            0
+          ],
+          "w": 2,
+          "d": 2,
+          "h": 2.5,
+          "color": 16761856,
+          "start": 0.5,
+          "end": 0.8,
+          "anim": "grow",
+          "label": "SISA $25",
+          "label_size": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 14,
+      "text": "Contoh. Harga jual enam puluh dolar per ton. Biaya gali, angkut, dan kirim batu bara, tiga puluh lima dolar. Sisa dua puluh lima dolar.",
+      "subtitle": "Contoh: harga jual $60 per ton. Biaya gali, angkut, dan kirim batu bara $35. Sisa $25.",
+      "headline": [
+        {
+          "text": "$60 − $35 =",
+          "style": "point"
+        },
+        {
+          "text": "$25",
+          "style": "stat"
+        },
+        {
+          "text": "SISA PER TON",
+          "style": "unit"
+        }
+      ],
+      "headline_y": 200,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          3.2,
+          0
+        ],
+        "dist": 30,
+        "height": 3,
+        "angle": 8,
+        "sweep": 8
+      },
+      "objects": [
+        {
+          "type": "bar",
+          "pos": [
+            -4,
+            0,
+            0
+          ],
+          "w": 2,
+          "d": 2,
+          "h": 6.0,
+          "color": 3054158,
+          "start": 0,
+          "end": 0.3,
+          "label": "HARGA $60",
+          "label_size": 0.9
+        },
+        {
+          "type": "bar",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "w": 2,
+          "d": 2,
+          "h": 3.5,
+          "color": 9079434,
+          "start": 0.25,
+          "end": 0.55,
+          "label": "BIAYA $35",
+          "label_size": 0.9
+        },
+        {
+          "type": "bar",
+          "pos": [
+            4,
+            0,
+            0
+          ],
+          "w": 2,
+          "d": 2,
+          "h": 2.5,
+          "color": 16761856,
+          "start": 0.5,
+          "end": 0.8,
+          "label": "SISA $25",
+          "label_size": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 7.5,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 14,
+      "text": "Biaya buang tanah dua koma lima dolar per kubik. Dua puluh lima dibagi dua koma lima, be e es er sepuluh.",
+      "subtitle": "Biaya buang tanah $2,5 per kubik. $25 ÷ $2,5 = BESR 10.",
+      "headline": [
+        {
+          "text": "$25 ÷ $2,5 =",
+          "style": "point"
+        },
+        {
+          "text": "BESR 10",
+          "style": "stat"
+        },
+        {
+          "text": "BCM PER TON",
+          "style": "unit"
+        }
+      ],
+      "headline_y": 200,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          2.2,
+          0
+        ],
+        "dist": 40,
+        "height": 7,
+        "angle": 0,
+        "sweep": 6
+      },
+      "objects": [
+        {
+          "type": "bar",
+          "pos": [
+            -6.75,
+            0,
+            0
+          ],
+          "w": 1.2,
+          "d": 1.2,
+          "h": 1.2,
+          "color": 9136714,
+          "start": 0.1,
+          "end": 0.25,
+          "anim": "grow"
+        },
+        {
+          "type": "bar",
+          "pos": [
+            -5.25,
+            0,
+            0
+          ],
+          "w": 1.2,
+          "d": 1.2,
+          "h": 1.2,
+          "color": 9136714,
+          "start": 0.15000000000000002,
+          "end": 0.3,
+          "anim": "grow"
+        },
+        {
+          "type": "bar",
+          "pos": [
+            -3.75,
+            0,
+            0
+          ],
+          "w": 1.2,
+          "d": 1.2,
+          "h": 1.2,
+          "color": 9136714,
+          "start": 0.2,
+          "end": 0.35,
+          "anim": "grow"
+        },
+        {
+          "type": "bar",
+          "pos": [
+            -2.25,
+            0,
+            0
+          ],
+          "w": 1.2,
+          "d": 1.2,
+          "h": 1.2,
+          "color": 9136714,
+          "start": 0.25,
+          "end": 0.4,
+          "anim": "grow"
+        },
+        {
+          "type": "bar",
+          "pos": [
+            -0.75,
+            0,
+            0
+          ],
+          "w": 1.2,
+          "d": 1.2,
+          "h": 1.2,
+          "color": 9136714,
+          "start": 0.30000000000000004,
+          "end": 0.45,
+          "anim": "grow"
+        },
+        {
+          "type": "bar",
+          "pos": [
+            0.75,
+            0,
+            0
+          ],
+          "w": 1.2,
+          "d": 1.2,
+          "h": 1.2,
+          "color": 9136714,
+          "start": 0.35,
+          "end": 0.5,
+          "anim": "grow"
+        },
+        {
+          "type": "bar",
+          "pos": [
+            2.25,
+            0,
+            0
+          ],
+          "w": 1.2,
+          "d": 1.2,
+          "h": 1.2,
+          "color": 9136714,
+          "start": 0.4,
+          "end": 0.55,
+          "anim": "grow"
+        },
+        {
+          "type": "bar",
+          "pos": [
+            3.75,
+            0,
+            0
+          ],
+          "w": 1.2,
+          "d": 1.2,
+          "h": 1.2,
+          "color": 9136714,
+          "start": 0.45000000000000007,
+          "end": 0.6000000000000001,
+          "anim": "grow"
+        },
+        {
+          "type": "bar",
+          "pos": [
+            5.25,
+            0,
+            0
+          ],
+          "w": 1.2,
+          "d": 1.2,
+          "h": 1.2,
+          "color": 9136714,
+          "start": 0.5,
+          "end": 0.65,
+          "anim": "grow"
+        },
+        {
+          "type": "bar",
+          "pos": [
+            6.75,
+            0,
+            0
+          ],
+          "w": 1.2,
+          "d": 1.2,
+          "h": 1.2,
+          "color": 9136714,
+          "start": 0.55,
+          "end": 0.7,
+          "anim": "grow"
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            3.2,
+            0
+          ],
+          "text": "MAKS 10 BCM PER TON",
+          "size": 1.2,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.6,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        },
+        {
+          "name": "impact",
+          "at": 5.5,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 14,
+      "text": "Artinya, selama es er di bawah sepuluh, tambang masih untung. Es er delapan, untung lima dolar per ton.",
+      "subtitle": "Artinya, selama SR di bawah 10, tambang masih untung. SR 8 → untung $5 per ton.",
+      "headline": [
+        {
+          "text": "SR 8 < BESR 10",
+          "style": "label"
+        },
+        {
+          "text": "$25 − 8 × $2,5 = untung $5/ton",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          5,
+          0
+        ],
+        "dist": 30,
+        "height": 3,
+        "angle": -10,
+        "sweep": 12
+      },
+      "objects": [
+        {
+          "type": "bar",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "w": 3,
+          "d": 3,
+          "h": 8,
+          "color": 9136714,
+          "start": 0,
+          "end": 0.4,
+          "anim": "grow",
+          "label": "SR 8",
+          "label_size": 1.0
+        },
+        {
+          "type": "bar",
+          "pos": [
+            0,
+            10,
+            0
+          ],
+          "w": 7,
+          "d": 3.6,
+          "h": 0.15,
+          "color": 3054158
+        },
+        {
+          "type": "label",
+          "pos": [
+            -5.2,
+            10,
+            1.2
+          ],
+          "text": "BESR 10",
+          "size": 0.8,
+          "bg": "rgba(46,154,78,0.92)",
+          "show_at": 0.35
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            4,
+            2.2
+          ],
+          "text": "UNTUNG",
+          "size": 1.3,
+          "bg": "rgba(46,154,78,0.92)",
+          "show_at": 0.6
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "golden",
+      "shadow_size": 14,
+      "text": "Tapi kalau harga turun jadi lima puluh dolar, sisanya tinggal lima belas. Be e es er turun jadi enam. Es er delapan, sekarang rugi.",
+      "subtitle": "Tapi kalau harga turun jadi $50, sisanya tinggal $15. BESR turun jadi 6. SR 8 sekarang rugi.",
+      "headline": [
+        {
+          "text": "HARGA TURUN $50",
+          "style": "label"
+        },
+        {
+          "text": "BESR 6 < SR 8 → rugi",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          5,
+          0
+        ],
+        "dist": 30,
+        "height": 3,
+        "angle": 10,
+        "sweep": 10
+      },
+      "objects": [
+        {
+          "type": "bar",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "w": 3,
+          "d": 3,
+          "h": 8,
+          "color": 9136714,
+          "start": 0,
+          "end": 0.4,
+          "anim": "grow",
+          "label": "SR 8",
+          "label_size": 1.0
+        },
+        {
+          "type": "bar",
+          "pos": [
+            0,
+            6,
+            0
+          ],
+          "w": 7,
+          "d": 3.6,
+          "h": 0.15,
+          "color": 13777450
+        },
+        {
+          "type": "label",
+          "pos": [
+            -5.2,
+            6,
+            1.2
+          ],
+          "text": "BESR 6",
+          "size": 0.8,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.35
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            4,
+            2.2
+          ],
+          "text": "RUGI!",
+          "size": 1.3,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.6
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 6.5,
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Makanya saat harga anjlok, tambang dengan es er tinggi berhenti dulu, atau pindah ke blok yang es ernya kecil.",
+      "subtitle": "Makanya saat harga anjlok, tambang dengan SR tinggi berhenti dulu, atau pindah ke blok yang SR-nya kecil.",
+      "headline": [
+        {
+          "text": "HARGA ANJLOK?",
+          "style": "label"
+        },
+        {
+          "text": "stop / pindah ke blok SR kecil",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -45,
+          0
+        ],
+        "dist": 170,
+        "height": 80,
+        "angle": -40,
+        "sweep": 20
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:floor:200",
+          "rot": 0
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:floor:240",
+          "rot": 30
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.25
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Dengan harga batu bara sekarang, tambangmu masih aman? Tulis di komentar. Dan follow, besok kita hitung lagi.",
+      "headline": [
+        {
+          "text": "TAMBANGMU MASIH AMAN?",
+          "style": "statement"
+        },
+        {
+          "text": "TULIS DI KOMENTAR · FOLLOW @ant_proyek",
+          "style": "ref"
+        }
+      ],
+      "headline_y": 230,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -40,
+          0
+        ],
+        "dist": 240,
+        "height": 120,
+        "angle": 200,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "whoosh",
+          "at": 0.1,
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}
