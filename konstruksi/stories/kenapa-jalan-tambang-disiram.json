@@ -1,0 +1,1240 @@
+{
+  "slug": "kenapa-jalan-tambang-disiram",
+  "title": "Kenapa Jalan Tambang Disiram Terus?",
+  "topic": "tambang",
+  "series": "FAKTA TAMBANG #4",
+  "cover": {
+    "lines": [
+      "JALAN TAMBANG",
+      "DISIRAM TERUS",
+      "KAN LICIN?"
+    ],
+    "highlight": 2,
+    "sticker": "FAKTA TAMBANG",
+    "dur": 1.2,
+    "y": 500,
+    "bottom": "debu vs slippery",
+    "frame_at": 0.6
+  },
+  "scenes": [
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 60,
+      "text": "Jalan tambang disiram terus, padahal bikin licin. Kenapa?",
+      "headline": [
+        {
+          "text": "JALAN DISIRAM TERUS",
+          "style": "hook"
+        },
+        {
+          "text": "KAN JADI LICIN?",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 280,
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -28,
+          0
+        ],
+        "dist": 32,
+        "height": 8,
+        "angle": 35,
+        "sweep": 14
+      },
+      "objects": [
+        {
+          "type": "sprayer",
+          "color": 15658734,
+          "cab": 16761856,
+          "spray_color": 12575743,
+          "pos": [
+            -14,
+            -30,
+            0
+          ],
+          "to": [
+            14,
+            -30,
+            0
+          ],
+          "ease": false
+        },
+        {
+          "type": "rain_puddles",
+          "pos": [
+            -6,
+            -29.98,
+            0
+          ],
+          "count": 10,
+          "area": [
+            24,
+            6
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.4
+        },
+        {
+          "name": "hujan",
+          "loop": true,
+          "vol": 0.25,
+          "after_cover": true
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 60,
+      "text": "Ini Fakta Tambang nomor empat. Kenapa water truck hampir tidak pernah berhenti menyiram.",
+      "subtitle": "Ini Fakta Tambang #4. Kenapa water truck hampir tidak pernah berhenti menyiram.",
+      "headline": [
+        {
+          "text": "FAKTA",
+          "style": "big"
+        },
+        {
+          "text": "TAMBANG #4",
+          "style": "accent"
+        },
+        {
+          "text": "kenapa jalan tambang disiram",
+          "style": "small"
+        }
+      ],
+      "headline_y": 190,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -28,
+          0
+        ],
+        "dist": 55,
+        "height": 16,
+        "angle": -30,
+        "sweep": 24
+      },
+      "objects": [
+        {
+          "type": "sprayer",
+          "color": 15658734,
+          "cab": 16761856,
+          "spray_color": 12575743,
+          "pos": [
+            -20,
+            -30,
+            -6
+          ],
+          "to": [
+            20,
+            -30,
+            -6
+          ],
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            25,
+            -30,
+            8
+          ],
+          "to": [
+            -15,
+            -30,
+            8
+          ],
+          "ease": false,
+          "loaded": true,
+          "load_color": 9136714
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.6
+        },
+        {
+          "name": "truk",
+          "loop": true,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 60,
+      "text": "Pertama, debu. Satu dump truck lewat, debunya bisa menutup jalan. Operator di belakangnya tidak bisa melihat.",
+      "headline": [
+        {
+          "text": "1. DEBU",
+          "style": "label"
+        },
+        {
+          "text": "jarak pandang hilang",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -27,
+          0
+        ],
+        "dist": 46,
+        "height": 8,
+        "angle": -60,
+        "sweep": 10
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            4,
+            -30,
+            0
+          ],
+          "to": [
+            22,
+            -30,
+            0
+          ],
+          "ease": false,
+          "loaded": true,
+          "load_color": 9136714
+        },
+        {
+          "type": "dust",
+          "pos": [
+            -14,
+            -30,
+            0
+          ],
+          "length": 40,
+          "w": 10,
+          "h": 5,
+          "count": 46,
+          "size": 2.6,
+          "opacity": 0.7,
+          "anim": "rise"
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            -36,
+            -30,
+            0
+          ],
+          "to": [
+            -24,
+            -30,
+            0
+          ],
+          "ease": false
+        }
+      ],
+      "sfx": [
+        {
+          "name": "truk",
+          "loop": true,
+          "vol": 0.45
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 60,
+      "text": "Di tambang, jarak pandang hilang bisa berarti tabrakan. Unitnya sebesar rumah, dan tidak bisa berhenti mendadak.",
+      "headline": [
+        {
+          "text": "RISIKO TABRAKAN",
+          "style": "label"
+        },
+        {
+          "text": "unit besar, rem butuh jarak",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          -8,
+          -27,
+          0
+        ],
+        "dist": 58,
+        "height": 9,
+        "angle": -55,
+        "sweep": 8
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            8,
+            -30,
+            0
+          ],
+          "to": [
+            20,
+            -30,
+            0
+          ],
+          "ease": false,
+          "loaded": true,
+          "load_color": 9136714
+        },
+        {
+          "type": "dust",
+          "pos": [
+            -8,
+            -30,
+            0
+          ],
+          "length": 40,
+          "w": 10,
+          "h": 5,
+          "count": 46,
+          "size": 2.6,
+          "opacity": 0.8
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            -34,
+            -30,
+            0
+          ],
+          "to": [
+            -22,
+            -30,
+            0
+          ],
+          "ease": false
+        },
+        {
+          "type": "label",
+          "pos": [
+            -10,
+            -22,
+            0
+          ],
+          "text": "TIDAK KELIHATAN!",
+          "size": 1.8,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.35
+        }
+      ],
+      "sfx": [
+        {
+          "name": "truk",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "impact",
+          "at": 4.0,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 60,
+      "text": "Kedua, debu masuk ke paru-paru pekerja, dan ke filter udara mesin. Filter cepat buntu, mesin cepat rusak.",
+      "headline": [
+        {
+          "text": "2. KESEHATAN & MESIN",
+          "style": "label"
+        },
+        {
+          "text": "paru-paru · filter udara",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          1,
+          -27,
+          1
+        ],
+        "dist": 32,
+        "height": 4,
+        "angle": -30,
+        "sweep": 14
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            -4,
+            -30,
+            -6
+          ],
+          "rot": 0
+        },
+        {
+          "type": "dust",
+          "pos": [
+            4,
+            -30,
+            3
+          ],
+          "length": 24,
+          "w": 10,
+          "h": 3,
+          "count": 46,
+          "size": 1.8,
+          "opacity": 0.5
+        },
+        {
+          "type": "worker",
+          "pos": [
+            6,
+            -30,
+            4
+          ],
+          "rot": -60
+        },
+        {
+          "type": "label",
+          "pos": [
+            6,
+            -26.6,
+            4
+          ],
+          "text": "PARU-PARU",
+          "size": 1.0,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.3,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            1,
+            -22,
+            -6
+          ],
+          "text": "FILTER UDARA",
+          "size": 1.1,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.55,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 60,
+      "text": "Makanya water truck menyiram jalan. Debu yang basah jadi berat, dan tidak terbang lagi.",
+      "headline": [
+        {
+          "text": "SOLUSI: WATER TRUCK",
+          "style": "label"
+        },
+        {
+          "text": "debu basah tidak terbang",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -28,
+          0
+        ],
+        "dist": 40,
+        "height": 8,
+        "angle": -50,
+        "sweep": 14
+      },
+      "objects": [
+        {
+          "type": "sprayer",
+          "color": 15658734,
+          "cab": 16761856,
+          "spray_color": 12575743,
+          "pos": [
+            -18,
+            -30,
+            0
+          ],
+          "to": [
+            18,
+            -30,
+            0
+          ],
+          "ease": false
+        },
+        {
+          "type": "dust",
+          "pos": [
+            0,
+            -30,
+            0
+          ],
+          "length": 40,
+          "w": 10,
+          "h": 5,
+          "count": 46,
+          "size": 2.6,
+          "opacity": 0.7,
+          "anim": "settle",
+          "from": 0
+        },
+        {
+          "type": "rain_puddles",
+          "pos": [
+            -8,
+            -29.98,
+            0
+          ],
+          "count": 12,
+          "area": [
+            20,
+            6
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "name": "hujan",
+          "loop": true,
+          "vol": 0.3
+        },
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 60,
+      "text": "Tapi jangan kebanyakan. Air terlalu banyak bikin jalan slippery, dan unit bisa tergelincir.",
+      "headline": [
+        {
+          "text": "JANGAN KEBANYAKAN",
+          "style": "label"
+        },
+        {
+          "text": "kebanyakan air = slippery",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -27,
+          0
+        ],
+        "dist": 40,
+        "height": 12,
+        "angle": 30,
+        "sweep": 12
+      },
+      "objects": [
+        {
+          "type": "rain_puddles",
+          "pos": [
+            0,
+            -29.98,
+            0
+          ],
+          "count": 26,
+          "area": [
+            50,
+            12
+          ]
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            0,
+            -30,
+            0
+          ],
+          "rot": 12,
+          "loaded": true,
+          "load_color": 9136714
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            -20,
+            0
+          ],
+          "text": "SLIPPERY!",
+          "size": 2.0,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.3
+        }
+      ],
+      "sfx": [
+        {
+          "name": "hujan",
+          "loop": true,
+          "vol": 0.4
+        },
+        {
+          "name": "impact",
+          "at": 2.5,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 60,
+      "text": "Caranya, siram tipis dan merata. Di tanjakan dan tikungan, biasanya disiram selang-seling, supaya ban tetap mencengkeram.",
+      "headline": [
+        {
+          "text": "SIRAM TIPIS",
+          "style": "label"
+        },
+        {
+          "text": "selang-seling di tanjakan",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "day",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -28,
+          0
+        ],
+        "dist": 48,
+        "height": 18,
+        "angle": -20,
+        "sweep": 14
+      },
+      "objects": [
+        {
+          "type": "bar",
+          "pos": [
+            -22,
+            -29.99,
+            0
+          ],
+          "w": 4,
+          "d": 10,
+          "h": 0.03,
+          "color": 5916726
+        },
+        {
+          "type": "bar",
+          "pos": [
+            -14,
+            -29.99,
+            0
+          ],
+          "w": 4,
+          "d": 10,
+          "h": 0.03,
+          "color": 5916726
+        },
+        {
+          "type": "bar",
+          "pos": [
+            -6,
+            -29.99,
+            0
+          ],
+          "w": 4,
+          "d": 10,
+          "h": 0.03,
+          "color": 5916726
+        },
+        {
+          "type": "bar",
+          "pos": [
+            2,
+            -29.99,
+            0
+          ],
+          "w": 4,
+          "d": 10,
+          "h": 0.03,
+          "color": 5916726
+        },
+        {
+          "type": "bar",
+          "pos": [
+            10,
+            -29.99,
+            0
+          ],
+          "w": 4,
+          "d": 10,
+          "h": 0.03,
+          "color": 5916726
+        },
+        {
+          "type": "bar",
+          "pos": [
+            18,
+            -29.99,
+            0
+          ],
+          "w": 4,
+          "d": 10,
+          "h": 0.03,
+          "color": 5916726
+        },
+        {
+          "type": "sprayer",
+          "color": 15658734,
+          "cab": 16761856,
+          "spray_color": 12575743,
+          "pos": [
+            -24,
+            -30,
+            6
+          ],
+          "to": [
+            22,
+            -30,
+            6
+          ],
+          "ease": false
+        },
+        {
+          "type": "label",
+          "pos": [
+            -7,
+            -27,
+            0
+          ],
+          "text": "BASAH",
+          "size": 2.0,
+          "bg": "rgba(40,120,200,0.92)",
+          "show_at": 0.3
+        },
+        {
+          "type": "label",
+          "pos": [
+            1,
+            -27,
+            0
+          ],
+          "text": "KERING",
+          "size": 2.0,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.45,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Di site kamu, water truck nyiram berapa kali sehari? Tulis di komentar. Dan follow untuk fakta tambang berikutnya.",
+      "headline": [
+        {
+          "text": "SITE-MU NYIRAM BERAPA KALI?",
+          "style": "statement"
+        },
+        {
+          "text": "TULIS DI KOMENTAR · FOLLOW @ant_proyek",
+          "style": "ref"
+        }
+      ],
+      "headline_y": 230,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -40,
+          0
+        ],
+        "dist": 240,
+        "height": 120,
+        "angle": 200,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "whoosh",
+          "at": 0.1,
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}

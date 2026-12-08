@@ -123,6 +123,7 @@ Every video must give the viewer a reason to follow:
 | `zone` (red danger area) | `w`, `d`, `color` | `pulse` |
 | `flag` (safety whip on mine vehicles) | `h` | – |
 | `drone` (survey quadcopter) | `scale`, `to` (fly pos → to over the scene), `color` | hovers always |
+| `dust` (haul-road dust cloud, drifts −x) | `length`, `w`, `h`, `count`, `size`, `opacity`, `speed`, `color`, `from` (settle start) | `settle` (fades out), `rise` (builds up) |
 | `road_layers` (road section along x, 80 m) | `layers` (finished: `sub`,`lpb`,`lpa`,`prime`,`acbc`,`acwc`,`marking`), `build` (layer being laid, its front advances with progress), `tags` (layer labels on the −x end face), `ey` (vertical exaggeration for cross-section shots, e.g. 3) | – |
 | `grader` (motor grader) | `to` | `shuttle` (back and forth with `period`) or drives to `to` |
 | `roller` | `kind`: `tandem` (steel drums, asphalt), `pneumatic` (rubber tyres), `vibro` (soil/aggregate); `to`, `period`, `phase`, `vibrate` | `shuttle`, `drive` |

@@ -1286,6 +1286,16 @@ F.smoke = (s) => {
   for (let i = 0; i < n; i++) { const m = mesh(new THREE.IcosahedronGeometry(r0, 1), mat(s.color ?? 0x55524e, { rough: 1, opacity: 0.55 }), false); g.add(m); puffs.push([m, rr(), (rr() - 0.5) * 0.6, (rr() - 0.5) * 0.6]); }
   return { group: g, update(p, t) { for (const [m, ph, dx, dz] of puffs) { const k = ((t * (s.speed ?? 0.35)) + ph) % 1; m.position.set(dx + k * (s.drift ?? 1.5), k * H, dz); m.scale.setScalar(0.4 + k * 1.6); m.material.opacity = 0.6 * (1 - k); } } };
 };
+F.dust = (s) => {
+  // haul-road dust cloud over an area L (x) × W (z): billowing low puffs drifting along -x (behind a truck heading +x).
+  // opacity: max puff opacity. anim settle: cloud fades out over the scene (watered road). anim rise: cloud builds up.
+  const g = new THREE.Group(); const L = s.length ?? 30, W = s.w ?? 8, n = s.count ?? 40, H = s.h ?? 4; const rr = rng(s.seed ?? 7); const puffs = [];
+  for (let i = 0; i < n; i++) { const m = mesh(new THREE.IcosahedronGeometry(1, 1), mat(s.color ?? 0xc2a882, { rough: 1, opacity: 0.5 }), false); m.castShadow = false; g.add(m); puffs.push([m, rr(), (rr() - 0.5) * W, rr()]); }
+  return { group: g, update(p, t) {
+    const f = s.anim === 'settle' ? 1 - easeIO(clamp((p - (s.from ?? 0.2)) / 0.5)) : s.anim === 'rise' ? easeIO(clamp(p / 0.4)) : 1;
+    for (const [m, ph, z, h] of puffs) { const k = ((t * (s.speed ?? 0.08)) + ph) % 1; const sc = (s.size ?? 2.2) * (0.6 + k * 1.2) * (0.4 + 0.6 * f);
+      m.position.set(L / 2 - k * L, sc * 0.5 + h * H * k, z); m.scale.set(sc * 1.4, sc * 0.8, sc); m.material.opacity = (s.opacity ?? 0.6) * f * Math.sin(Math.PI * Math.min(1, k * 1.15)); m.visible = f > 0.01; } } };
+};
 F.drone = (s) => {
   // survey quadcopter: body, 4 arms, spinning rotors, camera; hovers (bob) and flies pos -> to (moveAlong); scale via `scale`
   const g = new THREE.Group(); const dk = mat(0x222222, { rough: 0.5 }); const wh = mat(s.color ?? 0xf2f2f2, { rough: 0.4 });
