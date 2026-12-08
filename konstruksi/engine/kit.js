@@ -1296,6 +1296,26 @@ F.dust = (s) => {
     for (const [m, ph, z, h] of puffs) { const k = ((t * (s.speed ?? 0.08)) + ph) % 1; const sc = (s.size ?? 2.2) * (0.6 + k * 1.2) * (0.4 + 0.6 * f);
       m.position.set(L / 2 - k * L, sc * 0.5 + h * H * k, z); m.scale.set(sc * 1.4, sc * 0.8, sc); m.material.opacity = (s.opacity ?? 0.6) * f * Math.sin(Math.PI * Math.min(1, k * 1.15)); m.visible = f > 0.01; } } };
 };
+F.tire = (s) => {
+  // giant OTR mining tyre standing upright, axle along z. r = outer radius (default 1.9 m = ~3.8 m tall), w = width.
+  // anim hot: tread glows red, pulsing (overheated tyre). anim spin: rolls.
+  const g = new THREE.Group(); const R = s.r ?? 1.9, W = s.w ?? 1.3; const wheel = new THREE.Group(); wheel.position.y = R; g.add(wheel);
+  const rub = mat(C.tire, { rough: 0.95 });
+  const body = cyl(R * 0.97, R * 0.97, W, rub, 40); body.rotation.x = Math.PI / 2; wheel.add(body);
+  const side = cyl(R * 0.9, R * 0.9, W + 0.06, rub, 40); side.rotation.x = Math.PI / 2; wheel.add(side);
+  const lugs = []; const n = s.lugs ?? 26;
+  for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2; for (const z of [-1, 1]) { const l = box(0.32, 0.12, W * 0.46, rub); l.position.set(Math.cos(a) * R, Math.sin(a) * R, z * W * 0.25 + (i % 2 ? 0.06 : -0.06) * z); l.rotation.z = a + Math.PI / 2; wheel.add(l); lugs.push(l); } }
+  const rimM = mat(s.rim ?? 0xf2b705, { rough: 0.5, metal: 0.3 });
+  const rim = cyl(R * 0.5, R * 0.5, W + 0.1, rimM, 32); rim.rotation.x = Math.PI / 2; wheel.add(rim);
+  const hub = cyl(R * 0.2, R * 0.2, W + 0.2, mat(C.dark), 16); hub.rotation.x = Math.PI / 2; wheel.add(hub);
+  for (let i = 0; i < 10; i++) { const a = (i / 10) * Math.PI * 2; const b = cyl(0.04, 0.04, W + 0.26, mat(C.steel, { metal: 0.6 }), 6); b.rotation.x = Math.PI / 2; b.position.set(Math.cos(a) * R * 0.32, Math.sin(a) * R * 0.32, 0); wheel.add(b); }
+  const glow = new THREE.MeshStandardMaterial({ color: C.tire, emissive: 0xff3300, emissiveIntensity: 0, roughness: 0.9 });
+  if (s.anim === 'hot') { body.material = glow; lugs.forEach((l) => (l.material = glow)); }
+  return { group: g, update(p, t) {
+    if (s.anim === 'hot') glow.emissiveIntensity = clamp((p - (s.from ?? 0.1)) / 0.5) * (0.55 + 0.25 * Math.sin(t * 6));
+    if (s.anim === 'spin') wheel.rotation.z = -t * (s.speed ?? 0.8);
+  } };
+};
 F.drone = (s) => {
   // survey quadcopter: body, 4 arms, spinning rotors, camera; hovers (bob) and flies pos -> to (moveAlong); scale via `scale`
   const g = new THREE.Group(); const dk = mat(0x222222, { rough: 0.5 }); const wh = mat(s.color ?? 0xf2f2f2, { rough: 0.4 });

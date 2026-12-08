@@ -1,0 +1,807 @@
+{
+  "slug": "ban-truk-tambang-diisi-nitrogen",
+  "title": "Kenapa Ban Truk Tambang Diisi Nitrogen?",
+  "topic": "tambang",
+  "series": "FAKTA TAMBANG #5",
+  "cover": {
+    "lines": [
+      "BAN TRUK TAMBANG",
+      "DIISI",
+      "NITROGEN?"
+    ],
+    "highlight": 2,
+    "sticker": "BUKAN ANGIN BIASA",
+    "dur": 1.2,
+    "y": 500,
+    "bottom": "3 alasan + bahaya ledakan ban",
+    "frame_at": 0.6
+  },
+  "scenes": [
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 40,
+      "text": "Ban truk tambang ini tidak diisi angin biasa. Isinya nitrogen. Kenapa?",
+      "headline": [
+        {
+          "text": "BAN TRUK TAMBANG",
+          "style": "hook"
+        },
+        {
+          "text": "DIISI NITROGEN?",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 280,
+      "time": "golden",
+      "camera": {
+        "move": "push",
+        "target": [
+          2,
+          -28,
+          3
+        ],
+        "dist": 14,
+        "height": 1,
+        "angle": 40,
+        "sweep": 14
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            0,
+            -30,
+            0
+          ],
+          "rot": 0,
+          "loaded": true,
+          "load_color": 9136714
+        },
+        {
+          "type": "worker",
+          "pos": [
+            5,
+            -30,
+            5.5
+          ],
+          "rot": -60
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "impact",
+          "at": 2.6,
+          "vol": 0.3,
+          "after_cover": true
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "golden",
+      "shadow_size": 10,
+      "text": "Ini Fakta Tambang nomor lima. Ban raksasa, tingginya hampir empat meter, harganya bisa ratusan juta rupiah per ban.",
+      "subtitle": "Ini Fakta Tambang #5. Ban raksasa, tingginya hampir 4 meter, harganya bisa ratusan juta rupiah per ban.",
+      "headline": [
+        {
+          "text": "FAKTA",
+          "style": "big"
+        },
+        {
+          "text": "TAMBANG #5",
+          "style": "accent"
+        },
+        {
+          "text": "ban raksasa diisi nitrogen",
+          "style": "small"
+        }
+      ],
+      "headline_y": 190,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0.8,
+          1.9,
+          0
+        ],
+        "dist": 11,
+        "height": 0,
+        "angle": 25,
+        "sweep": 24
+      },
+      "objects": [
+        {
+          "type": "tire",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "anim": "spin",
+          "speed": 0.3
+        },
+        {
+          "type": "worker",
+          "pos": [
+            2.4,
+            0,
+            1.2
+          ],
+          "rot": -30
+        },
+        {
+          "type": "label",
+          "pos": [
+            2.4,
+            2.4,
+            1.2
+          ],
+          "text": "± 1,7 m",
+          "size": 0.35,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            -2.6,
+            3.4,
+            0
+          ],
+          "text": "± 3,8 m",
+          "size": 0.45,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.35,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.6
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 10,
+      "text": "Pertama, tekanan lebih stabil. Udara biasa mengandung uap air. Saat ban panas, tekanannya naik turun. Nitrogen kering, jadi lebih stabil.",
+      "headline": [
+        {
+          "text": "1. TEKANAN STABIL",
+          "style": "label"
+        },
+        {
+          "text": "nitrogen kering, tanpa uap air",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          1.9,
+          0
+        ],
+        "dist": 10,
+        "height": 0.5,
+        "angle": -30,
+        "sweep": 20
+      },
+      "objects": [
+        {
+          "type": "tire",
+          "pos": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            4.4,
+            0
+          ],
+          "text": "N₂",
+          "size": 0.8,
+          "bg": "rgba(40,120,200,0.92)",
+          "show_at": 0.3
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 10,
+      "text": "Kedua, pelek tidak cepat karatan. Uap air di dalam ban bikin pelek berkarat dari dalam. Dengan nitrogen, pelek lebih awet.",
+      "headline": [
+        {
+          "text": "2. PELEK AWET",
+          "style": "label"
+        },
+        {
+          "text": "tidak berkarat dari dalam",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          1.9,
+          0.6
+        ],
+        "dist": 6,
+        "height": 0.3,
+        "angle": 5,
+        "sweep": 10
+      },
+      "objects": [
+        {
+          "type": "tire",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "rim": 12104358
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            1.9,
+            1.2
+          ],
+          "text": "PELEK",
+          "size": 0.4,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.3,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "golden",
+      "shadow_size": 10,
+      "text": "Ketiga, yang paling penting. Udara biasa mengandung oksigen. Kalau ban terlalu panas, karet di dalamnya bisa terbakar, dan ban meledak.",
+      "headline": [
+        {
+          "text": "3. CEGAH LEDAKAN",
+          "style": "label"
+        },
+        {
+          "text": "tanpa oksigen, tidak terbakar",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          1.9,
+          0
+        ],
+        "dist": 11,
+        "height": 0.5,
+        "angle": -20,
+        "sweep": 10,
+        "shake": 0.15,
+        "shake_at": 0.75
+      },
+      "objects": [
+        {
+          "type": "tire",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "anim": "hot",
+          "from": 0.15
+        },
+        {
+          "type": "smoke",
+          "pos": [
+            0,
+            3.6,
+            0.4
+          ],
+          "count": 16,
+          "size": 0.6,
+          "h": 5,
+          "speed": 0.3,
+          "drift": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            0.7,
+            1.6
+          ],
+          "text": "BAHAYA!",
+          "size": 0.7,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 6.5,
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 60,
+      "text": "Ledakan ban sebesar ini kekuatannya seperti bom. Makanya ban yang terlalu panas, atau kena petir, area sekitarnya dikosongkan.",
+      "headline": [
+        {
+          "text": "ZONA BAHAYA",
+          "style": "label"
+        },
+        {
+          "text": "kosongkan area sekitar",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -28,
+          0
+        ],
+        "dist": 55,
+        "height": 22,
+        "angle": 30,
+        "sweep": 16
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            0,
+            -30,
+            0
+          ],
+          "rot": 0
+        },
+        {
+          "type": "zone",
+          "pos": [
+            0,
+            -30,
+            0
+          ],
+          "w": 36,
+          "d": 30,
+          "anim": "pulse"
+        },
+        {
+          "type": "smoke",
+          "pos": [
+            3,
+            -27,
+            3
+          ],
+          "count": 14,
+          "size": 0.9,
+          "h": 8
+        },
+        {
+          "type": "cones",
+          "pos": [
+            -18,
+            -30,
+            16
+          ],
+          "count": 8,
+          "spacing": 4.5
+        },
+        {
+          "type": "worker",
+          "pos": [
+            -22,
+            -30,
+            20
+          ],
+          "rot": 180
+        },
+        {
+          "type": "worker",
+          "pos": [
+            -25,
+            -30,
+            21
+          ],
+          "rot": 160
+        }
+      ],
+      "sfx": [
+        {
+          "name": "petir",
+          "at": 0.4,
+          "vol": 0.5
+        },
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 40,
+      "text": "Jadi kalau lihat ban unit berasap, atau tercium bau karet terbakar, jangan didekati. Menjauh, lalu laporkan ke pengawas.",
+      "headline": [
+        {
+          "text": "BAN BERASAP?",
+          "style": "label"
+        },
+        {
+          "text": "jangan dekati · lapor",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "golden",
+      "camera": {
+        "move": "push",
+        "target": [
+          8,
+          -27,
+          -2
+        ],
+        "dist": 48,
+        "height": 10,
+        "angle": 55,
+        "sweep": 10
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": [
+            0,
+            -30,
+            0
+          ],
+          "rot": 0
+        },
+        {
+          "type": "smoke",
+          "pos": [
+            3,
+            -27,
+            3
+          ],
+          "count": 14,
+          "size": 0.8,
+          "h": 7
+        },
+        {
+          "type": "worker",
+          "pos": [
+            13,
+            -30,
+            -5
+          ],
+          "rot": -50,
+          "anim": "walk"
+        },
+        {
+          "type": "label",
+          "pos": [
+            13,
+            -25.8,
+            -5
+          ],
+          "text": "MENJAUH!",
+          "size": 1.4,
+          "bg": "rgba(46,154,78,0.92)",
+          "show_at": 0.35
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Kamu pernah lihat ban truk tambang meledak? Ceritakan di komentar. Dan follow untuk fakta tambang berikutnya.",
+      "headline": [
+        {
+          "text": "PERNAH LIHAT BAN MELEDAK?",
+          "style": "statement"
+        },
+        {
+          "text": "CERITAKAN DI KOMENTAR · FOLLOW @ant_proyek",
+          "style": "ref"
+        }
+      ],
+      "headline_y": 230,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -40,
+          0
+        ],
+        "dist": 240,
+        "height": 120,
+        "angle": 200,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "whoosh",
+          "at": 0.1,
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}
