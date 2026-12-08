@@ -1,0 +1,1102 @@
+{
+  "slug": "tahapan-pasang-tower-crane",
+  "title": "Tahapan Pasang Tower Crane",
+  "topic": "konstruksi",
+  "series": "TAHAPAN PROYEK #1",
+  "cover": {
+    "lines": [
+      "TOWER CRANE",
+      "MEMANJAT",
+      "SENDIRI?"
+    ],
+    "highlight": 2,
+    "sticker": "8 TAHAPAN",
+    "dur": 1.2,
+    "y": 500,
+    "bottom": "dari pondasi sampai setinggi gedung",
+    "frame_at": 0.6
+  },
+  "scenes": [
+    {
+      "world": "city",
+      "time": "golden",
+      "shadow_size": 60,
+      "text": "Tower crane setinggi gedung tiga puluh lantai. Siapa yang memasangnya sampai ke atas sana? Jawabannya, dia memanjat sendiri.",
+      "headline": [
+        {
+          "text": "TOWER CRANE",
+          "style": "hook"
+        },
+        {
+          "text": "MEMANJAT SENDIRI?",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 260,
+      "camera": {
+        "move": "push",
+        "target": [
+          4,
+          52,
+          0
+        ],
+        "dist": 95,
+        "height": -8,
+        "angle": 35,
+        "sweep": 10
+      },
+      "objects": [
+        {
+          "type": "building",
+          "pos": [
+            17,
+            0,
+            0
+          ],
+          "floors": 17,
+          "facade": false
+        },
+        {
+          "type": "tower_crane",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "height": 66,
+          "jib": 45,
+          "ties": [
+            22,
+            44
+          ],
+          "tie_len": 4.8,
+          "climb_frame": true,
+          "load": "beam",
+          "slew": -20,
+          "anim": "swing",
+          "swing": 40,
+          "drop_from": 20,
+          "drop_to": 10
+        },
+        {
+          "type": "city",
+          "count": 45,
+          "area": [
+            420,
+            420
+          ],
+          "clear": 90,
+          "max_h": 40
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "impact",
+          "at": 2.6,
+          "vol": 0.3,
+          "after_cover": true
+        }
+      ]
+    },
+    {
+      "world": "city",
+      "time": "golden",
+      "shadow_size": 60,
+      "text": "Ini Tahapan Proyek nomor satu. Cara pasang tower crane, dari pondasi sampai setinggi gedung.",
+      "subtitle": "Ini Tahapan Proyek #1. Cara pasang tower crane, dari pondasi sampai setinggi gedung.",
+      "headline": [
+        {
+          "text": "TAHAPAN",
+          "style": "big"
+        },
+        {
+          "text": "PROYEK #1",
+          "style": "accent"
+        },
+        {
+          "text": "cara pasang tower crane",
+          "style": "small"
+        }
+      ],
+      "headline_y": 190,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          8,
+          30,
+          0
+        ],
+        "dist": 110,
+        "height": 10,
+        "angle": 140,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "type": "building",
+          "pos": [
+            17,
+            0,
+            0
+          ],
+          "floors": 17,
+          "facade": false
+        },
+        {
+          "type": "tower_crane",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "height": 66,
+          "jib": 45,
+          "ties": [
+            22,
+            44
+          ],
+          "tie_len": 4.8,
+          "climb_frame": true,
+          "load": "panel",
+          "anim": "idle"
+        },
+        {
+          "type": "city",
+          "count": 45,
+          "area": [
+            420,
+            420
+          ],
+          "clear": 90,
+          "max_h": 40
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.6
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 30,
+      "text": "Satu, pondasi. Beton bertulang sekitar enam kali enam meter, tebal satu setengah meter. Kaki angkur crane ditanam di dalamnya, lalu ditunggu sampai betonnya kuat.",
+      "subtitle": "1. Pondasi. Beton bertulang ± 6 × 6 m, tebal 1,5 m. Kaki angkur crane ditanam di dalamnya, lalu ditunggu sampai betonnya kuat.",
+      "headline": [
+        {
+          "text": "1. PONDASI",
+          "style": "label"
+        },
+        {
+          "text": "beton bertulang + kaki angkur",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          1,
+          0
+        ],
+        "dist": 17,
+        "height": 7,
+        "angle": 30,
+        "sweep": 25
+      },
+      "objects": [
+        {
+          "type": "tc_found",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "anim": "cast"
+        },
+        {
+          "type": "worker",
+          "pos": [
+            5,
+            0,
+            1
+          ],
+          "rot": -120
+        },
+        {
+          "type": "worker",
+          "pos": [
+            -3.8,
+            0,
+            3.8
+          ],
+          "rot": -30
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            3.4,
+            -3.5
+          ],
+          "text": "± 6 × 6 m",
+          "size": 0.8,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.2,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            2.6,
+            1.0,
+            3.6
+          ],
+          "text": "1,5 m",
+          "size": 0.6,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.4,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            -1,
+            2.8,
+            1
+          ],
+          "text": "ANGKUR",
+          "size": 0.6,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.6
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 40,
+      "text": "Dua, crane mobil datang. Dia mengangkat potongan tiang yang disebut mast section, tiga meter per potong, lalu ditumpuk dan dibaut satu per satu.",
+      "subtitle": "2. Crane mobil datang. Dia mengangkat potongan tiang (mast section), 3 m per potong, lalu ditumpuk dan dibaut satu per satu.",
+      "headline": [
+        {
+          "text": "2. TIANG DASAR",
+          "style": "label"
+        },
+        {
+          "text": "diangkat crane mobil",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          5,
+          13,
+          0
+        ],
+        "dist": 55,
+        "height": 2,
+        "angle": 55,
+        "sweep": 18
+      },
+      "objects": [
+        {
+          "type": "tc_found",
+          "pos": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "tower_crane",
+          "pos": [
+            0,
+            1.5,
+            0
+          ],
+          "height": 15,
+          "base": false,
+          "parts": {
+            "top": false
+          }
+        },
+        {
+          "type": "mobile_crane",
+          "pos": [
+            12.8,
+            0,
+            0.0
+          ],
+          "boom": 34,
+          "luff": 68,
+          "slew": 180,
+          "load": "mast",
+          "anim": "lift",
+          "drop_from": 9.42,
+          "drop_to": 15.42
+        },
+        {
+          "type": "worker",
+          "pos": [
+            1.4,
+            16.6,
+            1.4
+          ],
+          "rot": -90
+        },
+        {
+          "type": "label",
+          "pos": [
+            -4,
+            19.0,
+            0
+          ],
+          "text": "MAST SECTION 3 m",
+          "size": 1.3,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.3,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.4
+        },
+        {
+          "name": "truk",
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 40,
+      "text": "Tiga, pasang kerangka panjat warna biru ini. Di atasnya meja putar, kabin operator, dan puncak crane.",
+      "subtitle": "3. Pasang kerangka panjat (warna biru). Di atasnya meja putar, kabin operator, dan puncak crane.",
+      "headline": [
+        {
+          "text": "3. KEPALA CRANE",
+          "style": "label"
+        },
+        {
+          "text": "kerangka panjat · meja putar · kabin",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          19.5,
+          0
+        ],
+        "dist": 30,
+        "height": 1,
+        "angle": -30,
+        "sweep": 22
+      },
+      "objects": [
+        {
+          "type": "tc_found",
+          "pos": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "tower_crane",
+          "pos": [
+            0,
+            1.5,
+            0
+          ],
+          "height": 18,
+          "base": false,
+          "climb_frame": true,
+          "parts": {
+            "jib": false,
+            "cj": false,
+            "hook": false
+          }
+        },
+        {
+          "type": "mobile_crane",
+          "pos": [
+            -0.01,
+            0,
+            21.77
+          ],
+          "boom": 34,
+          "luff": 72,
+          "slew": 120,
+          "anim": "lift",
+          "drop_from": 10,
+          "drop_to": 4,
+          "slew_to": 100
+        },
+        {
+          "type": "label",
+          "pos": [
+            -3.6,
+            15.4,
+            0
+          ],
+          "text": "KERANGKA PANJAT",
+          "size": 0.9,
+          "bg": "rgba(40,120,200,0.92)",
+          "show_at": 0.1
+        },
+        {
+          "type": "label",
+          "pos": [
+            3.4,
+            19.6,
+            3.2
+          ],
+          "text": "KABIN",
+          "size": 0.8,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.4,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            28.5,
+            0
+          ],
+          "text": "PUNCAK",
+          "size": 0.8,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.65,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 60,
+      "text": "Empat, lengan belakang dan satu blok pemberat dulu. Baru lengan depan, panjangnya bisa empat puluh sampai enam puluh meter, dirakit di tanah lalu diangkat utuh.",
+      "subtitle": "4. Lengan belakang + 1 blok pemberat dulu. Baru lengan depan, panjang 40–60 m, dirakit di tanah lalu diangkat utuh.",
+      "headline": [
+        {
+          "text": "4. PASANG LENGAN",
+          "style": "label"
+        },
+        {
+          "text": "dirakit di tanah, diangkat utuh",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          10,
+          12,
+          0
+        ],
+        "dist": 66,
+        "height": 4,
+        "angle": -50,
+        "sweep": 16
+      },
+      "objects": [
+        {
+          "type": "tc_found",
+          "pos": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "tower_crane",
+          "pos": [
+            0,
+            1.5,
+            0
+          ],
+          "height": 18,
+          "base": false,
+          "climb_frame": true,
+          "cw": 1,
+          "parts": {
+            "jib": false,
+            "hook": false
+          }
+        },
+        {
+          "type": "mobile_crane",
+          "pos": [
+            23.5,
+            0,
+            8.97
+          ],
+          "boom": 34,
+          "luff": 72,
+          "slew": 90,
+          "load": "jib",
+          "load_len": 42,
+          "load_rot": -90,
+          "anim": "lift",
+          "drop_from": 33.46,
+          "drop_to": 14.46
+        },
+        {
+          "type": "label",
+          "pos": [
+            -3,
+            30.5,
+            0
+          ],
+          "text": "1 BLOK PEMBERAT",
+          "size": 1.8,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.15,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            22,
+            25.5,
+            0
+          ],
+          "text": "LENGAN 40–60 m",
+          "size": 1.6,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.5,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "golden",
+      "shadow_size": 60,
+      "text": "Lima, pemberat dilengkapi, lalu uji beban. Crane baru boleh bekerja setelah lolos riksa uji K tiga, dan operatornya wajib punya lisensi.",
+      "subtitle": "5. Pemberat dilengkapi, lalu uji beban. Crane baru boleh bekerja setelah lolos riksa uji K3, dan operatornya wajib punya lisensi.",
+      "headline": [
+        {
+          "text": "5. UJI BEBAN",
+          "style": "label"
+        },
+        {
+          "text": "lolos riksa uji K3, baru kerja",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          5,
+          13,
+          0
+        ],
+        "dist": 66,
+        "height": 2,
+        "angle": -30,
+        "sweep": 20
+      },
+      "objects": [
+        {
+          "type": "tc_found",
+          "pos": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "tower_crane",
+          "pos": [
+            0,
+            1.5,
+            0
+          ],
+          "height": 18,
+          "base": false,
+          "climb_frame": true,
+          "jib": 45,
+          "load": "test",
+          "trolley_from": 10,
+          "trolley_to": 20,
+          "drop_from": 15,
+          "drop_to": 10,
+          "anim": "climb"
+        },
+        {
+          "type": "label",
+          "pos": [
+            2,
+            29,
+            0
+          ],
+          "text": "PEMBERAT LENGKAP",
+          "size": 1.6,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.1,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            17,
+            14,
+            4
+          ],
+          "text": "UJI BEBAN",
+          "size": 1.8,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.4
+        },
+        {
+          "type": "label",
+          "pos": [
+            6,
+            5,
+            6
+          ],
+          "text": "RIKSA UJI K3 ✓",
+          "size": 1.8,
+          "bg": "rgba(46,154,78,0.92)",
+          "show_at": 0.75
+        },
+        {
+          "type": "worker",
+          "pos": [
+            6,
+            0,
+            6
+          ],
+          "rot": -90
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "city",
+      "time": "day",
+      "shadow_size": 40,
+      "text": "Enam, ini bagian paling seru. Dongkrak hidrolik di kerangka panjat mendorong seluruh kepala crane naik tiga meter. Lalu satu mast section baru diselipkan di bawahnya.",
+      "subtitle": "6. Bagian paling seru! Dongkrak hidrolik di kerangka panjat mendorong seluruh kepala crane naik 3 m. Lalu satu mast section baru diselipkan di bawahnya.",
+      "headline": [
+        {
+          "text": "6. MEMANJAT",
+          "style": "label"
+        },
+        {
+          "text": "naik 3 m · selipkan tiang baru",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          30,
+          0
+        ],
+        "dist": 32,
+        "height": 1,
+        "angle": -130,
+        "sweep": 12
+      },
+      "objects": [
+        {
+          "type": "building",
+          "pos": [
+            17,
+            0,
+            0
+          ],
+          "floors": 8,
+          "facade": false
+        },
+        {
+          "type": "tower_crane",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "height": 30,
+          "jib": 45,
+          "anim": "jack",
+          "drop_from": 6,
+          "parts": {
+            "hook": false
+          }
+        },
+        {
+          "type": "label",
+          "pos": [
+            -2,
+            36.5,
+            -3
+          ],
+          "text": "DONGKRAK NAIK 3 m",
+          "size": 1.2,
+          "bg": "rgba(40,120,200,0.92)",
+          "show_at": 0.1
+        },
+        {
+          "type": "label",
+          "pos": [
+            -3,
+            27,
+            3
+          ],
+          "text": "MAST BARU",
+          "size": 1.2,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.5,
+          "color": "#111"
+        },
+        {
+          "type": "city",
+          "count": 45,
+          "area": [
+            420,
+            420
+          ],
+          "clear": 90,
+          "max_h": 40
+        }
+      ],
+      "sfx": [
+        {
+          "name": "vibro",
+          "vol": 0.3
+        },
+        {
+          "name": "impact",
+          "at": 9.8,
+          "vol": 0.25
+        }
+      ]
+    },
+    {
+      "world": "city",
+      "time": "day",
+      "shadow_size": 80,
+      "text": "Tujuh, crane terus memanjat mengikuti gedung. Kalau sudah terlalu tinggi, tiangnya diikat ke gedung pakai kerah baja, supaya tidak goyang kena angin.",
+      "headline": [
+        {
+          "text": "7. DIIKAT KE GEDUNG",
+          "style": "label"
+        },
+        {
+          "text": "kerah baja tiap ± 20 m",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          8,
+          32,
+          0
+        ],
+        "dist": 105,
+        "height": 0,
+        "angle": -40,
+        "sweep": 22
+      },
+      "objects": [
+        {
+          "type": "building",
+          "pos": [
+            17,
+            0,
+            0
+          ],
+          "floors": 17,
+          "facade": false,
+          "anim": "build"
+        },
+        {
+          "type": "tower_crane",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "height": 30,
+          "height_to": 66,
+          "jib": 45,
+          "ties": [
+            22,
+            44
+          ],
+          "tie_len": 4.8,
+          "climb_frame": true,
+          "anim": "climb",
+          "drop_from": 10
+        },
+        {
+          "type": "label",
+          "pos": [
+            -7,
+            22,
+            0
+          ],
+          "text": "IKATAN",
+          "size": 2.4,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.4
+        },
+        {
+          "type": "label",
+          "pos": [
+            -7,
+            44,
+            0
+          ],
+          "text": "IKATAN",
+          "size": 2.4,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.75
+        },
+        {
+          "type": "city",
+          "count": 45,
+          "area": [
+            420,
+            420
+          ],
+          "clear": 90,
+          "max_h": 40
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "city",
+      "time": "golden",
+      "shadow_size": 80,
+      "text": "Delapan, gedung selesai, crane dibongkar dengan urutan terbalik. Dia turun sendiri dulu, lalu lengan dan kepalanya diturunkan crane mobil.",
+      "headline": [
+        {
+          "text": "8. BONGKAR",
+          "style": "label"
+        },
+        {
+          "text": "urutan terbalik · turun sendiri",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          6,
+          30,
+          0
+        ],
+        "dist": 110,
+        "height": 4,
+        "angle": -60,
+        "sweep": 20
+      },
+      "objects": [
+        {
+          "type": "building",
+          "pos": [
+            17,
+            0,
+            0
+          ],
+          "floors": 17
+        },
+        {
+          "type": "tower_crane",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "height": 66,
+          "height_to": 24,
+          "jib": 45,
+          "ties": [
+            22,
+            44
+          ],
+          "tie_len": 4.8,
+          "climb_frame": true,
+          "anim": "climb",
+          "drop_from": 6
+        },
+        {
+          "type": "label",
+          "pos": [
+            -8,
+            70,
+            0
+          ],
+          "text": "TURUN",
+          "size": 2.6,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.1,
+          "color": "#111"
+        },
+        {
+          "type": "city",
+          "count": 45,
+          "area": [
+            420,
+            420
+          ],
+          "clear": 90,
+          "max_h": 40
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "city",
+      "time": "golden",
+      "shadow_size": 100,
+      "text": "Mau lihat tahapan proyek apa lagi? Tulis di komentar. Dan follow untuk episode berikutnya.",
+      "headline": [
+        {
+          "text": "MAU TAHAPAN APA LAGI?",
+          "style": "statement"
+        },
+        {
+          "text": "TULIS DI KOMENTAR · FOLLOW @ant_proyek",
+          "style": "ref"
+        }
+      ],
+      "headline_y": 230,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          8,
+          30,
+          0
+        ],
+        "dist": 150,
+        "height": 40,
+        "angle": 220,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "type": "building",
+          "pos": [
+            17,
+            0,
+            0
+          ],
+          "floors": 17,
+          "facade": false
+        },
+        {
+          "type": "tower_crane",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "height": 66,
+          "jib": 45,
+          "ties": [
+            22,
+            44
+          ],
+          "tie_len": 4.8,
+          "climb_frame": true,
+          "load": "beam",
+          "anim": "swing",
+          "swing": 60,
+          "drop_from": 30,
+          "drop_to": 20
+        },
+        {
+          "type": "city",
+          "count": 45,
+          "area": [
+            420,
+            420
+          ],
+          "clear": 90,
+          "max_h": 40
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "whoosh",
+          "at": 0.1,
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}

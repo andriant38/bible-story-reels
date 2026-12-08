@@ -258,58 +258,91 @@ F.house = (s) => {
   return { group: g, update() {} };
 };
 
-F.tower_crane = (s) => {
-  const g = new THREE.Group(); const red = mat(s.color ?? 0xf2b705, { rough: 0.5, metal: 0.2 });
-  const sec = 3, mw = 2;
-  const mastGeo = (h) => {
-    const gs = []; const n = Math.ceil(h / sec);
-    for (let i = 0; i < n; i++) {
-      const y0 = i * sec, y1 = y0 + sec; const c = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([a, b]) => [a * mw / 2, b * mw / 2]);
-      for (let k = 0; k < 4; k++) {
-        const [x0, z0] = c[k], [x1, z1] = c[(k + 1) % 4];
-        gs.push(beamGeo(new V3(x0, y0, z0), new V3(x0, y1, z0), 0.16));
-        gs.push(beamGeo(new V3(x0, y0, z0), new V3(x1, y1, z1), 0.08));
-        gs.push(beamGeo(new V3(x0, y1, z0), new V3(x1, y1, z1), 0.08));
-      }
+function mastLattice(h, mw = 2, sec = 3) {
+  const gs = []; const n = Math.ceil(h / sec);
+  for (let i = 0; i < n; i++) {
+    const y0 = i * sec, y1 = y0 + sec; const c = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([a, b]) => [a * mw / 2, b * mw / 2]);
+    for (let k = 0; k < 4; k++) {
+      const [x0, z0] = c[k], [x1, z1] = c[(k + 1) % 4];
+      gs.push(beamGeo(new V3(x0, y0, z0), new V3(x0, y1, z0), 0.16));
+      gs.push(beamGeo(new V3(x0, y0, z0), new V3(x1, y1, z1), 0.08));
+      gs.push(beamGeo(new V3(x0, y1, z0), new V3(x1, y1, z1), 0.08));
     }
-    return mergeGeometries(gs);
-  };
-  const h0 = s.height ?? 40, h1 = s.height_to ?? h0;
-  const mastFull = mesh(mastGeo(Math.max(h0, h1)), red); g.add(mastFull);
-  g.add(box(4, 1, 4, mat(C.concrete), 0, -0.5, 0));
-  const top = new THREE.Group(); g.add(top);
+  }
+  return mergeGeometries(gs);
+}
+function jibLattice(JL, sec = 3) {
+  const gs = []; const n = Math.ceil(JL / sec);
+  for (let i = 0; i < n; i++) {
+    const x0 = i * sec, x1 = x0 + sec;
+    for (const z of [-0.8, 0.8]) { gs.push(beamGeo(new V3(x0, 0, z), new V3(x1, 0, z), 0.14)); gs.push(beamGeo(new V3(x0, 0, z), new V3(x1, 1.6, 0), 0.07)); }
+    gs.push(beamGeo(new V3(x0, 1.6, 0), new V3(x1, 1.6, 0), 0.12)); gs.push(beamGeo(new V3(x1, 0, -0.8), new V3(x1, 0, 0.8), 0.07));
+  }
+  return mergeGeometries(gs);
+}
+F.tower_crane = (s) => {
+  // parts: {mast,top,jib,cj,apex,cab,hook} (default all true), cw = counterweight blocks 0..4, climb_frame, ties [y...] (tie_len, tie_dir deg),
+  // anim climb (height→height_to) | jack (frame pushes top up one section, new section slides in) | swing | idle
+  const g = new THREE.Group(); const red = mat(s.color ?? 0xf2b705, { rough: 0.5, metal: 0.2 });
+  const P = Object.assign({ mast: true, top: true, jib: true, cj: true, apex: true, cab: true, hook: true }, s.parts || {});
+  const sec = 3, mw = 2;
+  const h0 = s.height ?? 40, h1 = s.anim === 'jack' ? h0 + sec : (s.height_to ?? h0);
+  const mastFull = mesh(mastLattice(Math.max(h0, h1)), red); g.add(mastFull); mastFull.visible = P.mast;
+  if (s.base !== false) g.add(box(4, 1, 4, mat(C.concrete), 0, -0.5, 0));
+  let ins = null, frame = null;
+  if (s.anim === 'jack') { ins = mesh(mastLattice(sec), mat(0xff7a00, { rough: 0.5, emissive: 0x552200 })); g.add(ins); }
+  if (s.climb_frame || s.anim === 'jack') {
+    frame = new THREE.Group(); g.add(frame); const bl = mat(s.frame_color ?? 0x2f6db5, { metal: 0.3, rough: 0.5 });
+    const fg = []; const fw = mw + 0.9, fh = sec * 2.2;
+    for (const [a, b] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) fg.push(beamGeo(new V3(a * fw / 2, -fh, b * fw / 2), new V3(a * fw / 2, 0, b * fw / 2), 0.22));
+    for (const y of [-fh, -fh / 2, 0]) for (let k = 0; k < 4; k++) { const c = [[-1, -1], [1, -1], [1, 1], [-1, 1]]; const [a, b] = c[k], [e, f] = c[(k + 1) % 4]; fg.push(beamGeo(new V3(a * fw / 2, y, b * fw / 2), new V3(e * fw / 2, y, f * fw / 2), 0.16)); }
+    frame.add(mesh(mergeGeometries(fg), bl));
+    // hydraulic jack (cylinder + rod) on the +x face
+    const jc = cyl(0.22, 0.22, fh * 0.45, mat(0x333333, { metal: 0.6 }), 12); jc.position.set(fw / 2 + 0.3, -fh * 0.75, 0); frame.add(jc);
+    const rod = cyl(0.1, 0.1, 1, mat(0xd8dde2, { metal: 0.8, rough: 0.2 }), 10); rod.geometry.translate(0, 0.5, 0); rod.position.set(fw / 2 + 0.3, -fh * 0.52, 0); frame.add(rod); frame.userData.rod = rod;
+    frame.add(box(fw + 1.6, 0.12, 1.2, mat(0x777777), 0, -fh / 2, fw / 2 + 0.6)); // platform
+  }
+  const ties = [];
+  if (s.ties) {
+    const tl = s.tie_len ?? 8; const tm = mat(0xd23a2a, { metal: 0.3 });
+    for (const y of s.ties) {
+      const tg = new THREE.Group(); tg.position.y = y; tg.rotation.y = (s.tie_dir ?? 0) * DEG; g.add(tg);
+      tg.add(box(mw + 0.7, 0.5, mw + 0.7, tm)); // collar
+      tg.add(mesh(mergeGeometries([beamGeo(new V3(1.3, 0, -1.2), new V3(tl, 0, -2.5), 0.25), beamGeo(new V3(1.3, 0, 1.2), new V3(tl, 0, 2.5), 0.25), beamGeo(new V3(1.3, 0, 1.2), new V3(tl, 0, -2.5), 0.18)]), tm));
+      ties.push(tg);
+    }
+  }
+  const top = new THREE.Group(); g.add(top); top.visible = P.top;
   const slew = new THREE.Group(); top.add(slew);
   const JL = s.jib ?? 45, CJ = 14;
-  const jibGeo = () => {
-    const gs = []; const n = Math.ceil(JL / sec);
-    for (let i = 0; i < n; i++) {
-      const x0 = i * sec, x1 = x0 + sec;
-      for (const z of [-0.8, 0.8]) { gs.push(beamGeo(new V3(x0, 0, z), new V3(x1, 0, z), 0.14)); gs.push(beamGeo(new V3(x0, 0, z), new V3(x1, 1.6, 0), 0.07)); }
-      gs.push(beamGeo(new V3(x0, 1.6, 0), new V3(x1, 1.6, 0), 0.12)); gs.push(beamGeo(new V3(x1, 0, -0.8), new V3(x1, 0, 0.8), 0.07));
-    }
-    return mergeGeometries(gs);
-  };
-  slew.add(mesh(jibGeo(), red));
-  slew.add(box(CJ, 0.6, 2.2, red, -CJ / 2, 0.3, 0));
-  for (let i = 0; i < 4; i++) slew.add(box(1.0, 2.6, 2.2, mat(C.concrete), -CJ + 1 + i * 1.05, -1.0, 0));
+  slew.add(box(2.6, 1.2, 2.6, mat(0x3a3a3c, { metal: 0.4 }), 0, -0.6, 0)); // slewing ring / turntable
+  const jibM = mesh(jibLattice(JL), red); slew.add(jibM); jibM.visible = P.jib;
+  const cjM = box(CJ, 0.6, 2.2, red, -CJ / 2, 0.3, 0); slew.add(cjM); cjM.visible = P.cj;
+  const ncw = s.cw ?? 4; for (let i = 0; i < 4; i++) { const b = box(1.0, 2.6, 2.2, mat(C.concrete), -CJ + 1 + i * 1.05, -1.0, 0); b.visible = P.cj && i < ncw; slew.add(b); }
   const apexGeo = mergeGeometries([beamGeo(new V3(-1, 0, -0.8), new V3(0, 7, 0), 0.18), beamGeo(new V3(1, 0, -0.8), new V3(0, 7, 0), 0.18),
-    beamGeo(new V3(-1, 0, 0.8), new V3(0, 7, 0), 0.18), beamGeo(new V3(1, 0, 0.8), new V3(0, 7, 0), 0.18),
-    beamGeo(new V3(0, 7, 0), new V3(JL * 0.7, 1.6, 0), 0.05), beamGeo(new V3(0, 7, 0), new V3(-CJ, 0.6, 0), 0.05)]);
-  slew.add(mesh(apexGeo, red));
-  slew.add(box(2.0, 2.0, 1.8, mat(s.color ?? 0xf2b705), 1.6, -1.3, 1.6));
-  slew.add(box(0.05, 1.3, 1.5, mat(C.glass, { rough: 0.1 }), 2.62, -1.2, 1.6));
-  const trolley = new THREE.Group(); slew.add(trolley); trolley.add(box(1.6, 0.5, 1.8, mat(C.dark), 0, -0.3, 0));
+    beamGeo(new V3(-1, 0, 0.8), new V3(0, 7, 0), 0.18), beamGeo(new V3(1, 0, 0.8), new V3(0, 7, 0), 0.18)]);
+  const apex = mesh(apexGeo, red); slew.add(apex); apex.visible = P.apex;
+  const stays = []; if (P.jib && P.apex) stays.push(beamGeo(new V3(0, 7, 0), new V3(JL * 0.7, 1.6, 0), 0.05)); if (P.cj && P.apex) stays.push(beamGeo(new V3(0, 7, 0), new V3(-CJ, 0.6, 0), 0.05));
+  if (stays.length) slew.add(mesh(mergeGeometries(stays), red));
+  const cab = new THREE.Group(); slew.add(cab); cab.visible = P.cab;
+  cab.add(box(2.0, 2.0, 1.8, mat(s.color ?? 0xf2b705), 1.6, -1.3, 1.6));
+  cab.add(box(0.05, 1.3, 1.5, mat(C.glass, { rough: 0.1 }), 2.62, -1.2, 1.6));
+  const trolley = new THREE.Group(); slew.add(trolley); trolley.add(box(1.6, 0.5, 1.8, mat(C.dark), 0, -0.3, 0)); trolley.visible = P.jib && P.hook;
   const cable = cyl(0.04, 0.04, 1, mat(0x222222), 6); cable.geometry.translate(0, -0.5, 0); trolley.add(cable);
   const hook = new THREE.Group(); trolley.add(hook); hook.add(box(0.7, 0.9, 0.5, mat(C.cat)));
   let loadObj = null;
   if (s.load === 'beam') { loadObj = box(10, 0.6, 0.4, mat(0xb4462d, { metal: 0.4, rough: 0.5 }), 0, -2.4, 0); }
   else if (s.load === 'bucket') { loadObj = cyl(0.9, 0.6, 1.8, mat(0x6b737c, { metal: 0.4 }), 16); loadObj.position.y = -1.6; }
   else if (s.load === 'panel') { loadObj = box(6, 3.2, 0.3, mat(C.glass, { rough: 0.15, metal: 0.3 }), 0, -2.6, 0); }
+  else if (s.load === 'test') { loadObj = box(2.4, 2.4, 2.4, mat(C.concrete), 0, -2.0, 0); loadObj.add(box(2.5, 0.5, 2.5, mat(0xd23a2a), 0, 0.6, 0)); }
   if (loadObj) hook.add(loadObj);
   return {
     group: g, update(p, t) {
-      const h = s.anim === 'climb' ? lerp(h0, h1, easeIO(p)) : h0;
-      const n = Math.max(h0, h1); mastFull.scale.y = h / n; top.position.y = h;
+      let h = s.anim === 'climb' ? lerp(h0, h1, easeIO(p)) : h0; let mh = h;
+      if (s.anim === 'jack') { h = lerp(h0, h1, easeIO(p / 0.45)); mh = h0; const q = easeIO((p - 0.5) / 0.4); ins.position.set(lerp(5, 0, q), h0, 0); ins.visible = p > 0.45; if (p > 0.92) mh = h1; }
+      const n = Math.max(h0, h1); mastFull.scale.y = Math.max(mh / n, 0.001); top.position.y = h;
+      if (frame) { frame.position.y = h - 0.3; if (frame.userData.rod) frame.userData.rod.scale.y = 0.3 + (s.anim === 'jack' ? (h - h0) : 0); }
+      ties.forEach((tg, i) => { tg.visible = s.ties[i] < mh - 1; });
       const sw = s.anim === 'swing' ? (s.swing ?? 90) * easeIO(p) : 0;
       slew.rotation.y = (s.slew ?? 0) * DEG + sw * DEG + (s.anim === 'idle' ? Math.sin(t * 0.3) * 0.05 : 0);
       const tr = lerp(s.trolley_from ?? JL * 0.75, s.trolley_to ?? (s.trolley_from ?? JL * 0.75), easeIO(p));
@@ -317,6 +350,63 @@ F.tower_crane = (s) => {
       const drop = lerp(s.drop_from ?? h * 0.4, s.drop_to ?? (s.drop_from ?? h * 0.4), easeIO(p));
       cable.scale.y = drop; hook.position.y = -drop - 0.6;
       if (loadObj) loadObj.rotation.y = Math.sin(t * 0.7) * 0.15;
+    },
+  };
+};
+
+F.tc_found = (s) => {
+  // tower-crane foundation: rebar cage + 4 anchor legs; anim cast fills it with concrete
+  const g = new THREE.Group(); const w = s.w ?? 6, h = s.h ?? 1.5;
+  const rm = mat(C.rebar, { metal: 0.6, rough: 0.45 }); const rg = [];
+  for (let i = 0; i <= 10; i++) { const x = -w / 2 + i * w / 10; for (const y of [0.15, h - 0.15]) { rg.push(beamGeo(new V3(x, y, -w / 2), new V3(x, y, w / 2), 0.05)); rg.push(beamGeo(new V3(-w / 2, y, x), new V3(w / 2, y, x), 0.05)); } }
+  g.add(mesh(mergeGeometries(rg), rm));
+  const am = mat(s.color ?? 0xf2b705, { metal: 0.3 });
+  for (const [a, b] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) g.add(box(0.35, h + 0.8, 0.35, am, a, (h + 0.8) / 2 - 0.2, b));
+  const conc = box(w, 1, w, mat(C.concrete, { rough: 0.9 })); conc.geometry.translate(0, 0.5, 0); g.add(conc);
+  const fw = box(w + 0.3, h, w + 0.3, mat(0x8a5a2b, { opacity: 0.35 }), 0, h / 2, 0); fw.castShadow = false; g.add(fw);
+  return { group: g, update(p) { const q = s.anim === 'cast' ? easeIO(p) : (s.filled ?? 1); conc.visible = q > 0.01; conc.scale.y = Math.max(q * h, 0.001); fw.visible = q < 0.99; } };
+};
+
+F.mobile_crane = (s) => {
+  // all-terrain mobile crane: carrier along x (cab at +x), outriggers, telescopic boom (boom m, luff deg, slew deg), hook with load
+  // load: mast | jib | cw | top | none.  anim lift: drop drop_from→drop_to, slew slew→slew_to, luff→luff_to
+  const g = new THREE.Group(); const yel = mat(s.color ?? 0xd23a2a, { rough: 0.5 }); const dk = mat(C.dark);
+  const L = 13, Wd = 2.8;
+  for (let i = 0; i < 5; i++) for (const z of [-1, 1]) { const w = cyl(0.65, 0.65, 0.55, mat(C.tire), 18); w.rotation.x = Math.PI / 2; w.position.set(-L / 2 + 1.6 + i * 2.2 + (i > 1 ? 0.9 : 0), 0.65, z * (Wd / 2 - 0.2)); g.add(w); }
+  g.add(box(L, 0.9, Wd, yel, 0, 1.5, 0));
+  g.add(box(2.2, 1.8, Wd, yel, L / 2 - 1.1, 2.6, 0)); g.add(box(0.05, 1.0, Wd - 0.4, mat(C.glass, { rough: 0.1, metal: 0.3 }), L / 2 + 0.03, 2.9, 0));
+  for (const x of [-L / 2 + 0.8, L / 2 - 2.8]) for (const z of [-1, 1]) {
+    g.add(box(0.5, 0.4, 3.2, dk, x, 1.3, z * (Wd / 2 + 1.5))); g.add(box(0.3, 1.2, 0.3, dk, x, 0.7, z * (Wd / 2 + 3))); g.add(box(1.0, 0.15, 1.0, mat(0x555555), x, 0.08, z * (Wd / 2 + 3)));
+  }
+  const slew = new THREE.Group(); slew.position.set(-1.5, 2.0, 0); g.add(slew);
+  slew.add(box(4.5, 1.4, 2.6, yel, -0.8, 0.7, 0)); slew.add(box(2.2, 0.8, 2.4, mat(C.concreteDark), -3.0, 0.9, 0));
+  slew.add(box(1.4, 1.6, 1.0, yel, 1.0, 1.2, 1.4)); slew.add(box(0.05, 0.9, 0.8, mat(C.glass, { rough: 0.1 }), 1.72, 1.4, 1.4));
+  const boomG = new THREE.Group(); boomG.position.set(-2.0, 1.8, 0); slew.add(boomG);
+  const BL = s.boom ?? 30; const secs = 4; const segs = [];
+  for (let i = 0; i < secs; i++) { const sz = 1.2 - i * 0.18; const seg = box(BL / secs + 1.5, sz, sz, i % 2 ? yel : mat(0xe8e8e8, { rough: 0.5 })); seg.geometry.translate((BL / secs + 1.5) / 2, 0, 0); seg.position.x = i * BL / secs; boomG.add(seg); segs.push(seg); }
+  const cyl1 = cyl(0.25, 0.25, 4, mat(0xd8dde2, { metal: 0.7 }), 10); slew.add(cyl1);
+  const hookG = new THREE.Group(); slew.add(hookG);
+  const cable = cyl(0.04, 0.04, 1, mat(0x222222), 6); cable.geometry.translate(0, -0.5, 0); hookG.add(cable);
+  const hk = new THREE.Group(); hookG.add(hk); hk.add(box(0.6, 0.8, 0.5, mat(C.cat)));
+  const red = mat(0xf2b705, { rough: 0.5, metal: 0.2 }); let load = null;
+  if (s.load === 'mast') { load = mesh(mastLattice(3), red); load.position.y = -4.2; }
+  else if (s.load === 'jib') { load = new THREE.Group(); const j = mesh(jibLattice(s.load_len ?? 24), red); j.position.set(-(s.load_len ?? 24) / 2, -3, 0); load.add(j); }
+  else if (s.load === 'cw') { load = box(1.0, 2.6, 2.2, mat(C.concrete), 0, -2.2, 0); }
+  else if (s.load === 'top') { load = new THREE.Group(); load.add(box(2.6, 1.2, 2.6, mat(0x3a3a3c, { metal: 0.4 }), 0, -2.0, 0)); load.add(box(2.0, 2.0, 1.8, red, 1.2, -3.4, 1.2)); }
+  if (load) { hk.add(load); }
+  return {
+    group: g, update(p, t) {
+      const q = s.anim === 'lift' ? easeIO(p) : 0;
+      const luff = lerp(s.luff ?? 60, s.luff_to ?? (s.luff ?? 60), q) * DEG;
+      slew.rotation.y = lerp(s.slew ?? 0, s.slew_to ?? (s.slew ?? 0), q) * DEG;
+      boomG.rotation.z = luff;
+      const tip = new V3(-2.0 + Math.cos(luff) * (BL + 1.5), 1.8 + Math.sin(luff) * (BL + 1.5), 0);
+      hookG.position.copy(tip);
+      const ca = new V3(-2.0 + Math.cos(luff) * 6, 1.8 + Math.sin(luff) * 6, 0); const cb = new V3(-0.2, 0.6, 0);
+      cyl1.position.copy(ca.clone().add(cb).multiplyScalar(0.5)); cyl1.scale.y = ca.distanceTo(cb) / 4; cyl1.rotation.z = Math.atan2(ca.y - cb.y, ca.x - cb.x) - Math.PI / 2;
+      const drop = lerp(s.drop_from ?? 8, s.drop_to ?? (s.drop_from ?? 8), q);
+      cable.scale.y = drop; hk.position.y = -drop - 0.5;
+      if (load) load.rotation.y = Math.sin(t * 0.6) * 0.06 + (s.load_rot ?? 0) * DEG;
     },
   };
 };
