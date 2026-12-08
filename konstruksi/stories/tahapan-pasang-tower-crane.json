@@ -577,12 +577,12 @@
         {
           "type": "label",
           "pos": [
-            -3,
-            30.5,
+            0,
+            24.5,
             0
           ],
           "text": "1 BLOK PEMBERAT",
-          "size": 1.8,
+          "size": 1.5,
           "bg": "rgba(255,196,0,0.92)",
           "show_at": 0.15,
           "color": "#111"
@@ -779,23 +779,23 @@
           "type": "label",
           "pos": [
             -2,
-            36.5,
+            25,
             -3
           ],
           "text": "DONGKRAK NAIK 3 m",
-          "size": 1.2,
+          "size": 1.0,
           "bg": "rgba(40,120,200,0.92)",
           "show_at": 0.1
         },
         {
           "type": "label",
           "pos": [
-            -3,
-            27,
+            3.5,
+            31.5,
             3
           ],
           "text": "MAST BARU",
-          "size": 1.2,
+          "size": 1.0,
           "bg": "rgba(255,196,0,0.92)",
           "show_at": 0.5,
           "color": "#111"
