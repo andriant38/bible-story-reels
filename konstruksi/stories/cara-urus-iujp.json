@@ -1,0 +1,1050 @@
+{
+  "slug": "cara-urus-iujp",
+  "title": "Cara Urus IUJP dari Nol",
+  "topic": "tambang",
+  "series": "TAHAPAN PROYEK #2",
+  "cover": {
+    "lines": [
+      "CARA URUS",
+      "IUJP",
+      "DARI NOL"
+    ],
+    "highlight": 1,
+    "sticker": "WAJIB BUAT KONTRAKTOR",
+    "dur": 1.2,
+    "y": 500,
+    "bottom": "8 tahapan izin usaha jasa pertambangan",
+    "frame_at": 0.6
+  },
+  "scenes": [
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Mau jadi kontraktor tambang? Punya alat berat saja tidak cukup. Tanpa izin ini, unitmu tidak boleh masuk lokasi.",
+      "headline": [
+        {
+          "text": "PUNYA ALAT BERAT",
+          "style": "hook"
+        },
+        {
+          "text": "BELUM TENTU BOLEH KERJA",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 270,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -40,
+          0
+        ],
+        "dist": 230,
+        "height": 110,
+        "angle": 20,
+        "sweep": 24
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "impact",
+          "at": 2.4,
+          "vol": 0.3,
+          "after_cover": true
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 12,
+      "text": "Ini Tahapan Proyek nomor dua. Cara urus IUJP, Izin Usaha Jasa Pertambangan, dari nol.",
+      "subtitle": "Ini Tahapan Proyek #2. Cara urus IUJP (Izin Usaha Jasa Pertambangan) dari nol.",
+      "headline": [
+        {
+          "text": "TAHAPAN",
+          "style": "big"
+        },
+        {
+          "text": "PROYEK #2",
+          "style": "accent"
+        },
+        {
+          "text": "cara urus IUJP dari nol",
+          "style": "small"
+        }
+      ],
+      "headline_y": 190,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          1.6,
+          0
+        ],
+        "dist": 7.5,
+        "height": 0.3,
+        "angle": -25,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "type": "doc",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "title": "IUJP",
+          "rot": 0,
+          "sub": "Izin Usaha Jasa Pertambangan",
+          "stack": 3,
+          "folder": "#c98f00",
+          "head": "#c98f00"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.6
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 12,
+      "text": "Satu, siapkan badan usaha. PT, CV, atau koperasi, dengan akta pendirian dan SK Kemenkumham. Pastikan bidang jasa pertambangan tercantum di akta.",
+      "subtitle": "1. Siapkan badan usaha: PT, CV, atau koperasi, dengan akta pendirian dan SK Kemenkumham. Pastikan bidang jasa pertambangan tercantum di akta.",
+      "headline": [
+        {
+          "text": "1. BADAN USAHA",
+          "style": "label"
+        },
+        {
+          "text": "akta + SK Kemenkumham",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          1.8,
+          0
+        ],
+        "dist": 15,
+        "height": 1,
+        "angle": 10,
+        "sweep": 10
+      },
+      "objects": [
+        {
+          "type": "doc",
+          "pos": [
+            -1.4,
+            0,
+            0
+          ],
+          "title": "AKTA",
+          "rot": 12,
+          "sub": "Pendirian PT / CV",
+          "head": "#5b4a8c"
+        },
+        {
+          "type": "doc",
+          "pos": [
+            1.4,
+            0,
+            0.3
+          ],
+          "title": "SK KEMENKUMHAM",
+          "rot": -12,
+          "stamp": "SAH",
+          "stamp_color": "#2e9a4e",
+          "anim": "stamp",
+          "stamp_at": 0.6
+        },
+        {
+          "type": "label",
+          "pos": [
+            -1.2,
+            3.5,
+            0.4
+          ],
+          "text": "JASA PERTAMBANGAN ✓",
+          "size": 0.36,
+          "bg": "rgba(46,154,78,0.92)",
+          "show_at": 0.7
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        },
+        {
+          "name": "impact",
+          "at": 7.0,
+          "vol": 0.25
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 12,
+      "text": "Dua, daftar di OSS dan urus NIB. Pilih KBLI jasa pertambangan, misalnya nol sembilan sembilan nol nol, aktivitas penunjang pertambangan.",
+      "subtitle": "2. Daftar di OSS dan urus NIB. Pilih KBLI jasa pertambangan, misalnya 09900 (aktivitas penunjang pertambangan).",
+      "headline": [
+        {
+          "text": "2. NIB DI OSS",
+          "style": "label"
+        },
+        {
+          "text": "KBLI jasa pertambangan",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          1.7,
+          0
+        ],
+        "dist": 8,
+        "height": 0.4,
+        "angle": 20,
+        "sweep": -20
+      },
+      "objects": [
+        {
+          "type": "doc",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "title": "NIB",
+          "rot": 0,
+          "sub": "Nomor Induk Berusaha",
+          "head": "#2f6db5",
+          "stamp": "KBLI 09900",
+          "stamp_color": "#1f4e8c",
+          "anim": "stamp",
+          "stamp_at": 0.45
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            3.6,
+            0.3
+          ],
+          "text": "oss.go.id",
+          "size": 0.5,
+          "bg": "rgba(40,120,200,0.92)",
+          "show_at": 0.1
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 12,
+      "text": "Tiga, ajukan permohonan IUJP lewat OSS, lalu lanjut di portal perizinan Minerba. Kerja di satu provinsi, diterbitkan gubernur. Lintas provinsi atau perusahaan asing, oleh Menteri ESDM.",
+      "subtitle": "3. Ajukan permohonan IUJP lewat OSS, lalu lanjut di portal perizinan Minerba. Satu provinsi: Gubernur. Lintas provinsi / PMA: Menteri ESDM.",
+      "headline": [
+        {
+          "text": "3. AJUKAN IUJP",
+          "style": "label"
+        },
+        {
+          "text": "OSS → portal Minerba",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          1.8,
+          0
+        ],
+        "dist": 14,
+        "height": 1,
+        "angle": 0,
+        "sweep": 8
+      },
+      "objects": [
+        {
+          "type": "doc",
+          "pos": [
+            0,
+            0,
+            -1
+          ],
+          "title": "PERMOHONAN IUJP",
+          "rot": 0,
+          "head": "#c98f00",
+          "stack": 2
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            1.1,
+            0.8
+          ],
+          "text": "1 PROVINSI → GUBERNUR",
+          "size": 0.36,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.45,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            0.45,
+            1.0
+          ],
+          "text": "LINTAS PROV / PMA → MENTERI",
+          "size": 0.36,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.7
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "golden",
+      "shadow_size": 12,
+      "text": "Empat, bagian paling berat. Daftar tenaga ahli, lengkap dengan sertifikat kompetensi, ijazah, dan CV. Jumlah minimalnya beda-beda, tergantung bidang jasanya.",
+      "subtitle": "4. Bagian paling berat: daftar tenaga ahli, lengkap dengan sertifikat kompetensi, ijazah, dan CV. Jumlah minimal beda-beda, tergantung bidang jasanya.",
+      "headline": [
+        {
+          "text": "4. TENAGA AHLI",
+          "style": "label"
+        },
+        {
+          "text": "sertifikat · ijazah · CV",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          1.6,
+          -0.8
+        ],
+        "dist": 12,
+        "height": 0.8,
+        "angle": -20,
+        "sweep": 24
+      },
+      "objects": [
+        {
+          "type": "worker",
+          "pos": [
+            -2.4,
+            0,
+            0
+          ],
+          "rot": 0,
+          "hat": 16777215
+        },
+        {
+          "type": "worker",
+          "pos": [
+            -0.8,
+            0,
+            0.3
+          ],
+          "rot": 0
+        },
+        {
+          "type": "worker",
+          "pos": [
+            0.8,
+            0,
+            0.3
+          ],
+          "rot": 0,
+          "hat": 16777215
+        },
+        {
+          "type": "worker",
+          "pos": [
+            2.4,
+            0,
+            0
+          ],
+          "rot": 0
+        },
+        {
+          "type": "doc",
+          "pos": [
+            -1.8,
+            0,
+            -2.6
+          ],
+          "title": "SERTIFIKAT",
+          "rot": 0,
+          "size": 2.6,
+          "head": "#2e9a4e"
+        },
+        {
+          "type": "doc",
+          "pos": [
+            0,
+            0,
+            -2.8
+          ],
+          "title": "IJAZAH",
+          "rot": 0,
+          "size": 2.6,
+          "head": "#5b4a8c"
+        },
+        {
+          "type": "doc",
+          "pos": [
+            1.8,
+            0,
+            -2.6
+          ],
+          "title": "CV",
+          "rot": 0,
+          "size": 2.6,
+          "photo": true
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            3.2,
+            0.6
+          ],
+          "text": "MIN. TENAGA AHLI / BIDANG",
+          "size": 0.36,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.6,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "golden",
+      "shadow_size": 30,
+      "text": "Lima, daftar peralatan. Alat sewaan wajib ada kontrak sewa. Alat milik sendiri, pakai surat pernyataan direksi bermeterai.",
+      "subtitle": "5. Daftar peralatan. Alat sewaan: wajib ada kontrak sewa. Alat milik sendiri: surat pernyataan direksi bermeterai.",
+      "headline": [
+        {
+          "text": "5. PERALATAN",
+          "style": "label"
+        },
+        {
+          "text": "sewa → kontrak · milik → pernyataan",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          3,
+          0
+        ],
+        "dist": 36,
+        "height": 4,
+        "angle": 30,
+        "sweep": 20
+      },
+      "objects": [
+        {
+          "type": "excavator",
+          "pos": [
+            -7,
+            0,
+            0
+          ],
+          "rot": 20,
+          "anim": "dig"
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            6,
+            0,
+            -1
+          ],
+          "rot": -160
+        },
+        {
+          "type": "label",
+          "pos": [
+            -4,
+            8.5,
+            0
+          ],
+          "text": "MILIK: SURAT PERNYATAAN",
+          "size": 0.9,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.5,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            4,
+            6.0,
+            -1
+          ],
+          "text": "SEWA: KONTRAK",
+          "size": 0.9,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.3
+        }
+      ],
+      "sfx": [
+        {
+          "name": "excavator",
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "day",
+      "shadow_size": 12,
+      "text": "Enam, verifikasi. Evaluator memeriksa semua dokumen. Kalau ada yang kurang, permohonan dikembalikan untuk dilengkapi.",
+      "headline": [
+        {
+          "text": "6. VERIFIKASI",
+          "style": "label"
+        },
+        {
+          "text": "kurang? dikembalikan",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          1.8,
+          0
+        ],
+        "dist": 14,
+        "height": 1,
+        "angle": -10,
+        "sweep": 8
+      },
+      "objects": [
+        {
+          "type": "doc",
+          "pos": [
+            -1.5,
+            0,
+            0
+          ],
+          "title": "TENAGA AHLI",
+          "rot": 10,
+          "stamp": "OK",
+          "stamp_color": "#2e9a4e",
+          "anim": "stamp",
+          "stamp_at": 0.3
+        },
+        {
+          "type": "doc",
+          "pos": [
+            1.5,
+            0,
+            0
+          ],
+          "title": "PERALATAN",
+          "rot": -10,
+          "stamp": "KURANG",
+          "stamp_color": "#d23a2a",
+          "anim": "stamp",
+          "stamp_at": 0.6
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 2.4,
+          "vol": 0.2
+        },
+        {
+          "name": "impact",
+          "at": 4.9,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "plain",
+      "time": "golden",
+      "shadow_size": 12,
+      "text": "Tujuh, IUJP terbit. Sekarang perusahaanmu resmi boleh jadi kontraktor bagi pemegang IUP.",
+      "headline": [
+        {
+          "text": "7. IUJP TERBIT",
+          "style": "label"
+        },
+        {
+          "text": "resmi jadi kontraktor tambang",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          1.6,
+          0
+        ],
+        "dist": 7.5,
+        "height": 0.3,
+        "angle": -20,
+        "sweep": 24
+      },
+      "objects": [
+        {
+          "type": "doc",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "title": "IUJP",
+          "rot": 0,
+          "sub": "Izin Usaha Jasa Pertambangan",
+          "head": "#c98f00",
+          "folder": "#c98f00",
+          "stamp": "DISETUJUI",
+          "stamp_color": "#2e9a4e",
+          "anim": "stamp",
+          "stamp_at": 0.25
+        }
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 1.6,
+          "vol": 0.35
+        },
+        {
+          "name": "whoosh",
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Delapan, setelah terbit jangan lengah. Lapor kegiatan berkala ke KTT, jalankan K tiga tambang, dan urus perpanjangan sebelum izinnya habis.",
+      "subtitle": "8. Setelah terbit jangan lengah: lapor kegiatan berkala ke KTT, jalankan K3 tambang, dan urus perpanjangan sebelum izinnya habis.",
+      "headline": [
+        {
+          "text": "8. KEWAJIBAN",
+          "style": "label"
+        },
+        {
+          "text": "lapor KTT · K3 · perpanjang",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -45,
+          0
+        ],
+        "dist": 200,
+        "height": 90,
+        "angle": 120,
+        "sweep": 20
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Kamu lagi urus IUJP, atau sudah pernah? Ceritakan kendalanya di komentar. Dan follow untuk tahapan proyek berikutnya.",
+      "headline": [
+        {
+          "text": "PERNAH URUS IUJP?",
+          "style": "statement"
+        },
+        {
+          "text": "CERITAKAN DI KOMENTAR · FOLLOW @ant_proyek",
+          "style": "ref"
+        }
+      ],
+      "headline_y": 230,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -40,
+          0
+        ],
+        "dist": 240,
+        "height": 120,
+        "angle": 200,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "whoosh",
+          "at": 0.1,
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}

@@ -1434,6 +1434,43 @@ F.meal = (s) => {
   return { group: g, update() {} };
 };
 
+F.doc = (s) => {
+  // upright document sheet (A4 ratio, `size` = height m) with a title, ruled lines, optional photo box; `stack` sheets behind;
+  // `stamp` text + `stamp_color` (css) lands at stamp_at (anim stamp) or is shown when anim is absent; `folder` css colour adds a folder behind
+  const g = new THREE.Group(); const H = s.size ?? 3, W = H * 0.707;
+  const c = document.createElement('canvas'); c.width = 707; c.height = 1000; const x = c.getContext('2d');
+  x.fillStyle = '#fbfaf6'; x.fillRect(0, 0, 707, 1000);
+  x.fillStyle = s.head ?? '#1f4e8c'; x.fillRect(0, 0, 707, 150);
+  x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle';
+  const t = s.title ?? 'DOKUMEN'; let fs = 92; x.font = `800 ${fs}px Inter, sans-serif`; while (x.measureText(t).width > 640 && fs > 30) { fs -= 4; x.font = `800 ${fs}px Inter, sans-serif`; }
+  x.fillText(t, 353, 80);
+  if (s.sub) { x.fillStyle = '#333'; x.font = '700 46px Inter, sans-serif'; x.fillText(s.sub, 353, 215); }
+  x.fillStyle = '#c9c4b8'; const y0 = s.photo ? 300 : 280;
+  if (s.photo) { x.fillStyle = '#b9c7d6'; x.fillRect(60, 270, 160, 200); x.fillStyle = '#c9c4b8'; for (let i = 0; i < 6; i++) x.fillRect(250, 290 + i * 32, 380 - (i % 3) * 50, 12); }
+  for (let i = 0; i < 14; i++) { const yy = (s.photo ? 520 : y0) + i * 40; if (yy > 900) break; x.fillRect(60, yy, 587 - (i % 4) * 70, 12); }
+  x.fillStyle = '#555'; x.fillRect(430, 930, 200, 4);
+  const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace;
+  const front = new THREE.MeshStandardMaterial({ map: tex, roughness: 0.85 });
+  const sheet = mesh(new THREE.BoxGeometry(W, H, 0.03), [mat(0xf0eee8), mat(0xf0eee8), mat(0xf0eee8), mat(0xf0eee8), front, mat(0xf0eee8)]);
+  sheet.position.y = H / 2; g.add(sheet);
+  for (let i = 1; i <= (s.stack ?? 0); i++) { const b = box(W, H, 0.03, mat(0xe8e5dc), i * 0.05 * H, H / 2 + i * 0.03 * H, -i * 0.06); b.rotation.z = -i * 0.04; g.add(b); }
+  if (s.folder) { const f = box(W * 1.12, H * 1.06, 0.05, mat(new THREE.Color(s.folder).getHex(), { rough: 0.8 }), 0, H * 0.5, -0.25); g.add(f); }
+  let st = null;
+  if (s.stamp) {
+    const sc = document.createElement('canvas'); sc.width = 600; sc.height = 220; const y = sc.getContext('2d'); const col = s.stamp_color ?? '#d23a2a';
+    y.strokeStyle = col; y.lineWidth = 16; y.beginPath(); y.roundRect(12, 12, 576, 196, 26); y.stroke();
+    y.fillStyle = col; y.textAlign = 'center'; y.textBaseline = 'middle'; let f2 = 120; y.font = `900 ${f2}px Inter, sans-serif`; while (y.measureText(s.stamp).width > 520 && f2 > 40) { f2 -= 4; y.font = `900 ${f2}px Inter, sans-serif`; }
+    y.fillText(s.stamp, 300, 118);
+    const stx = new THREE.CanvasTexture(sc); stx.colorSpace = THREE.SRGBColorSpace;
+    st = new THREE.Mesh(new THREE.PlaneGeometry(W * 0.85, W * 0.85 * 220 / 600), new THREE.MeshBasicMaterial({ map: stx, transparent: true, opacity: 0.92, depthWrite: false }));
+    st.position.set(0, H * 0.32, 0.03); st.rotation.z = 0.18; g.add(st);
+  }
+  return { group: g, update(p) {
+    if (!st) return; const a = s.stamp_at ?? 0.5;
+    if (s.anim === 'stamp') { const q = clamp((p - a) / 0.08); st.visible = p >= a; st.scale.setScalar(lerp(2.2, 1, easeIO(q))); st.material.opacity = 0.92 * q; } else st.visible = true;
+  } };
+};
+
 // ---------------------------------------------------------------- worlds
 const SKY = {
   day: { top: '#5f97d6', bottom: '#dfe9f1', sun: 3.2, hemi: 1.3, sunColor: 0xfff4e0, dir: [60, 90, 40], fog: 0xd9e4ee },

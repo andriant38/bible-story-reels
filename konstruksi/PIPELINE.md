@@ -109,6 +109,7 @@ Every video must give the viewer a reason to follow:
 | `tower_crane` | `height`, `height_to`, `jib`, `load` (`beam`/`bucket`/`panel`), `slew`, `swing`, `trolley_from/to`, `drop_from/to`, `parts` ({mast,top,jib,cj,apex,cab,hook}: false hides), `cw` (0–4 counterweights), `climb_frame`, `ties` ([y…], `tie_len`, `tie_dir`), `base`; load `test` | `swing`, `climb`, `idle`, `jack` (climbing frame pushes top up 3 m, new orange section slides in) |
 | `tc_found` (tower-crane foundation) | `w` (6), `h` (1.5), `filled` | `cast` (concrete rises inside rebar cage, 4 anchor legs) |
 | `mobile_crane` (all-terrain crane, carrier along x) | `boom` (30), `luff`/`luff_to` (deg), `slew`/`slew_to` (deg), `drop_from/to`, `load` (`mast`/`jib`/`cw`/`top`), `load_len`, `load_rot` | `lift` |
+| `doc` (upright document sheet) | `size` (height m, 3), `title`, `sub`, `head` (css), `photo`, `stack`, `folder` (css), `stamp`, `stamp_color`, `stamp_at` | `stamp` (stamp lands at `stamp_at`) |
 | `building` | `floors`, `floor_h`, `w`, `d`, `facade` | `build` (columns → slab → glass) |
 | `bridge` | `spans`, `span_len`, `deck_h`, `deck_w`, `style: "cable"`, `pylon_h` | `build` (piers → segments) |
 | `tbm` (tunnel boring machine, axis +x) | `radius`, `advance` | `bore` (needs world `cutaway` with matching `tunnel_y`) |
