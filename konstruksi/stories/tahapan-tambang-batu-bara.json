@@ -1,0 +1,1320 @@
+{
+  "slug": "tahapan-tambang-batu-bara",
+  "title": "Tahapan Tambang Batu Bara dari Hutan sampai Hijau Lagi",
+  "topic": "tambang",
+  "series": "TAHAPAN PROYEK #3",
+  "cover": {
+    "lines": [
+      "DARI HUTAN",
+      "JADI TAMBANG",
+      "HIJAU LAGI?"
+    ],
+    "highlight": 1,
+    "sticker": "8 TAHAPAN",
+    "dur": 1.2,
+    "y": 500,
+    "bottom": "tahapan tambang batu bara terbuka",
+    "frame_at": 0.6
+  },
+  "scenes": [
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Tambang batu bara sedalam ini, dulunya hutan. Dan setelah selesai, wajib dihijaukan lagi. Begini tahapannya dari awal sampai akhir.",
+      "headline": [
+        {
+          "text": "DULU HUTAN,",
+          "style": "hook"
+        },
+        {
+          "text": "SEKARANG TAMBANG",
+          "style": "hook_accent"
+        }
+      ],
+      "headline_y": 270,
+      "time": "golden",
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -40,
+          0
+        ],
+        "dist": 240,
+        "height": 120,
+        "angle": 30,
+        "sweep": 12
+      },
+      "objects": [
+        {
+          "type": "haul_truck",
+          "pos": "pit:2:200",
+          "to": "pit:2:250",
+          "loaded": true,
+          "ease": false,
+          "load_color": 9136714
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:1:120",
+          "to": "pit:1:150",
+          "loaded": true,
+          "ease": false,
+          "load_color": 1841689
+        },
+        {
+          "type": "excavator",
+          "pos": "pit:floor:300",
+          "scale": 2.4,
+          "anim": "dig"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.45
+        },
+        {
+          "name": "impact",
+          "at": 2.4,
+          "vol": 0.3,
+          "after_cover": true
+        }
+      ]
+    },
+    {
+      "world": "site",
+      "time": "golden",
+      "shadow_size": 50,
+      "text": "Ini Tahapan Proyek nomor tiga. Tahapan tambang batu bara terbuka, dari hutan sampai hijau lagi.",
+      "subtitle": "Ini Tahapan Proyek #3. Tahapan tambang batu bara terbuka, dari hutan sampai hijau lagi.",
+      "headline": [
+        {
+          "text": "TAHAPAN",
+          "style": "big"
+        },
+        {
+          "text": "PROYEK #3",
+          "style": "accent"
+        },
+        {
+          "text": "tambang batu bara dari awal",
+          "style": "small"
+        }
+      ],
+      "headline_y": 190,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          4,
+          0
+        ],
+        "dist": 75,
+        "height": 30,
+        "angle": 20,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "area": [
+            70,
+            50
+          ],
+          "count": 70,
+          "seed": 7
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -70
+          ],
+          "area": [
+            260,
+            50
+          ],
+          "count": 60,
+          "seed": 3
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -80,
+            0,
+            0
+          ],
+          "area": [
+            50,
+            200
+          ],
+          "count": 40,
+          "seed": 9
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.6
+        }
+      ]
+    },
+    {
+      "world": "site",
+      "time": "day",
+      "shadow_size": 50,
+      "text": "Satu, pembersihan lahan. Pohon ditebang, semak dan akar dibersihkan pakai dozer. Kayunya dikumpulkan, tidak boleh dibakar.",
+      "subtitle": "1. Pembersihan lahan (land clearing). Pohon ditebang, semak dan akar dibersihkan pakai dozer. Kayunya dikumpulkan, tidak boleh dibakar.",
+      "headline": [
+        {
+          "text": "1. LAND CLEARING",
+          "style": "label"
+        },
+        {
+          "text": "tebang · bersihkan · jangan dibakar",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          8,
+          2,
+          4
+        ],
+        "dist": 62,
+        "height": 28,
+        "angle": 30,
+        "sweep": 20
+      },
+      "objects": [
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "area": [
+            70,
+            50
+          ],
+          "count": 70,
+          "seed": 7,
+          "anim": "fell",
+          "fall_dir": 0
+        },
+        {
+          "type": "dozer",
+          "pos": [
+            -34,
+            0,
+            6
+          ],
+          "to": [
+            30,
+            0,
+            6
+          ],
+          "anim": "push",
+          "soil": 5204783
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -70
+          ],
+          "area": [
+            260,
+            50
+          ],
+          "count": 60,
+          "seed": 3
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -80,
+            0,
+            0
+          ],
+          "area": [
+            50,
+            200
+          ],
+          "count": 40,
+          "seed": 9
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            12,
+            -6
+          ],
+          "text": "KAYU TIDAK DIBAKAR!",
+          "size": 2.2,
+          "bg": "rgba(210,58,42,0.92)",
+          "show_at": 0.6
+        }
+      ],
+      "sfx": [
+        {
+          "name": "truk",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "site",
+      "time": "day",
+      "shadow_size": 50,
+      "text": "Dua, kupas tanah pucuk atau topsoil. Lapisan paling subur ini disimpan terpisah, karena nanti dipakai lagi untuk reklamasi.",
+      "subtitle": "2. Kupas tanah pucuk (topsoil). Lapisan paling subur ini disimpan terpisah, karena nanti dipakai lagi untuk reklamasi.",
+      "headline": [
+        {
+          "text": "2. TOPSOIL",
+          "style": "label"
+        },
+        {
+          "text": "disimpan untuk reklamasi",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          4,
+          1,
+          -6
+        ],
+        "dist": 58,
+        "height": 18,
+        "angle": 35,
+        "sweep": 18
+      },
+      "objects": [
+        {
+          "type": "soil_layer",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "length": 40,
+          "w": 24,
+          "th": 0.6,
+          "color": 4008732,
+          "anim": "strip"
+        },
+        {
+          "type": "dozer",
+          "pos": [
+            -22,
+            0.6,
+            0
+          ],
+          "to": [
+            16,
+            0.6,
+            0
+          ],
+          "anim": "push",
+          "soil": 4008732
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            6,
+            0,
+            -22
+          ],
+          "radius": 7,
+          "h": 4.5,
+          "color": 4008732,
+          "anim": "grow"
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -70
+          ],
+          "area": [
+            260,
+            50
+          ],
+          "count": 60,
+          "seed": 3
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -80,
+            0,
+            0
+          ],
+          "area": [
+            50,
+            200
+          ],
+          "count": 40,
+          "seed": 9
+        },
+        {
+          "type": "label",
+          "pos": [
+            6,
+            8,
+            -22
+          ],
+          "text": "STOK TOPSOIL",
+          "size": 1.6,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.4,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            -12,
+            3,
+            10
+          ],
+          "text": "TANAH PUCUK ± 30–50 cm",
+          "size": 1.4,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.1,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "truk",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": "rock",
+      "shadow_size": 90,
+      "text": "Tiga, kalau lapisan tanah penutupnya keras, dibor lalu diledakkan dulu, supaya gampang digali.",
+      "headline": [
+        {
+          "text": "3. BOR & LEDAK",
+          "style": "label"
+        },
+        {
+          "text": "kalau lapisannya keras",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "push",
+        "target": [
+          0,
+          -18,
+          -142
+        ],
+        "dist": 72,
+        "height": 14,
+        "angle": 15,
+        "sweep": 8,
+        "shake": 0.4,
+        "shake_at": 0.45
+      },
+      "objects": [
+        {
+          "type": "blast",
+          "pos": [
+            0,
+            -24,
+            -146
+          ],
+          "rot": -90,
+          "cols": 8,
+          "rows": 3,
+          "spacing": 3,
+          "seq": 0.06,
+          "count": 320,
+          "size": 1.2,
+          "push": 5,
+          "at": 0.4,
+          "slowmo": 0.5,
+          "hole_state": "stemmed"
+        },
+        {
+          "type": "drill_rig",
+          "pos": [
+            -22,
+            -24,
+            -148
+          ],
+          "rot": 0
+        }
+      ],
+      "sfx": [
+        {
+          "name": "ledakan",
+          "at": 3.2,
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 50,
+      "text": "Empat, pengupasan overburden. Tanah penutup digali excavator, lalu diangkut truk ke tempat pembuangan, atau disposal.",
+      "subtitle": "4. Pengupasan overburden. Tanah penutup digali excavator, lalu diangkut truk ke tempat pembuangan (disposal).",
+      "headline": [
+        {
+          "text": "4. KUPAS OVERBURDEN",
+          "style": "label"
+        },
+        {
+          "text": "gali · muat · buang ke disposal",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          -1,
+          -26,
+          0
+        ],
+        "dist": 48,
+        "height": 12,
+        "angle": 40,
+        "sweep": 22
+      },
+      "objects": [
+        {
+          "type": "excavator",
+          "pos": [
+            -12,
+            -30,
+            -2
+          ],
+          "rot": 0,
+          "scale": 2.3,
+          "anim": "load"
+        },
+        {
+          "type": "haul_truck",
+          "pos": [
+            6,
+            -30,
+            8
+          ],
+          "rot": 0,
+          "anim": "fill",
+          "loaded": true,
+          "load_color": 9136714
+        },
+        {
+          "type": "label",
+          "pos": [
+            -2,
+            -17,
+            0
+          ],
+          "text": "OVERBURDEN",
+          "size": 1.8,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.3,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "excavator",
+          "vol": 0.35
+        },
+        {
+          "name": "dump",
+          "at": 4,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 3,
+        "bench_h": 10,
+        "berm": 24,
+        "face": 6,
+        "floor_r": 110
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 50,
+      "text": "Lima, coal getting. Begitu lapisan batu bara terlihat, permukaannya dibersihkan dulu dari tanah, baru digali dan dimuat ke truk.",
+      "subtitle": "5. Coal getting. Begitu lapisan batu bara terlihat, permukaannya dibersihkan dulu dari tanah, baru digali dan dimuat ke truk.",
+      "headline": [
+        {
+          "text": "5. COAL GETTING",
+          "style": "label"
+        },
+        {
+          "text": "bersihkan dulu, baru gali",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -28,
+          0
+        ],
+        "dist": 26,
+        "height": 4,
+        "angle": -30,
+        "sweep": 20
+      },
+      "objects": [
+        {
+          "type": "soil_layer",
+          "pos": [
+            2,
+            -30,
+            0
+          ],
+          "length": 30,
+          "w": 18,
+          "th": 0.5,
+          "color": 1841689
+        },
+        {
+          "type": "excavator",
+          "pos": [
+            -6,
+            -29.5,
+            0
+          ],
+          "rot": 0,
+          "anim": "load"
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            3,
+            -29.5,
+            4
+          ],
+          "rot": 0,
+          "anim": "fill",
+          "loaded": true,
+          "load_color": 1841689
+        },
+        {
+          "type": "label",
+          "pos": [
+            -1,
+            -23.5,
+            2
+          ],
+          "text": "LAPISAN BATU BARA",
+          "size": 1.1,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.2,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "excavator",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "world": "site",
+      "time": "golden",
+      "shadow_size": 50,
+      "text": "Enam, batu bara diangkut ke ROM stockpile, dihancurkan di crusher, lalu dikirim lewat konveyor ke pelabuhan, dan dimuat ke tongkang.",
+      "subtitle": "6. Batu bara diangkut ke ROM stockpile, dihancurkan di crusher, lalu dikirim lewat konveyor ke pelabuhan dan dimuat ke tongkang.",
+      "headline": [
+        {
+          "text": "6. ROM → PELABUHAN",
+          "style": "label"
+        },
+        {
+          "text": "stockpile · crusher · tongkang",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          9,
+          3,
+          -4
+        ],
+        "dist": 85,
+        "height": 26,
+        "angle": 20,
+        "sweep": 14
+      },
+      "objects": [
+        {
+          "type": "ore_pile",
+          "pos": [
+            -10,
+            0,
+            -4
+          ],
+          "radius": 9,
+          "h": 6,
+          "color": 1841689
+        },
+        {
+          "type": "ore_pile",
+          "pos": [
+            30,
+            0,
+            -4
+          ],
+          "radius": 8,
+          "h": 5,
+          "color": 1841689,
+          "seed": 5,
+          "anim": "grow"
+        },
+        {
+          "type": "conveyor",
+          "pos": [
+            -2,
+            0,
+            -4
+          ],
+          "length": 28,
+          "incline": 8,
+          "h": 2
+        },
+        {
+          "type": "dump_truck",
+          "pos": [
+            -14,
+            0,
+            -16
+          ],
+          "rot": 60,
+          "anim": "dump",
+          "loaded": true,
+          "load_color": 1841689
+        },
+        {
+          "type": "label",
+          "pos": [
+            -10,
+            9,
+            -4
+          ],
+          "text": "ROM STOCKPILE",
+          "size": 1.6,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.1,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            10,
+            7,
+            -4
+          ],
+          "text": "KONVEYOR",
+          "size": 1.5,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.4,
+          "color": "#111"
+        },
+        {
+          "type": "label",
+          "pos": [
+            24,
+            10,
+            -4
+          ],
+          "text": "KE TONGKANG",
+          "size": 1.6,
+          "bg": "rgba(40,120,200,0.92)",
+          "show_at": 0.7
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -70
+          ],
+          "area": [
+            260,
+            50
+          ],
+          "count": 60,
+          "seed": 3
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -80,
+            0,
+            0
+          ],
+          "area": [
+            50,
+            200
+          ],
+          "count": 40,
+          "seed": 9
+        }
+      ],
+      "sfx": [
+        {
+          "name": "dump",
+          "at": 2,
+          "vol": 0.3
+        },
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "pit",
+      "pit": {
+        "benches": 5,
+        "bench_h": 12,
+        "berm": 26,
+        "face": 7,
+        "floor_r": 60
+      },
+      "strata": [
+        [
+          "#6b5039",
+          2
+        ],
+        [
+          "#c9b08a",
+          6
+        ],
+        [
+          "#b89c78",
+          5
+        ],
+        [
+          "#d2bb96",
+          7
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#a89c88",
+          6
+        ],
+        [
+          "#2a2624",
+          3
+        ],
+        [
+          "#9c9282",
+          8
+        ]
+      ],
+      "shadow_size": 220,
+      "text": "Tujuh, lubang yang batu baranya sudah habis ditimbun kembali dengan overburden. Ini namanya backfilling.",
+      "headline": [
+        {
+          "text": "7. BACKFILLING",
+          "style": "label"
+        },
+        {
+          "text": "lubang ditimbun kembali",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "time": "golden",
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          -45,
+          0
+        ],
+        "dist": 200,
+        "height": 95,
+        "angle": 140,
+        "sweep": 20
+      },
+      "objects": [
+        {
+          "type": "embankment",
+          "pos": [
+            -20,
+            -60,
+            0
+          ],
+          "length": 80,
+          "top_w": 60,
+          "lifts": 10,
+          "lift_h": 2.4,
+          "slope": 2,
+          "anim": "build"
+        },
+        {
+          "type": "haul_truck",
+          "pos": "pit:3:30",
+          "to": "pit:3:-10",
+          "ease": false,
+          "loaded": true,
+          "load_color": 9136714
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -260
+          ],
+          "area": [
+            600,
+            60
+          ],
+          "count": 40
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -260,
+            0,
+            0
+          ],
+          "area": [
+            60,
+            500
+          ],
+          "count": 30,
+          "seed": 5
+        },
+        {
+          "type": "label",
+          "pos": [
+            -20,
+            -28,
+            0
+          ],
+          "text": "TIMBUN KEMBALI",
+          "size": 8,
+          "bg": "rgba(255,196,0,0.92)",
+          "show_at": 0.3,
+          "color": "#111"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "proyek",
+          "loop": true,
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "world": "site",
+      "time": "golden",
+      "shadow_size": 50,
+      "text": "Delapan, reklamasi. Tanah pucuk tadi ditebar lagi, lalu ditanami tanaman penutup dan pohon. Lahan bekas tambang kembali hijau.",
+      "subtitle": "8. Reklamasi. Tanah pucuk (topsoil) ditebar lagi, lalu ditanami tanaman penutup dan pohon. Lahan bekas tambang kembali hijau.",
+      "headline": [
+        {
+          "text": "8. REKLAMASI",
+          "style": "label"
+        },
+        {
+          "text": "topsoil ditebar · ditanami pohon",
+          "style": "point"
+        }
+      ],
+      "headline_y": 210,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          3,
+          0
+        ],
+        "dist": 60,
+        "height": 20,
+        "angle": -20,
+        "sweep": 24
+      },
+      "objects": [
+        {
+          "type": "soil_layer",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "length": 70,
+          "w": 50,
+          "th": 0.4,
+          "color": 4008732,
+          "anim": "spread"
+        },
+        {
+          "type": "soil_layer",
+          "pos": [
+            0,
+            0.05,
+            0
+          ],
+          "length": 70,
+          "w": 50,
+          "th": 0.4,
+          "color": 6261301,
+          "anim": "spread",
+          "start": 0.45,
+          "end": 0.9
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "area": [
+            70,
+            50
+          ],
+          "count": 70,
+          "seed": 7,
+          "anim": "grow",
+          "color": 7315520,
+          "start": 0.45
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -70
+          ],
+          "area": [
+            260,
+            50
+          ],
+          "count": 60,
+          "seed": 3
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -80,
+            0,
+            0
+          ],
+          "area": [
+            50,
+            200
+          ],
+          "count": 40,
+          "seed": 9
+        },
+        {
+          "type": "label",
+          "pos": [
+            0,
+            12,
+            0
+          ],
+          "text": "HIJAU LAGI",
+          "size": 2.6,
+          "bg": "rgba(46,154,78,0.92)",
+          "show_at": 0.75
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "world": "site",
+      "time": "golden",
+      "shadow_size": 50,
+      "text": "Menurut kamu, lahan bekas tambang paling cocok dijadikan apa? Tulis di komentar. Dan follow untuk tahapan proyek berikutnya.",
+      "headline": [
+        {
+          "text": "BEKAS TAMBANG JADI APA?",
+          "style": "statement"
+        },
+        {
+          "text": "TULIS DI KOMENTAR · FOLLOW @ant_proyek",
+          "style": "ref"
+        }
+      ],
+      "headline_y": 230,
+      "camera": {
+        "move": "orbit",
+        "target": [
+          0,
+          3,
+          0
+        ],
+        "dist": 90,
+        "height": 40,
+        "angle": 160,
+        "sweep": 30
+      },
+      "objects": [
+        {
+          "type": "soil_layer",
+          "pos": [
+            0,
+            0.05,
+            0
+          ],
+          "length": 70,
+          "w": 50,
+          "th": 0.4,
+          "color": 6261301
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "area": [
+            70,
+            50
+          ],
+          "count": 70,
+          "seed": 7,
+          "color": 7315520
+        },
+        {
+          "type": "trees",
+          "pos": [
+            0,
+            0,
+            -70
+          ],
+          "area": [
+            260,
+            50
+          ],
+          "count": 60,
+          "seed": 3
+        },
+        {
+          "type": "trees",
+          "pos": [
+            -80,
+            0,
+            0
+          ],
+          "area": [
+            50,
+            200
+          ],
+          "count": 40,
+          "seed": 9
+        }
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.1,
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}

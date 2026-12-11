@@ -110,6 +110,8 @@ Every video must give the viewer a reason to follow:
 | `tc_found` (tower-crane foundation) | `w` (6), `h` (1.5), `filled` | `cast` (concrete rises inside rebar cage, 4 anchor legs) |
 | `mobile_crane` (all-terrain crane, carrier along x) | `boom` (30), `luff`/`luff_to` (deg), `slew`/`slew_to` (deg), `drop_from/to`, `load` (`mast`/`jib`/`cw`/`top`), `load_len`, `load_rot` | `lift` |
 | `doc` (upright document sheet) | `size` (height m, 3), `title`, `sub`, `head` (css), `photo`, `stack`, `folder` (css), `stamp`, `stamp_color`, `stamp_at` | `stamp` (stamp lands at `stamp_at`) |
+| `dozer` (crawler bulldozer, blade at +x) | `to`, `ease`, `soil` (heap colour) | `push` (blade down, soil heap grows) |
+| `soil_layer` (topsoil / grass layer) | `length` (x), `w`, `th`, `color` | `strip` (removed from −x to +x), `spread` (laid from +x to −x) |
 | `building` | `floors`, `floor_h`, `w`, `d`, `facade` | `build` (columns → slab → glass) |
 | `bridge` | `spans`, `span_len`, `deck_h`, `deck_w`, `style: "cable"`, `pylon_h` | `build` (piers → segments) |
 | `tbm` (tunnel boring machine, axis +x) | `radius`, `advance` | `bore` (needs world `cutaway` with matching `tunnel_y`) |
@@ -135,7 +137,7 @@ Every video must give the viewer a reason to follow:
 | `sprayer` (prime-coat distributor / water tanker) | `to`, `color`, `spray_color`, `cab` | sprays while moving |
 | `amp` (asphalt mixing plant) | – | drum turns, smoke |
 | `cones` (traffic cones in a row along x) | `count`, `spacing` | – |
-| `trees`, `city` (background fill) | `count`, `area`, `clear` (empty radius), `max_h` | – |
+| `trees`, `city` (background fill) | `count`, `area`, `clear` (empty radius), `max_h`; trees `seed`, `color`, `fall_dir` | trees: `fell` (topple −x → +x), `grow` (saplings grow up) |
 | `road` | `length`, `w` | – |
 
 Colours are integers (e.g. `9127979` = 0x8b4a2b, laterite nickel ore).

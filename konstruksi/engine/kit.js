@@ -613,7 +613,20 @@ F.trees = (s) => {
   crowns.castShadow = trunks.castShadow = true;
   const m4 = new THREE.Matrix4(); let i = 0, guard = 0;
   while (i < n && guard++ < n * 20) { const x = (r() - 0.5) * ax, z = (r() - 0.5) * az; if (Math.hypot(x, z) < hole) continue; const sc = 0.7 + r() * 0.8; m4.compose(new V3(x, 0, z), new THREE.Quaternion(), new V3(sc, sc, sc)); crowns.setMatrixAt(i, m4); trunks.setMatrixAt(i, m4); i++; }
-  crowns.count = trunks.count = i; g.add(crowns, trunks); return { group: g, update() {} };
+  crowns.count = trunks.count = i; g.add(crowns, trunks);
+  if (!s.anim) return { group: g, update() {} };
+  // anim fell: trees topple one after another from -x to +x (fall_dir deg). anim grow: saplings grow up staggered
+  const base = []; for (let k = 0; k < i; k++) { crowns.getMatrixAt(k, m4); const p0 = new V3(), q0 = new THREE.Quaternion(), s0 = new V3(); m4.decompose(p0, q0, s0); base.push({ p: p0, s: s0.x, o: (p0.x / ax + 0.5) * 0.8 + r() * 0.15 }); }
+  const fd = (s.fall_dir ?? 0) * DEG; const axis = new V3(Math.sin(fd), 0, Math.cos(fd));
+  return { group: g, update(p) {
+    base.forEach((b, k) => {
+      let q = new THREE.Quaternion(), sc = b.s;
+      if (s.anim === 'fell') { const f = easeIO((p - b.o) / 0.12); q.setFromAxisAngle(axis, -f * Math.PI / 2 * 0.96); }
+      else if (s.anim === 'grow') { const f = easeIO((p - b.o * 0.6) / 0.4); sc = Math.max(b.s * f, 0.001); }
+      m4.compose(b.p, q, new V3(sc, sc, sc)); crowns.setMatrixAt(k, m4); trunks.setMatrixAt(k, m4);
+    });
+    crowns.instanceMatrix.needsUpdate = trunks.instanceMatrix.needsUpdate = true;
+  } };
 };
 
 F.city = (s, ctx) => {
@@ -1468,6 +1481,38 @@ F.doc = (s) => {
   return { group: g, update(p) {
     if (!st) return; const a = s.stamp_at ?? 0.5;
     if (s.anim === 'stamp') { const q = clamp((p - a) / 0.08); st.visible = p >= a; st.scale.setScalar(lerp(2.2, 1, easeIO(q))); st.material.opacity = 0.92 * q; } else st.visible = true;
+  } };
+};
+
+F.dozer = (s) => {
+  // crawler bulldozer, blade at +x, ripper at rear. `to` drives it (anim push: blade lowered, soil heap grows in front)
+  const g = new THREE.Group(); const yel = mat(s.color ?? C.cat, { rough: 0.45 }); const dk = mat(C.dark, { rough: 0.6 });
+  for (const z of [-1.5, 1.5]) { g.add(box(5.2, 1.1, 0.9, dk, 0, 0.55, z)); for (const x of [-2.2, 2.2]) { const w = cyl(0.55, 0.55, 0.95, dk, 14); w.rotation.x = Math.PI / 2; w.position.set(x, 0.55, z); g.add(w); } }
+  g.add(box(4.4, 1.3, 2.4, yel, -0.2, 1.75, 0)); g.add(box(1.8, 1.1, 2.0, yel, 1.3, 2.9, 0));
+  g.add(box(1.9, 1.6, 2.0, yel, -1.0, 3.2, 0)); g.add(box(1.92, 1.0, 1.7, mat(C.glass, { rough: 0.1, metal: 0.3 }), -1.0, 3.4, 0));
+  g.add(box(2.0, 0.15, 2.3, yel, -1.0, 4.05, 0)); const ex = cyl(0.12, 0.12, 1.0, dk, 8); ex.position.set(1.6, 3.9, 0.6); g.add(ex);
+  const blade = new THREE.Group(); blade.position.set(3.3, 0, 0); g.add(blade);
+  blade.add(box(0.35, 1.6, 4.0, yel, 0.25, 0.9, 0)); blade.add(box(0.15, 0.2, 4.0, mat(0x777777, { metal: 0.6 }), 0.45, 0.12, 0));
+  for (const z of [-1.4, 1.4]) { const arm = box(2.6, 0.3, 0.3, yel, -1.2, 0.9, z); arm.rotation.z = 0.12; blade.add(arm); }
+  g.add(box(0.3, 1.3, 0.3, dk, -3.0, 0.9, 0)); g.add(box(0.8, 0.3, 0.3, dk, -2.8, 1.5, 0));
+  const heap = mesh(new THREE.SphereGeometry(1, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2), mat(s.soil ?? 0x6b4a2f, { flat: true, rough: 1 })); heap.position.set(4.4, 0, 0); heap.scale.set(1, 0.6, 1.9); g.add(heap); heap.visible = s.anim === 'push';
+  const from = new V3(...(s.pos || [0, 0, 0])); const to = s.to ? new V3(...s.to) : null;
+  if (to) g.rotation.y = Math.atan2(-(to.z - from.z), to.x - from.x);
+  return { group: g, update(p, t) {
+    if (to) g.position.lerpVectors(from, to, s.ease === false ? p : easeIO(p));
+    blade.position.y = s.anim === 'push' ? 0 : 0.5;
+    if (s.anim === 'push') { const k = 0.5 + 0.9 * clamp(p * 1.5); heap.scale.set(k, 0.6 * k, 1.9); }
+    g.position.y = from.y + Math.sin(t * 9) * 0.03;
+  } };
+};
+
+F.soil_layer = (s) => {
+  // thin ground layer (topsoil / grass): `length` along x, `w`, `th`. anim strip: removed from -x toward +x; anim spread: laid from +x toward -x
+  const g = new THREE.Group(); const L = s.length ?? 30, W = s.w ?? 20, th = s.th ?? 0.4;
+  const m = box(L, th, W, mat(s.color ?? 0x3d2b1c, { rough: 1 })); m.geometry.translate(-L / 2, th / 2, 0); m.position.x = L / 2; g.add(m);
+  return { group: g, update(p) {
+    let k = 1; if (s.anim === 'strip') k = 1 - easeIO(p); else if (s.anim === 'spread') k = easeIO(p);
+    m.visible = k > 0.005; m.scale.x = Math.max(k, 0.001);
   } };
 };
 
